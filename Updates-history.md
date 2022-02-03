@@ -1,0 +1,9 @@
+## 0.0.3
+- added multicolor image support (still they should be 8-bit);
+- added zoom-in by click option (shortcut D) / and zoom-in box size adjustment in options;
+- added reading image range from ImageJ tiff and setting it to display;
+- adjusted display range for each source/channels to [0..255];
+
+## 0.0.2
+- first version released for internal testing;
+- works with one color 8-bit images only;
