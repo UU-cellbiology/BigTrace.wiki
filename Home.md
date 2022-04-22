@@ -4,14 +4,14 @@
 
 At the current moment, it provides a pretty basic interface with 3D ROIs (points and lines) for manual/semi-manual segmentation of lines, curves, and spotty objects. 
 
-### Main pages of Wiki to start with:
+**Main pages of Wiki to start with:**
 * **[[How to install plugin]]**
 * **[[How to use plugin]]**
 * **[[How to cite plugin?]]**
 
 <br />
 
-Content:
+**Content:**
 * **[[View/Crop panel]]**
 * **[[ROI manager]]** 
 * **[[Semi-manual tracing]]**
