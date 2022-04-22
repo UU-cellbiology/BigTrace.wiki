@@ -1,3 +1,10 @@
+## 0.0.4
+large update, alpha release;
+- added Groups for ROIS;
+- help tab;
+- specifications for the voxel size/tracing parameters in 3D;
+- option to trace curve outside of crop area; 
+
 ## 0.0.3
 - added multicolor image support (still they should be 8-bit);
 - added zoom-in by click option (shortcut D) / and zoom-in box size adjustment in options;
