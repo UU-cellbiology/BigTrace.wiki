@@ -48,7 +48,7 @@ At the top of the **Tracing** tab you can choose what type of tracings (ROIs) yo
 
 The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advice to put left hand fingers on them.
 
-* <kbd>F</kbd> adds a new point. In _point_ mode adds now point to ROI list. In _polyline_ mode, if a polyline ROI is selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
+* <kbd>F</kbd> adds a new point. In _point_ mode adds a point to ROI list. In _polyline_ mode, if a polyline ROI is selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
 * <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
 * <kbd>H</kbd> deselect ROI/stop tracing (same as button).
 * <kbd>Y</kbd> reversed ends of polyline/semi-auto trace ROIs, making another end active.
