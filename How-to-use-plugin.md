@@ -46,4 +46,14 @@ At the top of the **Tracing** tab you can choose what type of tracings (ROIs) yo
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight segments)
 3. ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) semi-auto curve trace
 
-Shortcuts to add 
+The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advice to put left hand fingers on them.
+
+* <kbd>F</kbd> adds a new point. In _point_ mode adds now point to ROI list. In _polyline_ mode, if a polyline ROI is selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
+* <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
+* <kbd>H</kbd> deselect ROI/stop tracing (same as button).
+
+To draw ROIs plugin using intensity/volume from the **channel** selected in the "Active" drop-down list.
+
+For the rest of (non-obvious) buttons/functions please refer to a separate pages: [[Groups]], [[Semi-auto tracing]] and [[Settings]]. 
+
+List of all main shortcuts is shown on the bottom tab, more explanation is available at [[Main shortcuts]] page.
