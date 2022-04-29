@@ -1,6 +1,6 @@
-Semi-auto tracing mode ![semi-auto tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) traces curves between user selected points.
+Semi-auto tracing mode ![semi-auto tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) traces curves between a sequence of user-selected points.
 
-In this, when new point/ROI is started (with <kbd>F</kbd>), plugin switches to "TraceBox" mode, i.e. it zooms-in to the clicked point and shows a TraceBox around this point. TraceBox is a special sub-volume of original data. 
+In this mode, when new point/ROI is started (with <kbd>F</kbd>), plugin switches to "TraceBox" mode, i.e. it zooms-in to the clicked point and shows a TraceBox around this point. TraceBox is a special sub-volume of original data. 
 
 ![start tracing](https://katpyxa.info/software/BigTrace/BigTrace_start_tracing.gif)
 
@@ -8,15 +8,15 @@ The image shown inside TraceBox is not the voxel original data, but rather "curv
 
 One can keep **adding new points** inside current location of the TraceBox using <kbd>F</kbd> shortcut. In this mode plugin will try to find most optimal path through the volume connecting last points.
 
-Last tip point can be **removed** using <kbd>G</kbd> shortcut.
+Last added (tip) point of the trace can be **removed** using <kbd>G</kbd> shortcut.
 
-**Advance TraceBox forward** happens with <kbd>T</kbd> shortcut.
+**Advance TraceBox forward** happens with <kbd>T</kbd> shortcut. It moves TraceBox so it is positioned around the last added point.
 
-**Reverse** active tracing point of current curve with <kbd>Y</kbd> shortcut.
+**Reverse** active tracing point of current curve with <kbd>Y</kbd> shortcut. The other end (tip) of the trace becomes active.
 
 **Straight line** connection/segment (not tracing) can be added with <kbd>R</kbd> shortcut.
 
-**Finish/deseclect** current tracing with <kbd>H</kbd> shortcut.
+**Finish/deseclect** current tracing with <kbd>H</kbd> shortcut. 
 
 Since algorithm connecting points sometimes gives weird results, especially trying to jump over gaps in lines, in some areas straight line <kbd>R</kbd> connection works better.
 
