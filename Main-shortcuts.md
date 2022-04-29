@@ -1,6 +1,6 @@
 ### ROI manager/Tracing
 
-* <kbd>F</kbd> adds a new point. In _point_ mode adds a point to ROI list. In _polyline_ mode, if a polyline ROI is selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
+* <kbd>F</kbd> adds a new point. In _point_ mode just adds a point ROI to the list. In _polyline_ mode, if a polyline ROI is already selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
 * <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
 * <kbd>H</kbd> deselect ROI/stop tracing (same as button).
 * <kbd>Y</kbd> reversed ends of polyline/semi-auto trace ROIs, making another end active.
