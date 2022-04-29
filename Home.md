@@ -12,7 +12,7 @@ At the current moment, it provides a pretty basic interface with 3D ROIs (points
 <br />
 
 **Content:**
-* **[[ROI manager]]** 
+* **[[Main shortcuts]]** 
 * **[[Semi-auto tracing]]**
 * **[[Groups]]**
 * **[[Settings]]**
