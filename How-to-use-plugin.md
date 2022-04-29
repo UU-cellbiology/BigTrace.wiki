@@ -10,7 +10,7 @@ After choosing a file, the plugin will start and show two windows:
 
 ## Navigation  
 
-Let's start with the left window. Basic navigation (rotation, zoom, etc) happens using the same interface as BigDataViewer ([here is description](https://imagej.net/plugins/bdv/#basic-navigation)). It is helpful to study shortcuts via link to browse datasets easily. 
+Let's start with the left (viewer) window. Basic navigation (rotation, zoom, etc) happens using the same interface as BigDataViewer ([here is description](https://imagej.net/plugins/bdv/#basic-navigation)). It is helpful to study navigation interface via link to browse datasets easily. 
 
 Since left/right mouse buttons are reserved for navigation, the majority of additional functionality is implemented by positioning a mouse pointer to a desired space of the viewer and pressing specific keyboard buttons (so they serve as "extra" mouse buttons).  
 
@@ -24,9 +24,9 @@ Additional navigation shortcuts:
 * button <kbd>2</kbd> - zoom out and align YZ plane with screen view
 
 Brightness/contrast as well as LUT of sources (channels) can be adjusted using <kbd>S</kbd> shortcut, as in BDV.  
-The first source in the appearing menu is a "dummy", used internally, so just ignore it. 
+The first source in the appearing menu is a "dummy", it is used only internally, so just ignore it. 
 
-The plugin will try to read colors of LUTs and current brightness/contrast values from the opened tif file and display dataset accordingly.
+The plugin will try to read the colors of LUTs and current brightness/contrast values from the opened tif file and display dataset accordingly.
 
 ## BigTrace panel
 The panel is "free-floating" and can be positioned independently anywhere on a screen.
@@ -46,14 +46,14 @@ At the top of the **Tracing** tab you can choose what type of tracings (ROIs) yo
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight segments)
 3. ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) semi-auto curve trace
 
-The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advice to put left hand fingers on them.
+The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advise to keep left-hand fingers on them.
 
-* <kbd>F</kbd> adds a new point. In _point_ mode adds a point to ROI list. In _polyline_ mode, if a polyline ROI is selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
+* <kbd>F</kbd> adds a new point. In _point_ mode just adds a point ROI to the list. In _polyline_ mode, if a polyline ROI is already selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
 * <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
 * <kbd>H</kbd> deselect ROI/stop tracing (same as button).
 * <kbd>Y</kbd> reversed ends of polyline/semi-auto trace ROIs, making another end active.
 
-To draw ROIs plugin using intensity/volume from the **channel** selected in the "Active" drop-down list.
+In the case of multicolor images, which source (channel) is used to make a ROI is determined by **channel** selected in the "Active" drop-down list.
 
 For the rest of (non-obvious) buttons/functions please refer to a separate pages: [[Groups]], [[Semi-auto tracing]] and [[Settings]]. 
 
