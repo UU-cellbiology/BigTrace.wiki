@@ -12,9 +12,8 @@ At the current moment, it provides a pretty basic interface with 3D ROIs (points
 <br />
 
 **Content:**
-* **[[View/Crop panel]]**
 * **[[ROI manager]]** 
-* **[[Semi-manual tracing]]**
+* **[[Semi-auto tracing]]**
 * **[[Groups]]**
 * **[[File format]]**
 
