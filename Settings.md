@@ -19,3 +19,5 @@ Basically it is a SD of Gaussian Derivative convolution filters for each dimensi
 **Trace box screen fraction (0-1)**:  How much plugin should zoom in to the TraceBox. In case of 1 TraceBox will occupy the whole viewer window.
 
 **Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with <kbd>T</kbd>) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or center of the box (value 0).
+
+**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
