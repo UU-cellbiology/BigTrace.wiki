@@ -26,4 +26,6 @@ TraceBox **brightness/contrast**/LUT can be adjusted as with other sources (shor
 
 TraceBox parameters (size, advance degree, Hessian smoothing factors, etc) can be adjusted in **[[Settings]]**.
 
+Zoomin/out shortcuts (<kbd>D</kbd> and <kbd>C</kbd>) are still working in this trace mode.
+
 Depending on the size of TraceBox and computer's performance it can take some time for TraceBox to appear, check the progress bar at the bottom of BigTrace panel.
