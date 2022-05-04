@@ -6,7 +6,8 @@ To use this plugin you would need to install the latest version of [Fiji](http:/
 * press "Add update site" button and put the following link there https://sites.imagej.net/Ekatrukha/
 * tick a check box next to it.
 
-**Not recommended** way is to copy needed jar files to the _jar_ folder of FIJI, you would need:
+**If this method didn't work**, try alternative way. Make sure you have BDV installed, it should appear in _Plugins_-> _BigDataViewer_.  
+Copy a required set of jar files to the _jar_ folder of FIJI, you would need:
 * [bigtrace-0.0.4.jar](https://github.com/ekatrukha/BigTrace/raw/main/target/bigtrace-0.0.4.jar)
 * [bigvolumeviewer-0.2.0.jar](https://maven.scijava.org/content/repositories/public/sc/fiji/bigvolumeviewer/0.2.0/bigvolumeviewer-0.2.0.jar)
 * [flatlaf-2.0.jar](https://repo1.maven.org/maven2/com/formdev/flatlaf/2.0/flatlaf-2.0.jar)
