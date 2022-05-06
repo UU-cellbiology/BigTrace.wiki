@@ -1,3 +1,7 @@
+## 0.0.5
+- orientation of vectors is included into semi-auto tracing;
+- fixed Groups loading list update;
+
 ## 0.0.4
 large update, alpha release;
 - added Groups for ROIS;
