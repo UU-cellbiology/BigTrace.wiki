@@ -28,7 +28,7 @@ End of BigTrace ROIs
 
 Each ROI description starts with information about its appearance and type:
 ```
-Type	Point               // (or Polyline or Line Trace)		
+Type	Point               // (or Polyline or LineTrace)		
 Name	polyl1479209238			
 GroupInd	0 	    // (Group index starting from 0)		
 PointSize	6	    // (in voxel units)
