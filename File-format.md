@@ -50,9 +50,10 @@ Vertices	5
 ```
 
 Here in case of **Polyline** we have 5 points, so there are five subsequent lines  
-with X, Y, Z and T coordinates (T for now is always 0, since timelapse is not supported).  
+with X, Y, Z and T coordinates (T for now is always 0, since timelapse is not supported). 
+Vertices are ordered by the time of addition. 
 
-The **LineTrace** ROIs description also starts with list of vertices (points clicked by user, same XYZT format):
+The **LineTrace** ROIs description also starts with list of vertices (points clicked by user, same XYZT format). Again, they are ordered by addition:
 ```
 Vertices	5		
 163	227	140	0
@@ -61,7 +62,9 @@ Vertices	5
 204	59	65	0
 216	15	45	0
 ```
-But in addition, after that, it has coordinates of segments connecting these vertices.  
+After that section, it has coordinates of segments connecting these vertices.
+I.e. segment 1 connects vertices 1 and 2, segment 2 -> vertices 2 and 3, etc.  
+  
 These segments are made from a different number of points themself, specified in the `Points` field.
 In this example above, there are 5 points, so there should be 4 connecting segments:
 ```
