@@ -1,5 +1,5 @@
 ## 0.0.5
-- double click on the same spot exception in Polyline mode is fixed (thanks to Oane Gros feedback);
+- exception caused by addition of the point with the same coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
 - orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
 
