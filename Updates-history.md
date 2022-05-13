@@ -1,5 +1,6 @@
 ## 0.0.5
-- orientation of vectors is included into semi-auto tracing;
+- double click on the same spot exception in Polyline mode is fixed (thanks to Oane Gros feedback);
+- orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
 
 ## 0.0.4
