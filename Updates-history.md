@@ -2,6 +2,7 @@
 - exception caused by addition of the point with the same coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
 - orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
+- refactor ROI loading, some bug fixes;
 
 ## 0.0.4
 large update, alpha release;
