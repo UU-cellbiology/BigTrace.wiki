@@ -1,5 +1,6 @@
 ## 0.0.5
-- exception caused by addition of the point with the same coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
+- added 16- and 32-bit TIF images support; 
+- exception caused by the addition of the point with the same coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
 - orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
 - refactor ROI loading, some bug fixes;
