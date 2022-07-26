@@ -1,6 +1,6 @@
 ## 0.0.5
 - "Measure" tab is added, including curve characteristics measurement settings and "Plot Profile" button;
-- added 16- and 32-bit TIF images support; 
+- added 16- and 32-bit TIF images support. For now, 32-bit just gets rescaled using min and max to 16-bit, so measurements give these rescaled results;
 - exception caused by the addition of the point with the same coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
 - orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
