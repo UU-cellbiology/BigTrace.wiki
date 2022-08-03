@@ -8,7 +8,7 @@ The most important is that coordinates of points and lines are stored in **"pixe
 Here is a typical structure of ROI file.
 It starts with a block about **Groups**:
 ```
-BigTrace_groups	version	0.0.4		
+BigTrace_groups	version	0.0.5		
 GroupsNumber	2			
 BT_Group	1			
 Name	*undefined*
@@ -29,7 +29,8 @@ BT_Roi	2
 ....ROI parameters ....
 End of BigTrace ROIs
 ```
-The header contains **voxel's scale** information and its **units**. 
+The header contains **voxel's scale** information and its **units**.  
+
 Upon loading ROI file it will be applied to the current dataset (see [View/Crop](https://github.com/ekatrukha/BigTrace/wiki/How-to-use-plugin#viewcrop-tab) panel). 
 
 Each ROI description starts with information about its appearance and type:
