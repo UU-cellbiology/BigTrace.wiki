@@ -3,6 +3,7 @@ Major update
 - "Measure" tab is added, including curve characteristics measurement settings and "Plot Profile" button;
 - added a general smoothing parameter for displaying and measuring shapes (size of moving average window);  
 - added 16- and 32-bit TIF images support. For now, 32-bit just gets rescaled using min and max to 16-bit, so measurements give these rescaled results;
+- in "trace mode" added **V** shortcut that starts a new trace;
 - exception caused by the addition of the point with the exact coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
 - orientation of vectors is included in semi-auto tracing;
 - fixed Groups loading list update;
