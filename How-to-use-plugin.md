@@ -1,12 +1,12 @@
 Upon start plugin will ask to open image file.
 
-Currently (as of v.0.0.4) only 8-bit [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks are supported (without timelapse).
+Currently (as of 0.0.5) the plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks in TIFF format (without timelapse).
 
 After choosing a file, the plugin will start and show two windows: 
 * [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) showing maximum intensity projection of the loaded image and 
 * a control panel of BigTrace.
 
-![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start.png)
+![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start_v0.0.5.png)
 
 ## Navigation  
 
@@ -23,7 +23,7 @@ Additional navigation shortcuts:
 * button <kbd>1</kbd> - zoom out and align XY plane with screen view
 * button <kbd>2</kbd> - zoom out and align YZ plane with screen view
 
-Brightness/contrast as well as LUT of sources (channels) can be adjusted using <kbd>S</kbd> shortcut, as in BDV.  
+Brightness/contrast, as well as LUT of sources (channels), can be adjusted using <kbd>S</kbd> shortcut, as in BDV.  
 The first source in the appearing menu is a "dummy", it is used only internally, so just ignore it. 
 
 The plugin will try to read the colors of LUTs and current brightness/contrast values from the opened tif file and display dataset accordingly.
@@ -33,20 +33,20 @@ The panel is "free-floating" and can be positioned independently anywhere on a s
 
 It is made of multiple tabs. The upper one is: 
 ### View/Crop tab
-![ViewCrop panel](https://katpyxa.info/software/BigTrace/BigTrace_view_crop.png)
+![ViewCrop panel](https://katpyxa.info/software/BigTrace/BigTrace_view_crop_v0.0.5.png)
 
-It is kind of self-explanatory. Here you can specify dimensions of voxels, apply some crop to the dataset view, and toggle box/origin of coordinates mark around volume.
+It is kind of self-explanatory. Here you can specify dimensions of voxels, apply some crop to the dataset view (in voxel units), and toggle box/origin of coordinates mark around the image volume.
 
 ### Tracing tab
 
-![Tracing tab](https://katpyxa.info/software/BigTrace/BigTrace_tracing_tab.png)
+![Tracing tab](https://katpyxa.info/software/BigTrace/BigTrace_tracing_tab_v0.0.5.png)
 
 At the top of the **Tracing** tab you can choose what type of tracings (ROIs) you want to add:
 1. ![point button](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) single point
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight segments)
 3. ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) semi-auto curve trace
 
-The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advise to keep left-hand fingers on them.
+The addition and tracing of ROIs are managed by the following shortcuts/buttons. They are all arranged nearby on the keyboard (like arrow keys or WASD combination in computer games), so we advise keeping left-hand fingers on them.
 
 * <kbd>F</kbd> adds a new point. In _point_ mode just adds a point ROI to the list. In _polyline_ mode, if a polyline ROI is already selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
 * <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
@@ -55,6 +55,17 @@ The addition and tracing of ROIs are managed by the following shortcuts/buttons.
 
 In the case of multicolor images, which source (channel) is used to make a ROI is determined by **channel** selected in the "Active" drop-down list.
 
-For the rest of (non-obvious) buttons/functions please refer to a separate pages: [[Groups]], [[Semi-auto tracing]] and [[Settings]]. 
+For the rest of (non-obvious) buttons/functions please refer to a separate pages: [[Groups]], [[Semi-auto tracing]] and [[Roi Manager Settings]]. 
 
-List of all main shortcuts is shown on the bottom tab, more explanation is available at [[Main shortcuts]] page.
+### Measure tab
+
+
+![Measure tab](https://katpyxa.info/software/BigTrace/BigTrace_measuretab_v0.0.5.png)
+
+The **Measure** tab contains a ROI list synchronized with the list at the **Tracing** tab.  
+
+[[Measure Settings]] button on the top right of this panel specifies measurements.
+
+Plot Profile button ![plot profile button](https://katpyxa.info/software/BigTrace/BigTrace_but_line_profile.png) plots intensity profile along polyline/trace ROI (1 voxel thick at this moment).
+
+List of all main shortcuts is shown on the very bottom last tab, more detailed explanation is provided at [[Main shortcuts]] page.
