@@ -6,6 +6,7 @@
 * <kbd>Y</kbd> reversed ends of polyline/semi-auto trace ROIs, making another end active.
 * <kbd>T</kbd> in _semi-auto trace_ mode moves TraceBox, so it is positioned around last added point.
 * <kbd>R</kbd> in _semi-auto trace_ mode connects two points with a straight line, rather than a trace.
+* <kbd>V</kbd> in _semi-auto trace_ mode starts a new trace at the clicked location.
 
 ### Navigation
 
