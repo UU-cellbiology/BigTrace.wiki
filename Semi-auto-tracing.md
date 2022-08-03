@@ -26,7 +26,7 @@ If you want to edit/**continue** an existing trace, select it in the list first 
 
 TraceBox **brightness/contrast**/**LUT color** can be adjusted as with other sources (shortcut <kbd>S</kbd>), it is always the last source in the list.
 
-TraceBox parameters (size, advance degree, Hessian smoothing factors, etc) can be adjusted in **[[Settings]]**.
+TraceBox parameters (size, advance degree, Hessian smoothing factors, etc) can be adjusted in **[[Roi Manager Settings]]**.
 
 Zoomin/out shortcuts (<kbd>D</kbd> and <kbd>C</kbd>) are still working in this trace mode.
 
