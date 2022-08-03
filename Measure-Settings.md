@@ -1,8 +1,10 @@
 This dialog can be launched by ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button at the top right part of the Measure tab.
 
-**NB:** All current intensity **measurements** (including plot profiles) are performed on ROIs assuming their thickness is **1 voxel**, i.e. only centerline (in spite of ROI appearances).
+**NB: (v.0.0.5)** All current intensity **measurements** (including plot profiles) are performed on ROIs assuming their thickness is **1 voxel**, i.e. only centerline (in spite of ROI appearances).
 
-![Measure settings](https://katpyxa.info/software/BigTrace/BigTrace_measure_settings.png)
+**NB: (v.0.0.5)** Note, that 32-bit images are rescaled to 16-bit using their min and max values.
+
+![Measure settings](https://katpyxa.info/software/BigTrace/BigTrace_measure_settings_v0.0.5.png)
 
 All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/How-to-use-plugin#viewcrop-tab).
 
@@ -14,7 +16,7 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 * _Ends coordinates_ - XYZ coordinates of endpoints in space units;
 * _End-end direction_ - normalized vector (length equals one) of vector difference between endpoints;
 
-**Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers. 
-**Roi Shape Interpolation**
+**Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers (used in case of _Subvoxel_ shape, see below). 
 
-**NB:** Note, that 32-bit images are rescaled to 16-bit using their min and max values.
+**Roi Shape Interpolation** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in [[Roi Manager Settings]]. For implementation details, refer to the [[ROI shape interpolation]] page.
+
