@@ -17,7 +17,11 @@ End of BigTrace Groups
 ```
 Followed by **ROIs** information:
 ```
-BigTrace_ROIs	version	0.0.4
+BigTrace_ROIs	version	0.0.5
+ImageUnits	micron
+ImageVoxelWidth  0.1326897526490514
+ImageVoxelHeight 0.1326897526490514
+ImageVoxelDepth  0.3530060569122018
 ROIsNumber	3	
 BT_Roi	1	
 ....ROI parameters ....
@@ -25,6 +29,8 @@ BT_Roi	2
 ....ROI parameters ....
 End of BigTrace ROIs
 ```
+The header contains **voxel's scale** information and its **units**. 
+Upon loading ROI file it will be applied to the current dataset (see [View/Crop](https://github.com/ekatrukha/BigTrace/wiki/How-to-use-plugin#viewcrop-tab) panel). 
 
 Each ROI description starts with information about its appearance and type:
 ```
@@ -32,9 +38,9 @@ Type	Point               // (or Polyline or LineTrace)
 Name	polyl1479209238			
 GroupInd	0 	    // (Group index starting from 0)		
 PointSize	6	    // (in voxel units)
-PointColor	0	255	0	255 // (in RGB format)
+PointColor	0	255	0	255 // (alpha, RGB format 0-255)
 LineThickness	4          // (in voxel units)	
-LineColor	0	0	255	255 // (in RGB format)
+LineColor	0	0	255	255 // (alpha, RGB format 0-255)
 RenderType	1	       // (0 - center line, 1 - grid, 2 - surface)		
 SectorN	16
 ```
