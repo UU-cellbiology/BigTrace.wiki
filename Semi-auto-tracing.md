@@ -18,11 +18,13 @@ Last added (tip) point of the trace can be **removed** using <kbd>G</kbd> shortc
 
 **Finish/deseclect** current tracing with <kbd>H</kbd> shortcut. 
 
+**Start new trace** in the TraceBox mode with <kbd>V</kbd> shortcut. 
+
 Since algorithm connecting points sometimes gives weird results, especially trying to jump over gaps in lines, in some areas straight line <kbd>R</kbd> connection works better.
 
 If you want to edit/**continue** an existing trace, select it in the list first and press <kbd>F</kbd>, plugin will calculate and show TraceBox around the last added point. 
 
-TraceBox **brightness/contrast**/LUT can be adjusted as with other sources (shortcut <kbd>S</kbd>), it is always the last source in the list.
+TraceBox **brightness/contrast**/**LUT color** can be adjusted as with other sources (shortcut <kbd>S</kbd>), it is always the last source in the list.
 
 TraceBox parameters (size, advance degree, Hessian smoothing factors, etc) can be adjusted in **[[Settings]]**.
 
