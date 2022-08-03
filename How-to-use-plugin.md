@@ -64,7 +64,7 @@ For the rest of (non-obvious) buttons/functions please refer to a separate pages
 
 The **Measure** tab contains a ROI list synchronized with the list at the **Tracing** tab.  
 
-[[Measure Settings]] button on the top right of this panel specifies measurements. 
+[[Measure Settings]] button on the top right of this panel specifies measurements, which will be performed **only on selected Measure channel**. 
 
 Plot Profile button ![plot profile button](https://katpyxa.info/software/BigTrace/BigTrace_but_line_profile.png) shows intensity profile along polyline/trace ROI.  
 
