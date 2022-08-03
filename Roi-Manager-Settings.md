@@ -9,6 +9,8 @@ Zoom-in (shortcut <kbd>D</kbd>) works in the following way. Clicking picks up a 
 
 **Zoom screen fraction (0-1)** is what size of the screen this box should occupy at the end of a zoom. 
 
+**ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. For details, see [[ROI shape interpolation]] page. 
+
 ## Tracing tab
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting intensity profile perpendicular to a curve in each dimension and fitting it with Gaussian function. SD of this Gaussian is the value that needed.   
