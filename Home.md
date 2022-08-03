@@ -15,7 +15,7 @@ At the current moment, it provides a pretty basic interface with 3D ROIs (points
 * **[[Main shortcuts]]** 
 * **[[Semi-auto tracing]]**
 * **[[Groups]]**
-* **[[Settings]]**
+* **[[Roi Manager Settings]]**
 * **[[File format]]**
 
 <br />
