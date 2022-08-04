@@ -10,7 +10,7 @@ This dialog can be launched by ![settings button](https://katpyxa.info/software/
 
 All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/How-to-use-plugin#viewcrop-tab).
 
-* _Length_ - ROI length (depends on ROI Shape interpolation);
+* _Length_ - ROI length (depends on [[ROI Shape interpolation]]);
 * _Distance between ends_ - the distance between endpoints;
 * _Mean intensity_ - average intensity along ROI (depends on both Shape and Intensity interpolation);
 * _SD intensity_ - standard deviation of the intensity along ROI (depends on both Shape and Intensity interpolation);
@@ -20,5 +20,5 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 
 **Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers (used in case of _Subvoxel_ shape, see below). 
 
-**Roi Shape Interpolation** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in [[Roi Manager Settings]]. For implementation details, refer to the [[ROI shape interpolation]] page.
+**[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in [[Roi Manager Settings]]. For implementation details, refer to the [[ROI shape interpolation]] page.
 
