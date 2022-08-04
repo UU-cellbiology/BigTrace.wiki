@@ -1,5 +1,12 @@
+**TL;DR (Summary):** 
+* **Voxel** mode of interpolation is more coarse-grained, and does not depend on _Intensity interpolation_;
+* **Subvoxel** mode is more smooth, but depends on _Intensity interpolation_ and _Smoothing window_;
+* Good _Smoothing window_ values are in the range between 3 and 7 points;
+
+**Detailed description:**   
+
 The loaded analyzed image (volume) consists of discrete blocks, called voxels (3D pixels). So it is basically a grid in XYZ space.     
-When the plugin creates ROIs, their defining shape points are specified and [stored](https://github.com/ekatrukha/BigTrace/wiki/File-format) with precision of this grid.   
+When the plugin creates ROIs, their defining shape points are specified and [[stored|File format]] with precision of this grid.   
 Basically, each point could be positioned only at the center of the grid's voxel cell.  
 But for visualization and analysis sometimes it is better to treat ROIs as more continuous or smooth shapes.  
 Therefore there are two main modes of ROI shape interpolation in the plugin: **voxel** (grid level) and **subvoxel** (continuous/smooth).   
@@ -13,3 +20,24 @@ Note, again, that currently measurements will ignore point size/radius and provi
 
 ### Polyline ROI
 
+Polyline ROI consists of a set of points that are connected by lines. Basically, only point coordinates are stored.   
+The selected mode of interpolation defines, how connecting lines are reconstructed.  And how measurements will be performed along those lines.  
+The picture below illustrates an example of Polyline ROI in 2D case. The ROI's set of points is specified by blue dots and there is a voxel grid. In this case, for the illustration, the voxel depth value is large than the voxel height. 
+
+![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
+
+In the case of **voxel** interpolation, lines between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
+The last link provides detailed info, but it is just a way to draw a continuous line on a grid.   
+In this case points (intensity) values sampled along the lines are positioned at the centers of voxels (shown in purple on a picture below), so there is no need for intensity interpolation.
+
+![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
+
+In the case of **subvoxel** interpolation, lines between points will be sampled continuously   
+(with a step approximately equal to the smallest voxel dimension, cyan color below).   
+So intensity values at these locations will be calculated according to _Intensity interpolation_ parameter.
+
+![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png)  
+
+Since its shape is pretty straightforward, _Smoothing window_ parameter is not used for PolyLine ROI.
+
+### Curve/line trace ROI
