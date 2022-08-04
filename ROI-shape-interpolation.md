@@ -41,3 +41,17 @@ So intensity values at these locations will be calculated according to _Intensit
 Since its shape is pretty straightforward, _Smoothing window_ parameter is not used for PolyLine ROI.
 
 ### Curve/line trace ROI
+
+Curve trace ROI created during [[Semi-auto tracing]] by design already represents a sequence of "voxel" points, which is directly used in **voxel** interpolation mode.
+
+![Trace ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/trace_2D.png) 
+
+In the **subvoxel** mode smoothing is applied to each coordinate using the running average window of a specified size. In the example below, magenta dots represent smoothing with the window of 7 points. As one can see, measurements require _Intensity interpolation_.
+
+![Trace ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/trace_subvoxel_smooth_2D.png) 
+  
+The smooth operation is applied to preserve the position of the ends of the trace. For that, for the first (and last) point the averaging window size is 1, for the second (and second before last) point it is equal to 3, and so on, until the window reaches the specified value.  
+
+The recommended size of the _Smoothing window_ parameter is in the range of 3-7 points. Since ROI appearance reflects this parameter, it is easy to spot artifacts. The large values of this parameter lead to "over smoothing", shown in an example below. 
+
+![Large smooth window artifact](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/smooth_short.gif)
