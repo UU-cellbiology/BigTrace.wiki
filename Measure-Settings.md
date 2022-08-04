@@ -2,6 +2,8 @@ This dialog can be launched by ![settings button](https://katpyxa.info/software/
 
 **NB: (v.0.0.5)** All current intensity **measurements** (including plot profiles) are performed on ROIs assuming their thickness is **1 voxel**, i.e. only centerline (in spite of ROI appearances).
 
+**NB: (v.0.0.5)** Measurements results depend on selected [[ROI Shape Interpolation]].
+
 **NB: (v.0.0.5)** Note, that 32-bit images are rescaled to 16-bit using their min and max values.
 
 ![Measure settings](https://katpyxa.info/software/BigTrace/BigTrace_measure_settings_v0.0.5.png)
