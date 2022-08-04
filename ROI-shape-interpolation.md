@@ -3,6 +3,8 @@
 * **Subvoxel** mode is more smooth, but depends on _Intensity interpolation_ and _Smoothing window_;
 * Good _Smoothing window_ values are in the range between 3 and 7 points;
 
+***
+
 **Detailed description:**   
 
 The loaded analyzed image (volume) consists of discrete blocks, called voxels (3D pixels). So it is basically a grid in XYZ space.     
