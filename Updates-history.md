@@ -1,5 +1,5 @@
 ## 0.0.6
-- added _AbstractRoi3D_ class and moved many methods there;
+- added _AbstractRoi3D_ class and moved many common methods there;
  
 ## 0.0.5
 Major update
