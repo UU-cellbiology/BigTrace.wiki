@@ -1,3 +1,6 @@
+## 0.0.6
+- added _AbstractRoi3D_ class and moved many methods there;
+ 
 ## 0.0.5
 Major update
 - "Measure" tab is added, including curve characteristics measurement settings and "Plot Profile" button;
