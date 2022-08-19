@@ -1,4 +1,5 @@
 ## 0.0.6
+- changed initial volume orientation (transform) at the start;
 - made a separate "Settings" button for the navigation panel;
 - some new parameters there: animation speed, mouse snap area;
 - added "**Zoom and crop**" option;
