@@ -1,6 +1,6 @@
 ## 0.0.6
 - added shortcut *3* for XZ view;
-- XY,YZ,XZ views now work on crop and TraceBox views;
+- XY, YZ, XZ views/shortcuts now work on cropped and TraceBox views;
 - shrank "Voxel size" panel;
 - added _Cross-Section ROI_ (or Plane) and possibility use it to slice volume in two;
 - added _AbstractRoi3D_ class and moved many common methods there;
