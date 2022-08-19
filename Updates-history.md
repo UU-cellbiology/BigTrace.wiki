@@ -1,4 +1,7 @@
 ## 0.0.6
+- made a separate "Settings" button for the navigation panel;
+- some new parameters there: animation speed, mouse snap area;
+- added "Zoom and crop" option;
 - added "remove crop" shortcut **X**;
 - added shortcut **3** for XZ view;
 - XY, YZ, XZ views/shortcuts now work on cropped and TraceBox views;
