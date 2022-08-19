@@ -1,16 +1,16 @@
 ## 0.0.6
 - added "remove crop" shortcut **X**;
-- added shortcut *3* for XZ view;
+- added shortcut **3** for XZ view;
 - XY, YZ, XZ views/shortcuts now work on cropped and TraceBox views;
 - shrank "Voxel size" panel;
-- added _Cross-Section ROI_ (or Plane) and possibility use it to slice volume in two;
+- added **Cross-Section ROI** (or Plane) and possibility use it to slice volume in two;
 - added _AbstractRoi3D_ class and moved many common methods there;
  
 ## 0.0.5
 Major update
-- "Measure" tab is added, including curve characteristics measurement settings and "Plot Profile" button;
+- "**Measure**" tab is added, including curve characteristics measurement settings and "**Plot Profile**" button;
 - added a general smoothing parameter for displaying and measuring shapes (size of moving average window);  
-- added 16- and 32-bit TIF images support. For now, 32-bit just gets rescaled using min and max to 16-bit, so measurements give these rescaled results;
+- added **16- and 32-bit TIF images support**. For now, 32-bit just gets rescaled using min and max to 16-bit, so measurements give these rescaled results;
 - in "trace mode" added **V** shortcut that starts a new trace;
 - added voxel dimension to ROIs file, plus it scales the dataset accordingly when ROI file is loaded (thanks to Oane Gros feedback);
 - exception caused by the addition of the point with the exact coordinates in Polyline mode is fixed (thanks to Oane Gros feedback);
@@ -20,14 +20,14 @@ Major update
 
 ## 0.0.4
 large update, alpha release;
-- added Groups for ROIS;
-- help tab;
-- specifications for the voxel size/tracing parameters in 3D;
+- added **Groups** for ROIS;
+- **help tab**;
+- specifications for the **voxel size**/tracing parameters in 3D;
 - option to trace curve outside of crop area; 
 
 ## 0.0.3
-- added multicolor image support (still they should be 8-bit);
-- added zoom-in by click option (shortcut D) / and zoom-in box size adjustment in options;
+- added **multicolor** image support (still they should be 8-bit);
+- added **zoom-in** by click option (shortcut **D**) / and zoom-in box size adjustment in options;
 - added reading image range from ImageJ tiff and setting it to display;
 - adjusted display range for each source/channels to [0..255];
 
