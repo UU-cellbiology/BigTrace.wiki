@@ -1,11 +1,11 @@
 ## 0.0.6
 - made a separate "Settings" button for the navigation panel;
 - some new parameters there: animation speed, mouse snap area;
-- added "Zoom and crop" option;
-- added "remove crop" shortcut **X**;
+- added "**Zoom and crop**" option;
+- added "**remove crop**" shortcut **X**;
 - added shortcut **3** for XZ view;
 - XY, YZ, XZ views/shortcuts now work on cropped and TraceBox views;
-- shrank "Voxel size" panel;
+- shrank and moved up "Voxel size" panel;
 - added **Cross-Section ROI** (or Plane) and possibility use it to slice volume in two;
 - added _AbstractRoi3D_ class and moved many common methods there;
  
