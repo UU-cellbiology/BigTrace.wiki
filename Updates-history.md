@@ -1,5 +1,6 @@
 ## 0.0.6
-- added Cross-Section ROI (or Plane) and possibility use it to slice volume in two;
+- shrinked "Voxel size" panel;
+- added _Cross-Section ROI_ (or Plane) and possibility use it to slice volume in two;
 - added _AbstractRoi3D_ class and moved many common methods there;
  
 ## 0.0.5
