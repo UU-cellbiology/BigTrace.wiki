@@ -1,4 +1,5 @@
 ## 0.0.6
+- added "remove crop" shortcut **X**;
 - added shortcut *3* for XZ view;
 - XY, YZ, XZ views/shortcuts now work on cropped and TraceBox views;
 - shrank "Voxel size" panel;
