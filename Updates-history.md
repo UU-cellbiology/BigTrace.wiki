@@ -1,4 +1,4 @@
-## 0.1.0
+## 0.1.0 (coming soon)
 Major update. Moved to a modified version of [BVV](https://github.com/ekatrukha/bvv-playground), which allowed:
 - much faster crop without lag (now in shaders);
 - new "brightness and color" dialog;
