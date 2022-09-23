@@ -3,7 +3,7 @@ Major update. Moved to a modified version of [BVV](https://github.com/ekatrukha/
 - much faster crop without lag (now in shaders);
 - new "brightness and color" dialog;
 - possibility to switch from "max intensity" to "volumetric" rendering (shortcut **P**);
-- extra "dummy" channel is removed;
+- first extra "dummy" channel is now removed, hopefully less confusion;
 
 Other changes:
 - changed initial volume orientation (transform) at the start;
