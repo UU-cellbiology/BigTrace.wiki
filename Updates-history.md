@@ -1,4 +1,4 @@
-## 0.0.6
+## 0.1.0
 - changed initial volume orientation (transform) at the start;
 - made a separate "Settings" button for the navigation panel;
 - some new parameters there: animation speed, mouse snap area;
@@ -9,6 +9,7 @@
 - shrank and moved up "Voxel size" panel;
 - added **Cross-Section ROI** (or Plane) and possibility use it to slice volume in two;
 - added _AbstractRoi3D_ class and moved many common methods there;
+- fixed decimal separator issue with opacity value in the settings;
  
 ## 0.0.5
 Major update
