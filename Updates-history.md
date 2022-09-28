@@ -1,11 +1,12 @@
-## 0.1.0 (coming soon)
+## 0.1.0
 Major update. Moved to a modified version of [BVV](https://github.com/ekatrukha/bvv-playground), which allowed:
 - much faster crop without lag (now in shaders);
 - new "brightness and color" dialog;
 - possibility to switch from "max intensity" to "volumetric" rendering (shortcut **P**);
-- first extra "dummy" channel is now removed, hopefully less confusion;
+- first extra "dummy" channel is now removed (so hopefully, less confusion);
 
 Other changes:
+- works with BigDataViewer XML/HDF5 files;
 - changed initial volume orientation (transform) at the start;
 - made a separate "Settings" button for the navigation panel;
 - some new parameters there: animation speed, mouse snap area;
