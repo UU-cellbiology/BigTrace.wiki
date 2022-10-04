@@ -1,3 +1,16 @@
+## 0.1.3
+bug fix
+- floating point decimator in the voxel size is now permanently dot and does not depend on the system settings.
+
+## 0.1.2
+bug fixes
+- initial scaling transform of the volume is fixed;
+- brightness dialog spinners range is checked;
+
+## 0.1.1
+
+- fixed initial values of "brightness" sliders to be equal to internally specified by the plugin;
+
 ## 0.1.0
 Major update. Moved to a modified version of [BVV](https://github.com/ekatrukha/bvv-playground), which allowed:
 - much faster crop without lag (now in shaders);
