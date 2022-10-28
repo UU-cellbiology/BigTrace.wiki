@@ -1,4 +1,5 @@
 ## 0.1.4 (coming soon)
+- added adjustable parameters for the BVV rendering in the start menu and "View/Crop" options;
 - adjusted Brightness/alpha settings of TraceBox are preserved during tracing;
 - the same brightness/alpha preservation also works now for the tracing channel;
 - added animation transition time as a configurable parameter.
