@@ -1,5 +1,7 @@
 ## 0.1.4 (coming soon)
-- added animation transition time as configurable parameter; 
+- adjusted Brightness/alpha settings of TraceBox are preserved during tracing;
+- the same brightness/alpha preservation also works now for the tracing channel;
+- added animation transition time as a configurable parameter.
 
 ## 0.1.3
 bug fix
