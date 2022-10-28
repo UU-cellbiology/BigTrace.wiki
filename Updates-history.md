@@ -1,3 +1,6 @@
+## 0.1.4 (coming soon)
+- added animation transition time as configurable parameter; 
+
 ## 0.1.3
 bug fix
 - floating point decimator in the voxel size is now permanently dot and does not depend on the system settings.
