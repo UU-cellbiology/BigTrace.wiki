@@ -1,4 +1,6 @@
-## 0.1.4 (coming soon)
+## 0.1.4
+- added a possibility to export "Line profile" and "Coalignment" measurements of all ROIs to a csv file;
+- added "Coalignment" measurement, i.e. angle between a specified direction vector and all filament's points;
 - added name of the ROI Group to the measurements table;
 - added adjustable parameters for the BVV rendering in the start menu and "View/Crop" options;
 - adjusted Brightness/alpha settings of TraceBox are preserved during tracing;
