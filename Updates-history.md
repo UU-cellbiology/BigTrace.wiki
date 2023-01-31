@@ -28,7 +28,7 @@ Major update. Moved to a modified version of [BVV](https://github.com/ekatrukha/
 - first extra "dummy" channel is now removed (so hopefully, less confusion);
 
 Other changes:
-- works with BigDataViewer XML/HDF5 files;
+- works with **BigDataViewer XML/HDF5** files;
 - changed initial volume orientation (transform) at the start;
 - made a separate "Settings" button for the navigation panel;
 - some new parameters there: animation speed, mouse snap area;
