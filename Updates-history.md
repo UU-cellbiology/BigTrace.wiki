@@ -1,3 +1,6 @@
+## 0.1.5 (work in progress)
+- changed visualization of LineTrace to one continuous segment.
+
 ## 0.1.4
 - added a possibility to export "Line profile" and "Coalignment" measurements of all ROIs to a csv file;
 - added "Coalignment" measurement, i.e. angle between a specified direction vector and all filament's points;
