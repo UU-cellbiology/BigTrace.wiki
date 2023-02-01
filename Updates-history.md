@@ -1,4 +1,5 @@
 ## 0.1.5 (work in progress)
+- changed icons for Line Profile and measurements export;
 - changed visualization of LineTrace to one continuous segment.
 
 ## 0.1.4
