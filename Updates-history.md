@@ -3,7 +3,7 @@
 - refactored VisPolyLineScaled module, hopefully easier to read/better organized;
 - immediate update of ROIs render on interpolation settings change;
 - changed icons for Line Profile and measurements export;
-- changed visualization of LineTrace to one continuous segment.
+- changed visualization of LineTrace3D to one continuous segment.
 
 ## 0.1.4
 - added a possibility to export "Line profile" and "Coalignment" measurements of all ROIs to a csv file;
