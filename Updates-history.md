@@ -1,4 +1,5 @@
 ## 0.1.5 (work in progress)
+- refactored VisPolyLineScaled module, hopefully easier to read/better organized;
 - immediate update of ROIs render on interpolation settings change;
 - changed icons for Line Profile and measurements export;
 - changed visualization of LineTrace to one continuous segment.
