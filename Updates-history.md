@@ -1,6 +1,7 @@
 ## 0.1.5 (work in progress)
+- added automatic dataset centering in the 3D view window upon voxel size change;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
-- refactored VisPolyLineScaled module, hopefully easier to read/better organized;
+- refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
 - immediate update of ROIs render on interpolation settings change;
 - changed icons for Line Profile and measurements export;
 - changed visualization of LineTrace3D to one continuous segment.
