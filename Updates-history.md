@@ -1,5 +1,5 @@
 ## 0.1.5 (work in progress)
-- curve-like ROIs thickness is now independent on voxel anisotropy, defined in smallest voxel size;
+- displayed curve-like ROIs thickness is now independent of voxel anisotropy. It is measured in smallest voxel size units;
 - added automatic dataset centering in the 3D view window upon voxel size change;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
 - refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
