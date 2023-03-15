@@ -1,5 +1,9 @@
 ## 0.1.5 (work in progress)
-- displayed curve-like ROIs thickness is now independent of voxel anisotropy. It is measured in smallest voxel size units;
+- added more digits to voxel size panel;
+- added a "straighten line" option to extract the volume along a curve;
+- Line profile and intensity measurements are now done based on resampling the original curve with a step of the smallest voxel dimension;
+- resampling happens based on linear interpolation for voxel/subvoxel modes;
+- displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in smallest voxel size units;
 - added automatic dataset centering in the 3D view window upon voxel size change;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
 - refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
@@ -10,7 +14,7 @@
 ## 0.1.4
 - added a possibility to export "Line profile" and "Coalignment" measurements of all ROIs to a csv file;
 - added "Coalignment" measurement, i.e. angle between a specified direction vector and all filament's points;
-- added name of the ROI Group to the measurements table;
+- added the name of the ROI Group to the measurements table;
 - added adjustable parameters for the BVV rendering in the start menu and "View/Crop" options;
 - adjusted Brightness/alpha settings of TraceBox are preserved during tracing;
 - the same brightness/alpha preservation also works now for the tracing channel;
