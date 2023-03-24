@@ -2,14 +2,18 @@
 Major update concerning curves' shapes interpolation and measurements:
 
 - added **Spline** interpolation option and resampling along the arclength;
-- added more digits to voxel size panel;
-- added a "**straighten curve**" option to extract the volume along a curve;
-- Line profile and intensity measurements are now done based on resampling the original curve with a step of the smallest voxel dimension;
+- added a "**straighten curve**" option to extract the volume along a curve (using RMF);
+- rewrote generation of contours built around curves using "[rotation minimizing frame](https://math.stackexchange.com/questions/2843307/getting-consistent-normals-along-a-3d-bezier-curve)" (RMF). Implemented two methods for that [Wang et al 2008](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Computation-of-rotation-minimizing-frames.pdf) and experimental;
+- Line profile intensity/coalignment measurements are now done based on resampling the original curve with a step of the smallest voxel dimension (depending on shape interpolation);
 - resampling happens based on linear interpolation for voxel/subvoxel modes;
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
+
+Other changes:
 - added automatic dataset centering in the 3D view window upon voxel size change;
+- added more digits to voxel size panel;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
 - refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
+- VisPolyLineScaled now requires tangents at point locations;
 - immediate update of ROIs render on interpolation settings change;
 - changed icons for Line Profile and measurements export;
 - changed visualization of LineTrace3D to one continuous segment.
