@@ -1,9 +1,12 @@
-## 0.1.5 (work in progress)
+## 0.2.0 (work in progress)
+Major update concerning curves' shapes interpolation and measurements:
+
+- added **Spline** interpolation option and resampling along the arclength;
 - added more digits to voxel size panel;
-- added a "straighten line" option to extract the volume along a curve;
+- added a "**straighten curve**" option to extract the volume along a curve;
 - Line profile and intensity measurements are now done based on resampling the original curve with a step of the smallest voxel dimension;
 - resampling happens based on linear interpolation for voxel/subvoxel modes;
-- displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in smallest voxel size units;
+- displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
 - added automatic dataset centering in the 3D view window upon voxel size change;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
 - refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
