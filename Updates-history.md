@@ -7,6 +7,7 @@ Major update concerning curves' shapes interpolation and measurements:
 - Line profile intensity/coalignment measurements are now done based on resampling the original curve with a step of the smallest voxel dimension (depending on shape interpolation);
 - resampling happens based on linear interpolation for voxel/subvoxel modes;
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
+- new **shortcut** "**select ROI by clicking on the volume**" with **E**; 
 
 Other changes:
 - added automatic dataset centering in the 3D view window upon voxel size change;
