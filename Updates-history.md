@@ -1,15 +1,16 @@
 ## 0.2.0 (work in progress)
 Major update concerning curves' shapes interpolation and measurements:
 
+- new **shortcut** "**select ROI by clicking on the volume**" with **E**; 
 - added **Spline** interpolation option and resampling along the arclength;
 - added a "**straighten curve**" option to extract the volume along a curve (using RMF);
 - rewrote generation of contours built around curves using "[rotation minimizing frame](https://math.stackexchange.com/questions/2843307/getting-consistent-normals-along-a-3d-bezier-curve)" (RMF). Implemented two methods for that [Wang et al 2008](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Computation-of-rotation-minimizing-frames.pdf) and experimental;
 - Line profile intensity/coalignment measurements are now done based on resampling the original curve with a step of the smallest voxel dimension (depending on shape interpolation);
 - resampling happens based on linear interpolation for voxel/subvoxel modes;
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
-- new **shortcut** "**select ROI by clicking on the volume**" with **E**; 
 
 Other changes:
+- option to specify distance between curve's pipe contours in wireframe render mode; 
 - added automatic dataset centering in the 3D view window upon voxel size change;
 - added more digits to voxel size panel;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
