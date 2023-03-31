@@ -10,9 +10,10 @@ Major update concerning curves' shapes interpolation and measurements:
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
 
 Other changes:
-- option to specify distance between curve's pipe contours in wireframe render mode; 
+- for linear intensity interpolation now _ClampingNLinearInterpolatorFactory_ is used;
+- option to specify the distance between curve's pipe contours in wireframe render mode; 
 - added automatic dataset centering in the 3D view window upon voxel size change;
-- added more digits to voxel size panel;
+- added more digits to the voxel size panel;
 - separated construction of cylindrical pipe's contours around polyline to geometry.Pipe3D class;
 - refactored VisPolyLineScaled module, hopefully, now it is easier to read and it is better organized;
 - VisPolyLineScaled now requires tangents at point locations;
