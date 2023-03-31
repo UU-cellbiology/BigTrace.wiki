@@ -10,6 +10,7 @@ Major update concerning curves' shapes interpolation and measurements:
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
 
 Other changes:
+- renamed _Subvoxel_ mode to _Smooth_;
 - for linear intensity interpolation now _ClampingNLinearInterpolatorFactory_ is used;
 - option to specify the distance between curve's pipe contours in wireframe render mode; 
 - added automatic dataset centering in the 3D view window upon voxel size change;
