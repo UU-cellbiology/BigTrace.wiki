@@ -4,7 +4,7 @@ The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-i
 For images that do not fit into computer's memory (RAM), it is recommended to first [[Convert large dataset to BDV format]], before opening them in BigTrace.
 
 After choosing a file, the plugin will start and show two windows: 
-* [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) showing maximum intensity projection of the loaded image and 
+* [BigVolumeViewer](https://github.com/ekatrukha/bvv-playground) showing maximum intensity projection of the loaded image and 
 * a control panel of BigTrace.
 
 ![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start_v0.0.5.png)
