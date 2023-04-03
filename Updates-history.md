@@ -1,6 +1,7 @@
 ## 0.2.0 (work in progress)
 Major update concerning curves' shapes interpolation and measurements:
 
+- line profile and intensity measurements now take into account "curve thickness" parameter;
 - new **shortcut** "**select ROI by clicking on the volume**" with **E**; 
 - added **Spline** [interpolation](https://github.com/ekatrukha/BigTrace/blob/main/src/main/java/bigtrace/geometry/SplineCurve3D.java) option and resampling along the arclength;
 - added a "**straighten curve**" option to extract the volume along a curve (using RMF);
@@ -10,6 +11,7 @@ Major update concerning curves' shapes interpolation and measurements:
 - displayed curve-like ROIs' thickness is now independent of voxel anisotropy. It is measured in **smallest voxel size** units;
 
 Other changes:
+- ROI and line profile measurements are running in a separate thread now;
 - joined many common _PolyLine3D_ and _LineTrace3D_ functions to _AbstractCurve3D_ class;
 - renamed _Subvoxel_ mode to _Smooth_;
 - for linear intensity interpolation now _ClampingNLinearInterpolatorFactory_ is used;
