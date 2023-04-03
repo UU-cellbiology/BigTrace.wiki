@@ -1,11 +1,11 @@
-Upon start, the plugin will ask to select an image file.
+First run _Plugins-> BigTrace X.X.X->Open TIF/BDV(xml) volume_ command to open an image file.
 
 The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks in TIFF or HDF5/XML [BDV](https://imagej.net/plugins/bdv/) format. At the moment (v.0.2.0) time option is not supported yet. 
 
 For images that do not fit into the computer's memory (RAM), it is recommended to first [[Convert large dataset to BDV format]], before opening them in BigTrace.
 
-After choosing a file, the plugin will start and show two windows: 
-* [BigVolumeViewer](https://github.com/ekatrukha/bvv-playground) showing maximum intensity projection of the loaded image and 
+After choosing a file, the plugin will load the dataset and show two windows: 
+* [BigVolumeViewer](https://github.com/ekatrukha/bvv-playground) showing 3D volume rendering of the loaded image and 
 * a control panel of BigTrace.
 
 ![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start_v0.0.5.png)
