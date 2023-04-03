@@ -1,6 +1,7 @@
 Upon start plugin will ask to open image file.
 
-Currently (as of 0.0.5) the plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks in TIFF format (without timelapse).
+The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks (no time) in TIFF or HDF5/XML [BDV](https://imagej.net/plugins/bdv/) format.  
+For images that do not fit into computer's memory (RAM), it is recommended to first [[Convert large dataset to BDV format]], before opening them in BigTrace.
 
 After choosing a file, the plugin will start and show two windows: 
 * [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) showing maximum intensity projection of the loaded image and 
