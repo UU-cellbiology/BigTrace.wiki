@@ -8,7 +8,7 @@ After choosing a file, the plugin will load the dataset and show two windows:
 * [BigVolumeViewer](https://github.com/ekatrukha/bvv-playground) showing 3D volume rendering of the loaded image and 
 * a control panel of BigTrace.
 
-![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start_v0.0.5.png)
+![initial start view of BigTrace](https://katpyxa.info/software/BigTrace/BigTrace_start_v0.2.0.png)
 
 ## Navigation  
 
