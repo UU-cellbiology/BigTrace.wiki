@@ -33,5 +33,14 @@ The checkboxes on the right part of the box allow you to **group** channels toge
 
 ## Visibility & Grouping
 
-This dialog 
-The list of sources (channels) and their visibility/grouping can be further adjusted using BDV  Visibility & Grouping dialog by shortcut <kbd>F6</kbd>
+This dialog can be shown using <kbd>F6</kbd> shortcut.
+
+![Visibility & Grouping dialog](https://katpyxa.info/software/BigTrace/brightness/Vis_group.png) 
+ 
+
+It is pretty much the same as its [BDV version](https://imagej.net/plugins/bdv/#displaying-multiple-sources), follow the link for more information.   
+By default "**enable fused mode**" shows all active channels (otherwise just current).  
+You can toggle channel (source) visibility with corresponding checkboxes at the top. It can be handy to focus on one channel at a time.  
+
+
+**NB:** The channel for ROI selection/Measurements is specified in the BigTrace window "Active channel" box. Even if the channel is "not active" in this dialog, BigTrace will use its intensity volume to create/measure ROIs.
