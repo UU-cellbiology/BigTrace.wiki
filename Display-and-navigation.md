@@ -1,9 +1,26 @@
 The 3D dataset rendering happens using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) (or actually its [modified version](https://github.com/ekatrukha/bvv-playground)). It has a lot in common with BDV, including [basic navigation](https://imagej.net/plugins/bdv/#basic-navigation).   
 
 If after loading a dataset all you can see is a black cube, a standard way to proceed is to adjust   
-**[[Brightness and color (and opacity)]]** using shortcut <kbd>S</kbd>.
+**[[Brightness and color (and opacity)]]** using shortcut **`S`**.
 
 Once you see your dataset, to manipulate it in 3D, start with ([similar to BDV](https://imagej.net/plugins/bdv/#basic-navigation)):
-*  <kbd>Left Mouse button</kbd> drag anywhere on the canvas to rotate the volume.
-*  <kbd>Right Mouse button</kbd> anywhere on the canvas to translate the volume.
-* Use <kbd>⌃ Ctrl</kbd> + <kbd>⇧ Shift</kbd> +  <kbd>Mouse Wheel</kbd>, or <kbd>↑ Up</kbd> and <kbd>↓ Down</kbd> keys to zoom in and out.
+*  **`Left Mouse button`** drag anywhere on the canvas to rotate the volume.
+*  **`Right Mouse button`** anywhere on the canvas to translate the volume.
+* Use **`⌃ Ctrl`** + **`⇧ Shift`** +  **`Mouse Wheel`**, or **`↑ Up`** and **`↓ Down`** keys to zoom in and out.
+
+And for the rest (axis rotation, etc), please check the corresponding [BDV documentation](https://imagej.net/plugins/bdv/#basic-navigation).  It is helpful to study navigation shortcuts to browse datasets easily.
+
+Since left/right mouse buttons are reserved for navigation, the majority of additional functionality is implemented by positioning a mouse pointer to a desired space of the viewer and pressing specific keyboard buttons (so they serve as "extra" mouse buttons).
+
+The 3D view is a little bit more overwhelming compared to a single-slice view, there are extra tools to make navigation easier.
+
+## Zooming in/out, center
+
+By positioning the mouse cursor at the desired area of the canvas and pressing shortcut **`D`**, the viewer will **zoom in** to this point.  
+To **zoom-out** use the shortcut **`C`**.
+
+![zoom in and out](https://katpyxa.info/software/BigTrace/zoom/zoom_0.2.0.gif)
+
+The shortcut **`C`** can be useful in other cases, when you completely lost your volume, for example.
+
+ 
