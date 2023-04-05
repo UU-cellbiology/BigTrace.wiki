@@ -21,6 +21,11 @@ To **zoom-out** use the shortcut **`C`**.
 
 ![zoom in and out](https://katpyxa.info/software/BigTrace/zoom/zoom_0.2.0.gif)
 
-The shortcut **`C`** can be useful in other cases, when you completely lost your volume, for example.
+The shortcut **`C`** can be useful in other cases, when you completely lost your volume, for example. It is used to return "focus" on a currently visible part of the dataset.  
+
+The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in the [[Panel View/Crop]]. If the "_Crop volume when zooming in_" option of [[Panel View/Crop]] is activated, the plugin performs automatic clipping of the volume to the zoom box (see below). It can be helpful when there is a need to focus on some specific part of the volume.  
+
+![zoom and crop](https://katpyxa.info/software/BigTrace/zoom/zoom_crop_0.2.0.gif)
+
 
  
