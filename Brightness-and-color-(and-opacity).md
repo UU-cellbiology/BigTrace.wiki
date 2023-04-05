@@ -1,4 +1,4 @@
-You can show "Brightness and Color" dialog by using shortcut <kbd>S</kbd>:
+You can show "Brightness and Color" dialog by using shortcut **`S`**:
 
 ## Single channel 
 
@@ -14,7 +14,7 @@ Button "**set view colors:**" allows to specify LUT color.
 A checkbox on the left is used to synchronize the top pair of sliders (LUT) with the bottom pair (**α**), but not the other way around (see video below). In the beginning, it is usually helpful to find a proper intensity interval/gamma when they are synchronized and later fine-tune the opacity.
 ![brighntess dialog interaction](https://katpyxa.info/software/BigTrace/brightness/BC_sync.gif) 
 
-The initial min/max range in the sliders spans the whole intensity range, but you can change it using <kbd>>></kbd> button on the right.  
+The initial min/max range in the sliders spans the whole intensity range, but you can change it using **`>>`** button on the right.  
 
 ![brighntess dialog expanded](https://katpyxa.info/software/BigTrace/brightness/single_channel_exp_0.0.9.png) 
 
@@ -33,7 +33,7 @@ The checkboxes on the right part of the box allow you to **group** channels toge
 
 ## Visibility & Grouping
 
-This dialog can be shown using <kbd>F6</kbd> shortcut.
+This dialog can be shown using **`F6`** shortcut.
 
 ![Visibility & Grouping dialog](https://katpyxa.info/software/BigTrace/brightness/Vis_group.png) 
  
