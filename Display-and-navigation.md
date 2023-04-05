@@ -29,5 +29,13 @@ The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in 
 
 In this video, pressing **`D`** leads to a zoom-and-crop. Shortcut **`X`** removes the crop and **`C`** centers dataset in the viewer.
 
+Additional shortcuts that help to position the dataset to axis planes are:
+* button **`1`** - zoom out and align to XY plane;
+* button **`2`** - zoom out and align to YZ plane;
+* button **`3`** - zoom out and align to XZ plane;
+
+The rest of the display options (rendering method, voxel dimensions/anisotropy, volume clipping) are described   
+in detail on the **[[Panel View/Crop]]** page.
+
 
  
