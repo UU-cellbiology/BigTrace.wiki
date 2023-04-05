@@ -28,6 +28,15 @@ using a separate opacity ("**α** range") slider in the [[Brightness and color (
 
 ## Voxel size
 
+This subpanel specifies the dataset's voxel dimensions and physical units.  
+**NB:** Pay attention, all measurement results take these parameters into account. 
+
 ## Crop
+
+This subpanel allows dataset cropping by adjusting the range in each axis (**in voxel units, not physical units**).  
+The range can be moved by clicking and dragging the middle of the slider.  
+**NB:** Pay attention, if a ROI is outside the cropped area, its intensity at this part will be **equal to zero**!   
+In the current version (0.2.0) the crop applies to all channels.  
+Crop can be reset to the full volume using shortcut **`X`**.
 
 ## View Crop panel settings
