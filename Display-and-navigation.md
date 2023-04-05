@@ -1,4 +1,4 @@
-The 3D dataset rendering happens using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) (or actually its [modified version](https://github.com/ekatrukha/bvv-playground)). It has a lot in common with BDV, including [basic navigation](https://imagej.net/plugins/bdv/#basic-navigation).   
+The 3D dataset rendering happens inside [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) window (or actually its [modified version](https://github.com/ekatrukha/bvv-playground)). It has a lot in common with BDV, including [basic navigation](https://imagej.net/plugins/bdv/#basic-navigation).   
 
 If after loading a dataset all you can see is a black cube, a standard way to proceed is to adjust   
 **[[Brightness and color (and opacity)]]** using shortcut **`S`**.
@@ -26,6 +26,8 @@ The shortcut **`C`** can be useful in other cases, when you completely lost your
 The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in the [[Panel View/Crop]]. If the "_Crop volume when zooming in_" option of [[Panel View/Crop]] is activated, the plugin performs automatic clipping of the volume to the zoom box (see below). It can be helpful when there is a need to focus on some specific part of the volume.  
 
 ![zoom and crop](https://katpyxa.info/software/BigTrace/zoom/zoom_crop_0.2.0.gif)
+
+In this video, pressing **`D`** leads to a zoom-and-crop. Shortcut **`X`** removes the crop and **`C`** centers dataset in the viewer.
 
 
  
