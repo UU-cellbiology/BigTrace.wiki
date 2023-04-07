@@ -12,12 +12,12 @@ At the current moment, it implements 3D ROIs (points and lines) for manual/semi-
 <br />
 
 **Content:**
-* **[[Main shortcuts]]** 
+* **[[Display and navigation]]**
+* **[[Creating ROIs]]**
 * **[[Semi-auto tracing]]**
-* **[[Groups]]**
-* **[[Roi Manager Settings]]**
 * **[[ROI shape interpolation]]**
 * **[[File format]]**
+* **[[Main shortcuts]]** 
 
 <br />
 
