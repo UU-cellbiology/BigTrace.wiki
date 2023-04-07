@@ -28,4 +28,5 @@ Here is a short demo showing interface usage:
 ![BigTrace_roi_interface_0 2 0](https://user-images.githubusercontent.com/779131/230590838-c9efe95b-b0bb-4d45-9323-6015311a1cd4.gif) 
 
 This covers the basic features of ROIs creation/editing.  
-For more information about ROIs features, please read about ROIs [[Groups]], [[Panel Tracing]], [[[Semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing)]].
+For more information about ROIs features,  
+please read about ROIs [[Groups]], [[Panel Tracing]], [[Semi-auto tracing]].
