@@ -28,15 +28,38 @@ using a separate opacity ("**α** range") slider in the [[Brightness and color (
 
 ## Voxel size
 
-This subpanel specifies the dataset's voxel dimensions and physical units.  
+This subpanel specifies the dataset's voxel dimensions (anisotropy) and physical units.  
+
+![voxel size change example](https://katpyxa.info/software/BigTrace/panels/view/voxelsize_v.0.2.0.gif)
+
 **NB:** Pay attention, all measurement results take these parameters into account. 
 
 ## Crop
 
 This subpanel allows dataset cropping by adjusting the range in each axis (**in voxel units, not physical units**).  
 The range can be moved by clicking and dragging the middle of the slider.  
+ 
+![crop example](https://katpyxa.info/software/BigTrace/panels/view/crop_v.0.2.0.gif)
+
 **NB:** Pay attention, if a ROI is outside the cropped area, its intensity at this part will be **equal to zero**!   
 In the current version (0.2.0) the crop applies to all channels.  
-Crop can be reset to the full volume using shortcut **`X`**.
+The crop can be reset to the full volume using shortcut **`X`**.
 
 ## View Crop panel settings
+This dialog under ![settings icon](https://katpyxa.info/software/BigTrace/icons/settings.png) button defines user-interaction and rendering settings   
+
+![view crop settings](https://katpyxa.info/software/BigTrace/panels/view/view_settings.png)
+
+**Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
+  
+**Transform animation duration (ms)** refers to the smooth visual dataset transforms displayed on the canvas upon zoom-in, voxel change, etc. One can set it to zero to speed up the visualization.  
+ 
+**Crop volume when zooming in?** will apply crop equal to the zoom box size (see below) upon zoom in (shortcut **`D`**). See an example [here](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center).  
+  
+**Zoom box volume size (px):** is the length of a cube box (in pixels) around the voxel with maximum intensity used to "focus" the view upon "zoom-in click".   
+
+**Zoom box screen fraction (0-1):** parameter defines how much of the canvas window width (or height, whatever is limiting) is going to be occupied by the zoom box at the end of zoom-in. 
+
+**Camera position** and **Near/far clipping plane positions**. These parameters define how the perspective projection of the volume is built. You can read more about it at [learnopengl](https://learnopengl.com/Getting-started/Coordinate-Systems), but here is an illustration of the idea:   
+![perspective projection](https://katpyxa.info/software/BigTrace/panels/view/perspective_frustum.png)
+
