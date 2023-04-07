@@ -29,13 +29,13 @@ The first two parameters specify colors of active (selected) ROI.
 **# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around _PolyLine3D_ and _LineTrace3D_ ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
 Here is an example of the same ROI rendered with sectors number 4, 10 and 20:   
 
-![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render.png)
+![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw.png)
 
 **Wireframe contour distance (px)** defines the distance between pipe's contours along the ROI.   
 It can be useful if you want to "see inside ROI".  
 Here is the same ROI rendered with the distance of 1, 5 and 20 pixels between contours:   
 
-![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step.png)
+![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw.png)
 
 
 
@@ -43,13 +43,13 @@ Here is the same ROI rendered with the distance of 1, 5 and 20 pixels between co
 
 ### Tracing
 
-**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting intensity profile perpendicular to a curve in each dimension and fitting it with Gaussian function. SD of this Gaussian is the value that needed.   
+**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that needed.   
 Basically, it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
 
-**Trace box size (px)** specifies dimension of TraceBox. Basically, it is length of the edge of the cube/box.
+**Trace box size (px)** specifies dimension of TraceBox. Basically, it is the length of the edge of the cube/box.
 
-**Trace box screen fraction (0-1)**:  How much plugin should zoom in to the TraceBox. In case of 1 TraceBox will occupy the whole viewer window.
+**Trace box screen fraction (0-1)**:  How much the plugin should zoom in to the TraceBox. In case of 1 TraceBox will occupy the whole viewer window.
 
-**Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with <kbd>T</kbd>) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or center of the box (value 0).
+**Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with **`T`**) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or center of the box (value 0).
 
 **Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
