@@ -4,5 +4,5 @@ The panel under the ![tracing icon](https://katpyxa.info/software/BigTrace/icons
 
 ## Tracing type
 
-A set of toggle buttons defines, what type of ROI is will be added to the ROI manager upon point addition.  
+A set of toggle buttons defines, what [type of ROI](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) will be added to the ROI manager upon point addition.  
 For the description of ROI interface please refer to **[[Creating ROIs]]** page. 
