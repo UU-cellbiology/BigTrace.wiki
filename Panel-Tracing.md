@@ -9,11 +9,13 @@ The set of toggle buttons defines, what [type of ROI](https://github.com/ekatruk
 For the description of ROI interface please refer to **[[Creating ROIs]]** page.  
   
   
-ROI render and tracing options are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing/_edit#panel-tracing-settings) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing/_edit#panel-tracing-settings) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
 
 ## ROI Manager
-This subpanel contains a list of ROIs
-
+This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in settings).   
+A name for a new ROI is generated automatically and can be changed using **Rename** button.   
+If a ROI is a member of [[Groups]], its name will contain a prefix in square brackets (first three letters of the group name).  
+**Delete** and **Deselect** buttons will do exactly what one would expect them to do.  
 
 
 ## Panel Tracing settings
@@ -27,7 +29,7 @@ The first two parameters specify colors of active (selected) ROI.
 
 **ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. Both parameters are **synchronized** with corresponding [[Measure settings]] values. For more details on ROI shapes, see [[ROI shape interpolation]] page. 
 
-## Tracing tab
+### Tracing
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting intensity profile perpendicular to a curve in each dimension and fitting it with Gaussian function. SD of this Gaussian is the value that needed.   
 Basically it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
