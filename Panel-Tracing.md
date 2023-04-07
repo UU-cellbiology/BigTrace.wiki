@@ -26,6 +26,10 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
   
 The first two parameters specify colors of active (selected) ROI.
 
+**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) around _PolyLine3D_ and _LineTrace3D_ ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding). Here is an example of the same ROI render with sectors number 4, 10 and 20:   
+
+![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render.png)
+
 
 **ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. Both parameters are **synchronized** with corresponding [[Measure settings]] values. For more details on ROI shapes, see [[ROI shape interpolation]] page. 
 
