@@ -1,18 +1,22 @@
 ### ROI manager/Tracing
 
-* <kbd>F</kbd> adds a new point. In _point_ mode just adds a point ROI to the list. In _polyline_ mode, if a polyline ROI is already selected in the list, adds a point to the selected ROI/continues polyline. If nothing is selected, creates new polyline (use <kbd>H</kbd> to deselect). The same in _semi-auto_ curve trace mode (check [[Semi-auto tracing]] page for more details).
-* <kbd>G</kbd> in _polyline_ / _semi-auto trace_ mode removes last point added to curve.
-* <kbd>H</kbd> deselect ROI/stop tracing (same as button).
-* <kbd>Y</kbd> reversed ends of polyline/semi-auto trace ROIs, making another end active.
-* <kbd>T</kbd> in _semi-auto trace_ mode moves TraceBox, so it is positioned around last added point.
-* <kbd>R</kbd> in _semi-auto trace_ mode connects two points with a straight line, rather than a trace.
-* <kbd>V</kbd> in _semi-auto trace_ mode starts a new trace at the clicked location.
+* **`F`** adds a new point to the ROI _selected_ in the ROI Manager list. If no ROI is selected, it creates a new ROI with one point. If you want to make a new ROI, first use _deselect_ shortcut (see below). 
+* **`G`** removes/deletes the last point added to ROI.
+* **`H`** deselects ROI (or stops tracing).
+* **`E`** selects the ROI closest to the clicked point.
+* **`Y`** reverses the order of points (first becomes last and vice versa). Flips ends for curve ROIs.
+* **`T`** in [semi-auto trace](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) mode moves TraceBox, so it is positioned around the last added point.
+* **`R`** in [semi-auto trace](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) mode connects two points with a straight line, rather than a trace.
+* **`V`** in [semi-auto trace](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) mode starts a new trace at the clicked location.
 
-### Navigation
+### View/Navigation
 
-* <kbd>D</kbd> - zoom in to a local volume with a size specified in [[Settings]]
-* <kbd>C</kbd> - zoom out and fit dataset to screen
-* <kbd>1</kbd> - zoom out and align XY plane with screen view
-* <kbd>2</kbd> - zoom out and align YZ plane with screen view
-* <kbd>S</kbd> - BDV dialog brighness/contrast and LUTs of sources
-* <kbd>F6</kbd> - BDV dialog list of sources
+* **`S`** - BDV dialog [brighness/contrast](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)) and LUTs of sources
+* **`D`** - [zoom in](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) to a local volume
+* **`C`** - [zoom out](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) and fit dataset to screen
+* **`X`** - reset [crop](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#crop)
+* **`P`** - toggle [render method](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#render-method)
+* **`1`** - zoom out and align to XY plane
+* **`2`** - zoom out and align to YZ plane 
+* **`3`** - zoom out and align to YZ plane 
+* **`F6`** - Visibility & Grouping [BDV dialog](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)#visibility--grouping)
