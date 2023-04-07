@@ -7,7 +7,7 @@ The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/ic
 In this sub panel you can toggle:
 * show the origin of coordinates ![origin of coordinates icon](https://katpyxa.info/software/BigTrace/icons/orig.png), where each axis is colored according to the icon (X red, Y green, Z blue). Right-handed system is used.
 * render a box ![box volume icon](https://katpyxa.info/software/BigTrace/icons/boxvolume.png) around the original volume;
-* interface and render settings dialog ![settings icon](https://katpyxa.info/software/BigTrace/icons/settings.png), described in details below.
+* interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#view-crop-panel-settings).
 
 ## Render method
 
@@ -46,7 +46,7 @@ In the current version (0.2.0) the crop applies to all channels.
 The crop can be reset to the full volume using shortcut **`X`**.
 
 ## View Crop panel settings
-This dialog under ![settings icon](https://katpyxa.info/software/BigTrace/icons/settings.png) button defines user-interaction and rendering settings   
+This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
 ![view crop settings](https://katpyxa.info/software/BigTrace/panels/view/view_settings.png)
 
