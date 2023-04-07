@@ -4,5 +4,38 @@ The panel under the ![tracing icon](https://katpyxa.info/software/BigTrace/icons
 
 ## Tracing type
 
-A set of toggle buttons defines, what [type of ROI](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) will be added to the ROI manager upon point addition.  
-For the description of ROI interface please refer to **[[Creating ROIs]]** page. 
+The set of toggle buttons defines, what [type of ROI](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) will be added to the ROI manager upon point addition.  
+ ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png)  ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png)  
+For the description of ROI interface please refer to **[[Creating ROIs]]** page.  
+  
+  
+ROI render and tracing options are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing/_edit#panel-tracing-settings) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+
+## ROI Manager
+This subpanel contains a list of ROIs
+
+
+
+## Panel Tracing settings
+
+This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines ROI render and tracing options.
+
+### ROI render
+  
+The first two parameters specify colors of active (selected) ROI.
+
+
+**ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. Both parameters are **synchronized** with corresponding [[Measure settings]] values. For more details on ROI shapes, see [[ROI shape interpolation]] page. 
+
+## Tracing tab
+
+**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting intensity profile perpendicular to a curve in each dimension and fitting it with Gaussian function. SD of this Gaussian is the value that needed.   
+Basically it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
+
+**Trace box size (px)** specifies dimension of TraceBox. Basically, it is length of the edge of the cube/box.
+
+**Trace box screen fraction (0-1)**:  How much plugin should zoom in to the TraceBox. In case of 1 TraceBox will occupy the whole viewer window.
+
+**Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with <kbd>T</kbd>) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or center of the box (value 0).
+
+**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
