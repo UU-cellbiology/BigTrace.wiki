@@ -26,9 +26,17 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
   
 The first two parameters specify colors of active (selected) ROI.
 
-**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) around _PolyLine3D_ and _LineTrace3D_ ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding). Here is an example of the same ROI render with sectors number 4, 10 and 20:   
+**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around _PolyLine3D_ and _LineTrace3D_ ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
+Here is an example of the same ROI rendered with sectors number 4, 10 and 20:   
 
 ![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render.png)
+
+**Wireframe contour distance (px)** defines the distance between pipe's contours along the ROI.   
+It can be useful if you want to "see inside ROI".  
+Here is the same ROI rendered with the distance of 1, 5 and 20 pixels between contours:   
+
+![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step.png)
+
 
 
 **ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. Both parameters are **synchronized** with corresponding [[Measure settings]] values. For more details on ROI shapes, see [[ROI shape interpolation]] page. 
@@ -36,7 +44,7 @@ The first two parameters specify colors of active (selected) ROI.
 ### Tracing
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting intensity profile perpendicular to a curve in each dimension and fitting it with Gaussian function. SD of this Gaussian is the value that needed.   
-Basically it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
+Basically, it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
 
 **Trace box size (px)** specifies dimension of TraceBox. Basically, it is length of the edge of the cube/box.
 
