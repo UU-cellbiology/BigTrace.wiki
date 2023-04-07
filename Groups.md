@@ -6,10 +6,10 @@ By plugin design, each ROI must belong to some group. Upon the start of the plug
 
 Each newly added ROI will belong to a group selected at the dropdown box at the bottom of BigTrace panel. 
 
-In the ROI list names of ROI from all other groups contain group prefix (first three letters).
+In the ROI Manager list names of ROI from all other groups contain group prefix (first three letters).
 
 Visibility of all ROIs from a specific group can be toggled by ![visibility group icon](https://katpyxa.info/software/BigTrace/BigTrace_but_group_vis.png) icon.
 
-The appearance of individual ROIs (even if they belong to a specific group) can be changed with _Properties_ button at the _Tracing_ tab. But editing group properties in Group manager resets the appearance of all ROIs from this group.
+The appearance of individual ROIs (even if they belong to a specific group) can be changed with _Properties_ button at the [[Panel Tracing]] tab. But editing group properties in Group manager resets the appearance of all ROIs from this group.
 
 We kept _**\*undefined\***_ group for cases when one of the groups is deleted. At this point plugin will offer a choice: either remove all ROIs of this group from the list or move them to the \*undefined\* group.
