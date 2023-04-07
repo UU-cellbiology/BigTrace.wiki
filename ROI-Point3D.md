@@ -1,0 +1,1 @@
+Represents a sphere around a single point in 3D.
