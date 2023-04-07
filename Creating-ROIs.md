@@ -15,7 +15,7 @@ Point addition happens by clicking on the canvas displaying the dataset (shortcu
 
 The addition/deletion of ROI points is managed by the following shortcuts/buttons. They all are arranged closeby on the keyboard (like arrow keys or WASD combination in computer games), so it should be convenient to keep left-hand fingers on them.  
 
-* shortcut **`F`** **adds a new point** to the ROI _selected_ in the ROI Manager list. In no ROI is selected, it creates a new ROI with one point. If you want to make a new ROI, first use _deselect_ shortcut (see below).
+* shortcut **`F`** **adds a new point** to the ROI _selected_ in the ROI Manager list. If no ROI is selected, it creates a new ROI with one point. If you want to make a new ROI, first use _deselect_ shortcut (see below).
 * shortcut **`G`** **removes/deletes** the last point added to ROI.
 * shortcut **`H`** **deselects** ROI (or stops tracing).
 * shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, in polyline/semi-auto trace ROIs it makes another end of a curve active, so new points will be added from that end.
