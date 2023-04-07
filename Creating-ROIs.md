@@ -2,7 +2,7 @@ Before creating ROIs it is useful to be familiar with [[Display and navigation]]
 In the beginning, we advise to activate ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) [[Panel Tracing]]. 
 
 In general, all types of ROIs in BigTrace are made by creating a set of points in 3D (3D vertices).   
-Depending on the ROI type (click icons to learn more about each type):
+Depending on the [[ROI types]]:
 
 1. ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) single point (sphere);
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight segments);
