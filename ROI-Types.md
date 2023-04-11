@@ -8,7 +8,8 @@ Represents a set of points connected by straight lines (or by interpolating spli
 
 ## LineTrace3D
 
-Represents a set of points connected by curved segments following maximum "tubeness".
+Represents a set of points connected by curved segments following maximum "tubeness".  
+See **[[Semi-auto-tracing]]** page for details of the user interface.
 
 ## CrossSection3D
 
