@@ -54,6 +54,8 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
 
 ### ROI render
   
+These are global rendering parameters, common for all ROIs.
+
 ![roi render settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_roi_render.png)
 
 The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
