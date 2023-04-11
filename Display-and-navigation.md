@@ -37,5 +37,7 @@ Additional shortcuts that help to position the dataset to axis planes are:
 The rest of the display options (rendering method, voxel dimensions/anisotropy, volume clipping) are described   
 in detail on the **[[Panel View/Crop]]** page.
 
+After getting familiar with dataset navigation, continue to **[[Creating ROIs]]**.
+
 
  
