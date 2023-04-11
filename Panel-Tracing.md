@@ -52,15 +52,20 @@ In short, it allows to tune "transparency" of the cross-section plane ROI.
 
 ### Tracing
 
+These settings define parameters for [[**Semi auto tracing**]] mode.
+
 ![tracing settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_tracing.png)
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
-Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
+Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate the Hessian matrix.   
+Alternatively, one can look at the [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
 
-**Trace box size (px)** specifies dimension of TraceBox. Basically, it is the length of the edge of the cube/box.
+**Orientation weight (0-1):** It is a bit complicated parameter. Basically, when the plugin searches for the best path between two points, it minimizes the "travel function" (or cost) based on the "tubeness" of voxels along the path **and** the orientation of the curve inside those voxels. This parameter defines, how much each term contributes to the cost minimization (0 = only "tubeness", 1 = only orientation). The implementation is similar to [NeuronJ](https://imagescience.org/meijering/software/neuronj/), see [the paper](https://imagescience.org/meijering/publications/1016/) for details. 
 
-**Trace box screen fraction (0-1)**:  How much the plugin should zoom in to the TraceBox. In case of 1 TraceBox will occupy the whole viewer window.
+**Trace box size (px)** specifies dimension of TraceBox. Basically, it is the length of the edge of the cube/box displayed in the [[Semi auto tracing]] mode.
 
-**Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with **`T`**) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or center of the box (value 0).
+**Trace box screen fraction (0-1)**:  How much the plugin should zoom in to the TraceBox. In the case of 1 the TraceBox will occupy the whole viewer window.
+
+**Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with **`T`**) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or the center of the box (value 0).
 
 **Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
