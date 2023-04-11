@@ -6,11 +6,12 @@ At the center, this panel contains a list of ROIs (it is synchronized/the same a
 
 All measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
 
-Button "Measure" measures only selected ROI, while "Measure All" works with all ROIs in the list. The measured parameters are specified in the settings (see below).
+Button "**Measure**" measures only selected ROI, while "**Measure All**" works with all ROIs in the list.  
+The measured parameters are specified in the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) (see below).
 
 ## Settings
 
-This dialog can be launched by ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button at the top right part of the Measure tab.
+This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button specifies, which ROIs' parameters will be measured.
 
 All current intensity **measurements** (including plot profiles) are performed on ROIs assuming their thickness is **1 voxel**, i.e. only centerline (in spite of ROI appearances).
 Measurements results depend on selected [[ROI Shape Interpolation]].
