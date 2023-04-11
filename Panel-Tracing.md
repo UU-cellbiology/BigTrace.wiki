@@ -9,7 +9,7 @@ The set of toggle buttons defines, what [type of ROI](https://github.com/ekatruk
 For the description of ROI interface please refer to **[[Creating ROIs]]** page.  
   
   
-A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing/_edit#panel-tracing-settings) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
 
 ## ROI Manager
 This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in settings).   
