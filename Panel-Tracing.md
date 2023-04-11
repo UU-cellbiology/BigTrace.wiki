@@ -24,9 +24,15 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
 
 ### ROI render
   
-The first two parameters specify colors of active (selected) ROI.
+![roi render settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_roi_render.png)
 
-**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around _PolyLine3D_ and _LineTrace3D_ ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
+The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
+
+**[[ROI shape interpolation]]** option specifies how ROIs are displayed and measured. **NB:** it is synchronized with the corresponding measurement option.
+
+**Trace smoothing window (points)** defines a window for smoothing of line traces ([_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)) in _Smooth_ mode and positioning of nodes for the spline fitting (in a _Spline_ mode). In short, the larger the value, the more smooth the trace will be. See link above for more details on the procedure. 
+
+**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around [_PolyLine3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
 Here is an example of the same ROI rendered with sectors number 4, 10 and 20:   
 
 ![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw.png)
@@ -37,14 +43,19 @@ Here is the same ROI rendered with the distance of 1, 5 and 20 pixels between co
 
 ![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw.png)
 
+**Cross-section grid step (px):** defines the density of the displayed grid for the [_CrossSection3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI type. The larger the value, the more sparse the grid.   
+Here is an example with the step of 10 (left) and 50 (right) pixels:
 
+![cross-section grid step](https://katpyxa.info/software/BigTrace/panels/tracing/plane_grid.png) 
 
-**ROI Shape interpolation** affects both appearance and measurements of ROIs. In _Voxel_ mode shapes are considered as a groups of voxels, while in _Subvoxel_ they are smoothened with **Trace smoothing window** parameter below or directly interpolated. Both parameters are **synchronized** with corresponding [[Measure settings]] values. For more details on ROI shapes, see [[ROI shape interpolation]] page. 
+In short, it allows to tune "transparency" of the cross-section plane ROI.
 
 ### Tracing
 
-**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that needed.   
-Basically, it is a SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
+![tracing settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_tracing.png)
+
+**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
+Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate Hessian matrix. 
 
 **Trace box size (px)** specifies dimension of TraceBox. Basically, it is the length of the edge of the cube/box.
 
