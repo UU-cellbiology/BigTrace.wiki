@@ -2,7 +2,11 @@ The panel under the ![measure icon](https://katpyxa.info/software/BigTrace/icons
 
 ![measure panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_measure_v0.2.0.png)
 
-This panel contains a list of ROIs synchronized with the list at the [[Panel Tracing]].
+At the center, this panel contains a list of ROIs (it is synchronized/the same as the list at the [[Panel Tracing]]). 
+
+All measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
+
+Button "Measure" measures only selected ROI, while "Measure All" works with all ROIs in the list. The measured parameters are specified in the settings (see below).
 
 ## Settings
 
