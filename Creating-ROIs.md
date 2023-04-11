@@ -21,7 +21,9 @@ The addition/deletion of ROI points is managed by the following shortcuts/button
 * shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, in polyline/semi-auto trace ROIs it makes another end of a curve active, so new points will be added from that end.
 * shortcut **`E`** **selects** the ROI closest to the clicked point.
 
-In the case of multicolor images, the point location (maximum intensity voxel) will be determined only by the source (channel) selected in the "_Active_" drop-down list of [[Panel Tracing]].  
+In the case of multicolor images, the point location (maximum intensity voxel) will be determined only by the source (channel) selected in the "_Active_" drop-down list of **[[Panel Tracing]]**.  
+
+Newly added/created ROI will be automatically assigned to a group, currently selected in the **[[Groups]]** drop-down menu of the **[[Panel Tracing]]**.
 
 Here is a short demo showing interface usage:  
  
