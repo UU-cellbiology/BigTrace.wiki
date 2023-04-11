@@ -20,5 +20,5 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 
 **Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers (used in case of _Subvoxel_ shape, see below). 
 
-**[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in [[Roi Manager Settings]]. For implementation details, refer to the [[ROI shape interpolation]] page.
+**[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in [Tracing tab/ROI Render settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render). For implementation details, refer to the [[ROI shape interpolation]] page.
 
