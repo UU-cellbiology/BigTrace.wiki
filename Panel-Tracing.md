@@ -12,10 +12,40 @@ For the description of ROI interface please refer to **[[Creating ROIs]]** page.
 A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
 
 ## ROI Manager
-This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in settings).   
+This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in these settings, see below).   
 A name for a new ROI is generated automatically and can be changed using **Rename** button.   
-If a ROI is a member of [[Groups]], its name will contain a prefix in square brackets (first three letters of the group name).  
+If an ROI is a member of **[[Groups]]**, its name will contain a prefix in square brackets (first three letters of the group name).  
+ 
 **Delete** and **Deselect** buttons will do exactly what one would expect them to do.  
+
+**Show all** toggle button defines if all ROIs in the list are rendered or only the currently selected ROI is displayed. 
+
+**Properties** dialog defines individual ROI's render and measurement parameters: 
+
+![ROI properties dialog](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_properties.png)
+
+The values of **Point size** and **Line thickness** parameters are specified in **voxels**. They define intensity and volume measurements for this ROI. 
+
+The **opacity** parameter changes ROI opacity only with respect to other ROIs (not the image volume itself). To "see-through" ROI we advise changing the render type to _Wire_. 
+
+**Render as:** selection box specifies how ROIs are rendered.  
+In the "_Outline_" mode only a center line (for curve ROIs) and cross-section border are shown:  
+![outline render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_outline.png)  
+In the "_Wire_" mode the wireframes of ROIs are rendered:  
+![wireframe render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_wireframe.png)   
+and in the "_Surface_" mode, well, the surface is rendered:   
+![surface render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_surface.png) 
+
+These settings are for visualization only, they do not affect ROI measurements.  
+To change the appearance of a batch of ROIs, a similar dialog of **[[Groups]]** can be used. 
+
+**Save/Load ROIs** buttons work with BigTrace ROIs [[File format]].
+
+In the case of multi-channel images, only the intensity of the channel (source) selected in the **Active:** box will be used for [[Creating ROIs]].
+
+Newly added/created ROI will be automatically assigned to a group, currently selected in the **[[Groups]]** drop-down menu.  
+To re-assign ROI to a new group, select it (in the list or on the canvas with the shortcut **`E`**) and press "_Apply_" button.  
+ROI group visibility can be toggled using button ![visibility group icon](https://katpyxa.info/software/BigTrace/BigTrace_but_group_vis.png).
 
 
 ## Panel Tracing settings
@@ -48,11 +78,11 @@ Here is an example with the step of 10 (left) and 50 (right) pixels:
 
 ![cross-section grid step](https://katpyxa.info/software/BigTrace/panels/tracing/plane_grid.png) 
 
-In short, it allows to tune "transparency" of the cross-section plane ROI.
+In short, it allows to tune the "transparency" of the cross-section plane ROI.
 
 ### Tracing
 
-These settings define parameters for [[**Semi auto tracing**]] mode.
+These settings define parameters for **[[Semi auto tracing]]** mode.
 
 ![tracing settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_tracing.png)
 
