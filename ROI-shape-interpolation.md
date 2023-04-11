@@ -1,7 +1,8 @@
 **TL;DR (Summary):** 
-* **Voxel** mode of interpolation is more coarse-grained, and does not depend on _Intensity interpolation_;
-* **Subvoxel** mode is more smooth, but depends on _Intensity interpolation_ and _Smoothing window_;
-* Good _Smoothing window_ values are in the range between 3 and 7 points;
+* **Voxel** mode of interpolation is coarse-grained to centers of voxels;
+* **Smooth** mode builds more smooth shape by using the running average of coordinates (depends on _Smoothing window_);
+* **Spline** mode fits spline to the smooth approximation (also depends on _Smoothing window_);
+* Usable _Smoothing window_ values are in the range between 3 and 11 points;
 
 ***
 
