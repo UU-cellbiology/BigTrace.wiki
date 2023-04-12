@@ -1,4 +1,4 @@
-Semi-auto tracing mode ![semi-auto tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) traces curves between a sequence of user-selected points.
+Semi-auto tracing mode ![semi-auto tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) traces curves between a sequence of user-selected 3D points.
 
 In this mode, when new point/ROI is started (with the shortcut **`F`**), the plugin switches to "TraceBox" mode, i.e. it zooms in to the clicked point and shows a TraceBox around this point. TraceBox is a special sub-volume of original data. 
 
