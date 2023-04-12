@@ -13,8 +13,8 @@ All [ROIs](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) are [created](h
 Therefore each of these 3D points could be positioned only at the center of the grid's voxel cell.  
 The rest of the ROI's shape is determined by interpolation (i.e. what happens in between). 
 For visualization, analysis, and measurements it is common to treat ROIs as more continuous or smooth shapes.  
-The plugin has three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
-This page describes the details of interpolations for each type of ROI.
+The plugin has three main modes of ROI shape interpolation: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
+This page describes the details of each interpolation depending on the ROI type.
 
 ### Point3D ROI
 
@@ -26,8 +26,8 @@ Note that current measurements will ignore point size/radius and provide intensi
 ### PolyLine3D ROI
 
 _PolyLine3D_ ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
-The selected mode of interpolation defines, how connecting lines are reconstructed.  And how measurements will be performed along those lines.  
-The picture below illustrates an example of Polyline ROI in 2D case. The ROI's set of points is specified by blue dots and there is a voxel grid. In this case, for the illustration, the voxel depth value is larger than the voxel height. 
+The selected mode of interpolation defines, how connecting lines are reconstructed. And how measurements will be performed along those lines.    
+The picture below illustrates an example of PolyLine3D ROI in 2D case. The ROI's set of points is specified by blue dots and a voxel grid is hpwn. In this case, for the illustration, the voxel depth value is larger than the voxel height. 
 
 ![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
 
