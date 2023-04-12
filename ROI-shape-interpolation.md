@@ -57,7 +57,8 @@ In the picture below blue dots mark the positions of "voxel" points and cyan dot
 ![Trace ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/linetrace3D_voxel_2Db.png) 
 
 In the **smooth** mode smoothing is applied to each coordinate using the running average window of a specified size.  
-In the example below, magenta dots represent new curve points after the application of the smoothing with a window of 7 points. 
+In the example below, magenta dots represent new curve points after the application of the smoothing with a window of 7 points.  
+So now this new "backbone" curve will be used for equidistant sampling.
 
 ![Trace ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/trace_subvoxel_smooth_2D.png) 
   
