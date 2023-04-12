@@ -15,46 +15,54 @@ But for visualization, analysis and measurements sometimes it is better to treat
 Therefore there are three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
 This page describes the details of interpolations for each type of ROI.
 
-### Point ROI
+### Point3D ROI
 
 Since it is just one point, its coordinates always belong to some voxel, and no interpolation is necessary.  
 It is independent of interpolation mode, results would always be the same.   
 Note that current measurements will ignore point size/radius and provide intensity measurements only at its center.  
 (soon to be updated)
 
-### Polyline ROI
+### PolyLine3D ROI
 
-Polyline ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
+_PolyLine3D_ ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
 The selected mode of interpolation defines, how connecting lines are reconstructed.  And how measurements will be performed along those lines.  
 The picture below illustrates an example of Polyline ROI in 2D case. The ROI's set of points is specified by blue dots and there is a voxel grid. In this case, for the illustration, the voxel depth value is larger than the voxel height. 
 
 ![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
 
 In the case of **voxel** interpolation, connecting segments between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
-The last link provides detailed info, but it is just a way to draw a continuous line on a grid. 
-In this case, the base "backbone" curve will be passing through the centers of voxels (shown in purple on a picture below).  
-For he measurements purpose this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangent of the curve will be calculated using piece-wise linear interpolation.
+The last link provides detailed info, but it is just a way to draw a continuous line on a grid.  
+In this case, the base "_backbone_" curve will be passing through the centers of voxels (shown in purple on the picture below).  
+For the measurement purpose, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangent of the curve will be calculated using piece-wise linear interpolation.
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
 
 In the case of **smooth** interpolation, lines between points will be treated as continuous and sampled accordingly.   
 
-![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png)  
+![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png) 
 
-Since its shape is pretty straightforward, _Smoothing window_ parameter is not used for PolyLine ROI.
+In the **spline** mode polyline points will serve as nodes for the cubic spline interpolation.  
+The curve will be sampled equidistantly along the spline's arclength:
 
-### Curve/line trace ROI
+![PolyLine ROI spline](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_spline_2Dfin.png) 
 
-Curve trace ROI created during [[Semi-auto tracing]] by design already represents a sequence of "voxel" points, which is directly used in **voxel** interpolation mode.
+Since its shape is pretty straightforward, _Smoothing window_ parameter is not used for _PolyLine3D_ ROI.
 
-![Trace ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/trace_2D.png) 
+### LineTrace3D ROI
 
-In the **subvoxel** mode smoothing is applied to each coordinate using the running average window of a specified size. In the example below, magenta dots represent smoothing with the window of 7 points. As one can see, measurements require _Intensity interpolation_.
+Curve trace ROI created during [[Semi-auto tracing]] by design already represents a set of segments passing through "voxel" points.  
+In **voxel** interpolation mode this sequence will be used for the piecewise linear interpolation.
+In the picture below blue dots mark the positions of "voxel" points and cyan dots show points sampled along the curve (used for measurements).
+
+![Trace ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/linetrace3D_voxel_2Db.png) 
+
+In the **smooth** mode smoothing is applied to each coordinate using the running average window of a specified size.  
+In the example below, magenta dots represent new curve points after the application of the smoothing with a window of 7 points. 
 
 ![Trace ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/trace_subvoxel_smooth_2D.png) 
   
 The smooth operation is applied to preserve the position of the ends of the trace. For that, for the first (and last) point the averaging window size is 1, for the second (and second before last) point it is equal to 3, and so on, until the window reaches the specified value.  
 
-The recommended size of the _Smoothing window_ parameter is in the range of 3-7 points. Since ROI appearance reflects this parameter, it is easy to spot artifacts. The large values of this parameter lead to "over smoothing", shown in an example below. 
+The recommended size of the _Smoothing window_ parameter is in the range of 3-11 points (but depends on the application. Since ROI appearance reflects this parameter, it is easy to spot artifacts. The large values of this parameter lead to "over smoothing", shown in an example below. 
 
 ![Large smooth window artifact](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/smooth_short.gif)
