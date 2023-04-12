@@ -6,6 +6,8 @@ At the center, this panel contains a list of ROIs (it is synchronized/the same a
 
 All measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
 
+If there is a [**crop**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#crop) applied to the dataset, intensity outside of visible volume will **be equal to zero**.
+
 Button "**Measure**" measures only selected ROI, while "**Measure All**" works with all ROIs in the list.  
 The measured parameters are specified in the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) (see below).
 
@@ -29,6 +31,20 @@ The "coalignment" value is basically a cosine between reference and tangent vect
 This toggle button specifies the output of two previous methods: 
 * In the ![make plot icon](https://katpyxa.info/software/BigTrace/icons/make_plot.png) "_Make plot, press for file export_" a single ROI's intensity profile/coalignment plot will be shown.
 * In the ![file export icon](https://katpyxa.info/software/BigTrace/icons/file_export.png) "_Export to file, press for plot_" mode **all ROIs** would be measured and saved in the _csv_ file. In this case, in addition to intensity/coalignment values, the plugin will output XYZ coordinated of measured position.
+
+### Straighten
+
+This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe.png) works only with curve-like ROIs ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)).
+
+### Split volume
+
+This button ![split volume icon](https://katpyxa.info/software/BigTrace/icons/slice_volume.png) works only with a [cross-section](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI.   
+It produces two new datasets obtained by splitting the original along the selected cross-section ROI. In a dialog one can choose if the size of these two new will be "_As original_" (and missing part padded with zeros) or "_Tight crop_" (shrink the size to include sliced part).  
+Here is an example volume with a cross-section plane ROI before splitting:  
+![example before](https://katpyxa.info/software/BigTrace/panels/measure/split_before.png)  
+And here it is after, two obtained dataset merged together and colorcoded:  
+![example after](https://katpyxa.info/software/BigTrace/panels/measure/split_after.png)  
+
 
 ## Settings
 
