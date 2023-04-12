@@ -1,7 +1,7 @@
 **TL;DR (Summary):** 
 * **Voxel** mode of interpolation is coarse-grained to centers of voxels;
 * **Smooth** mode builds more smooth shape by using the running average of coordinates (depends on _Smoothing window_);
-* **Spline** mode fits a spline to the smooth approximation (also depends on _Smoothing window_);
+* **Spline** mode uses spline interpolation to the smooth approximation (also depends on _Smoothing window_);
 * Usable _Smoothing window_ values are in the range between 3 and 11 points;
 
 ***
@@ -9,7 +9,7 @@
 **Detailed description:**   
 
 The loaded analyzed image (volume) consists of discrete blocks, called voxels (3D pixels). So it is basically a grid in XYZ space.     
-When the plugin creates ROIs, their defining shape points are specified and [[stored|File format]] with precision of this grid.   
+When [ROIs](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) are created in the plugin, they are determined by a set of points  defining shape points are specified and [[stored|File format]] with precision of this grid.   
 Basically, each point could be positioned only at the center of the grid's voxel cell.  
 But for visualization, analysis and measurements sometimes it is better to treat ROIs as more continuous or smooth shapes.  
 Therefore there are three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
