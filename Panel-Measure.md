@@ -35,16 +35,17 @@ This toggle button specifies the output of two previous methods:
 ### Straighten
 
 This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe.png) works only with curve-like ROIs ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)).  
-It allows to "straighten" the volume intensity data along the curve by using [rotation minimizing frame](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b) (and see below).  
+It allows to "straighten" the volume intensity data along the curve by using _rotation minimizing frame (RMF)_.  
+For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf) and for a specific implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure/_edit#settings) chapter below.  
+  
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size) and the output volume has the same isotropic voxel size.  
-This method works best with Spline mode for [[ROI Shape Interpolation]].  
-Here is a toy dataset example of two spirals with a shift:  
+This method works best with _Spline_ mode for [[ROI Shape Interpolation]].  
+Here is a toy dataset example of two spirals with a shift along the main axis:  
 ![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
-The cyan curve was traced using [Semi auto tracing]:  
+The cyan curve was traced using [[Semi auto tracing]]:  
 ![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_with_ROI.png)  
 The result of "straighten" operation:  
 ![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_straigntened.png)  
-
 
 ### Split volume
 
