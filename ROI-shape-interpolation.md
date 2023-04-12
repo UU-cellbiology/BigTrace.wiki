@@ -35,18 +35,20 @@ In this example, for a more realistic illustration case, the voxel depth value i
 In the case of **voxel** interpolation, connecting segments between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
 The last link provides detailed info, but it is just a way to draw a continuous line on a grid.  
 In this case, the base "_backbone_" curve will be passing through the centers of voxels (shown in purple/magenta in the picture below).  
-So it is a piece-wise linear polyline. The measured length of the curve would be equal to arc-lenght (sum of all segments).  
+So it is a piece-wise linear polyline. The measured length of the curve would be equal to the arc length (sum of all segments).  
 For intensity measurements, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). 
-The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation (for coalignment measurements/visualization).
+The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation (for coalignment measurements and visualization).
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
 
 In the case of **smooth** interpolation, lines between points will be treated as continuous and sampled accordingly.  
-Here (and below) the sampled locations are shown with cyan color dots.    
+Here (and below) the sampled intensity/tangents locations are shown with cyan color dots.  
+The length of the curve will be equal to the sum of straight segments' lengths connecting defining vertices (so usually smaller than measured in **voxel** mode).   
 
 ![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png) 
 
-In the **spline** mode polyline points will serve as nodes for the cubic spline interpolation.  
+In the **spline** mode polyline defining points will serve as nodes for the cubic spline interpolation.  
+The measured length will be equal to the arc lenght of the interpolating spline.  
 The curve will be sampled equidistantly along the spline's arclength:
 
 ![PolyLine ROI spline](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_spline_2Dfin.png) 
