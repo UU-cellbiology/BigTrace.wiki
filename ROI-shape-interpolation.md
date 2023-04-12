@@ -27,14 +27,17 @@ Note that current measurements will ignore point size/radius and provide intensi
 
 _PolyLine3D_ ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
 The selected mode of interpolation defines, how connecting lines are reconstructed. And how measurements will be performed along those lines.    
-The picture below illustrates an example of PolyLine3D ROI in 2D case. The ROI's set of points is specified by blue dots and a voxel grid is hpwn. In this case, for the illustration, the voxel depth value is larger than the voxel height. 
+The picture below illustrates an example of PolyLine3D ROI in 2D case. The ROI's set of points is specified by blue dots and a voxel grid is shown.  
+In this example, for a more realistic illustration case, the voxel depth value is larger than the voxel height. 
 
 ![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
 
 In the case of **voxel** interpolation, connecting segments between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
 The last link provides detailed info, but it is just a way to draw a continuous line on a grid.  
-In this case, the base "_backbone_" curve will be passing through the centers of voxels (shown in purple on the picture below).  
-For the measurement purpose, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation.
+In this case, the base "_backbone_" curve will be passing through the centers of voxels (shown in purple/magenta in the picture below).  
+So it is a piece-wise linear polyline. The measured length of the curve would be equal to arc-lenght (sum of all segments).  
+For intensity measurements, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). 
+The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation (for coalignment measurements/visualization).
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
 
