@@ -9,27 +9,59 @@ All measurements will be performed using the intensity **taken only from the cha
 Button "**Measure**" measures only selected ROI, while "**Measure All**" works with all ROIs in the list.  
 The measured parameters are specified in the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) (see below).
 
+## Tools
+This subpanel provides extra methods for measurements and volume extraction.
+
+### Plot intensity profile
+
+The ![line profile icon](https://katpyxa.info/software/BigTrace/icons/line_profile.png) button calculates intensity profile along a curve-like ROI ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)). The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size), so it depends on [[ROI Shape interpolation]]. At each step the average intensity of a circle in a normal plane is calculated. The circle's radius is equal to 0.5*_floor_([_Line thickness_](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-manager)). See below for multiple ROI measurements at once.
+
+### Curve Coalignment
+The ![coalignment icon](https://katpyxa.info/software/BigTrace/icons/line_align.png) calculates the "coalignment" of the curve's tangent vectors with a provided reference "orientation" vector. Upon clicking the button in the following dialog one can specify the reference 3D vector:   
+![vector dialog](https://katpyxa.info/software/BigTrace/panels/measure/coalignment_vector.png)  
+The vector does not have to be normalized, the plugin will do it.  
+Again, the curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size), so it depends on [[ROI Shape interpolation]].   
+The tangent vector at each step is calculated using piece-wise linear interpolation for _Voxel_ and _Smooth_ modes and using spline derivative for _Spline_ (so is more precise). 
+The "coalignment" value is basically a cosine between reference and tangent vectors (dot product with normalized vectors). I.e. it is equal to 1 when vectors coalign, 0 if they are perpendicular, and -1 if they are opposite. So the absolute value of this measurement often makes more sense, because it does not depend on the curve direction.
+
+### Plot profile/coalignment output
+
+This toggle button specifies the output of two previous methods: 
+* In the ![make plot icon](https://katpyxa.info/software/BigTrace/icons/make_plot.png) "_Make plot, press for file export_" a single ROI's intensity profile/coalignment plot will be shown.
+* In the ![file export icon](https://katpyxa.info/software/BigTrace/icons/file_export.png) "_Export to file, press for plot_" mode **all ROIs** would be measured and saved in the _csv_ file. In this case, in addition to intensity/coalignment values, the plugin will output XYZ coordinated of measured position.
+
 ## Settings
 
 This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button specifies, which ROIs' parameters will be measured.
 
-All current intensity **measurements** (including plot profiles) are performed on ROIs assuming their thickness is **1 voxel**, i.e. only centerline (in spite of ROI appearances).
-Measurements results depend on selected [[ROI Shape Interpolation]].
-Note, that 32-bit images are rescaled to 16-bit using their min and max values.
+All current **intensity** measurements (including plot profiles) take into account curve ROIs "Line thickness" specified in the [ROI properties](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-manager).  
 
-![Measure settings](https://katpyxa.info/software/BigTrace/BigTrace_measure_settings_v0.0.5.png)
+Measurements results depend on selected [[ROI Shape Interpolation]].  
+**NB:** 32-bit images are rescaled to 16-bit using their min and max values.
 
-All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/How-to-use-plugin#viewcrop-tab).
+![Measure settings](https://katpyxa.info/software/BigTrace/panels/measure/measure_settings_0.2.0.png)
+
+Curve-like ROIs are sampled along their length using a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size).  
+
+Again intensity measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
+
+All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). 
 
 * _Length_ - ROI length (depends on [[ROI Shape interpolation]]);
-* _Distance between ends_ - the distance between endpoints;
-* _Mean intensity_ - average intensity along ROI (depends on both Shape and Intensity interpolation);
+* _Distance between ends_ - the distance between endpoints of a curve;
+* _Mean intensity_ - average intensity along ROI (for curves depends on both Shape and Intensity interpolation). For curve ROIs first an average intensity of a circle in the normal plane is calculated at each sampling step. The circle's radius is equal to 0.5*_floor_(_Line thickness_). Then the mean of these values is reported.
 * _SD intensity_ - standard deviation of the intensity along ROI (depends on both Shape and Intensity interpolation);
-* _Straightness_ - the ratio of the distance between endpoints to total length (depends on ROI Shape interpolation);
-* _Ends coordinates_ - XYZ coordinates of endpoints in space units;
+* _Straightness_ - the ratio of the distance between endpoints to total curve length (depends on ROI Shape interpolation);
+* _Ends coordinates_ - XYZ coordinates of curve's endpoints in space units;
 * _End-end direction_ - normalized vector (length equals one) of vector difference between endpoints;
 
-**Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers (used in case of _Subvoxel_ shape, see below). 
+**Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers. 
 
-**[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained or _Subvoxel_ smooth ROI shape models (controlled by smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in the [Tracing tab/ROI Render settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render). For implementation details, refer to the [[ROI shape interpolation]] page.
+**[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained, _Smooth_ or _Spline_ ROI shape models (last two are controlled by the smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in the [Tracing tab/ROI Render settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render). For implementation details, refer to the [[ROI shape interpolation]] page.
+
+**Smoothing window/spline points (points)** is the same synchronized parameter as in [ROI render](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render). It defines a window for smoothing of line traces ([LineTrace3D](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)) in Smooth mode and positioning of nodes for the spline fitting (in a Spline mode). In short, the larger the value, the more smooth the trace will be. See link above for more details on the procedure.
+
+**Rotation minimizing frame** this parameter specifies how the 3D pipe backbone is built along a curve-like ROI. The curve itself defines only a tangent vector at each point, but to build a consistent set of pipe contours around each point, one needs to define a perpendicular plane with normal and binormal vectors. And the rotation of normal vectors in adjacent planes should be minimal. That is done either according to this [Wang et al 2008](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Computation-of-rotation-minimizing-frames.pdf) paper or using [this approach](https://math.stackexchange.com/a/3929639/1162581).  
+Curve-like ROIs render depends on this parameter and it is auto-updated to illustrate differences (usually pretty small between the two methods). Straighten method uses it to sample planes along the curve.
+
 
