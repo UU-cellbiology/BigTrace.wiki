@@ -9,10 +9,11 @@
 **Detailed description:**   
 
 The loaded analyzed image (volume) consists of discrete blocks, called voxels (3D pixels). These blocks are arranged in a regular grid in XYZ space.     
-All [ROIs](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) are [created](https://github.com/ekatrukha/BigTrace/wiki/Creating-ROIs) in the plugin by sequentially assembling a set of 3D points/vertices. These points are defined as maximum-intensity voxels in the direction of the ray emanating from the mouse clicked location.  
-Therefore each of these 3D points could be positioned only at the center of the grid's voxel cell. 
-But for visualization, analysis and measurements sometimes it is better to treat ROIs as more continuous or smooth shapes.  
-Therefore there are three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
+All [ROIs](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) are [created](https://github.com/ekatrukha/BigTrace/wiki/Creating-ROIs) in the plugin by sequentially assembling a set of 3D points/vertices. These points are defined as maximum-intensity voxels in the direction of the ray emanating from the mouse-clicked location.  
+Therefore each of these 3D points could be positioned only at the center of the grid's voxel cell.  
+The rest of the ROI's shape is determined by interpolation (i.e. what happens in between). 
+For visualization, analysis, and measurements it is common to treat ROIs as more continuous or smooth shapes.  
+The plugin has three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
 This page describes the details of interpolations for each type of ROI.
 
 ### Point3D ROI
