@@ -34,7 +34,17 @@ This toggle button specifies the output of two previous methods:
 
 ### Straighten
 
-This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe.png) works only with curve-like ROIs ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)).
+This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe.png) works only with curve-like ROIs ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)).  
+It allows to "straighten" the volume intensity data along the curve by using [rotation minimizing frame](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b) (and see below).  
+The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size) and the output volume has the same isotropic voxel size.  
+This method works best with Spline mode for [[ROI Shape Interpolation]].  
+Here is a toy dataset example of two spirals with a shift:  
+![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
+The cyan curve was traced using [Semi auto tracing]:  
+![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_with_ROI.png)  
+The result of "straighten" operation:  
+![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_straigntened.png)  
+
 
 ### Split volume
 
@@ -44,7 +54,6 @@ Here is an example volume with a cross-section plane ROI before splitting:
 ![example before](https://katpyxa.info/software/BigTrace/panels/measure/split_before.png)  
 And here it is after, two obtained dataset merged together and colorcoded:  
 ![example after](https://katpyxa.info/software/BigTrace/panels/measure/split_after.png)  
-
 
 ## Settings
 
