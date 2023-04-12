@@ -33,11 +33,12 @@ The picture below illustrates an example of Polyline ROI in 2D case. The ROI's s
 In the case of **voxel** interpolation, connecting segments between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
 The last link provides detailed info, but it is just a way to draw a continuous line on a grid.  
 In this case, the base "_backbone_" curve will be passing through the centers of voxels (shown in purple on the picture below).  
-For the measurement purpose, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangent of the curve will be calculated using piece-wise linear interpolation.
+For the measurement purpose, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation.
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
 
-In the case of **smooth** interpolation, lines between points will be treated as continuous and sampled accordingly.   
+In the case of **smooth** interpolation, lines between points will be treated as continuous and sampled accordingly.  
+Here (and below) the sampled locations are shown with cyan color dots.    
 
 ![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png) 
 
