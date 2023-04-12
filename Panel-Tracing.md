@@ -90,7 +90,7 @@ These settings define parameters for **[[Semi auto tracing]]** mode.
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
 Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate the Hessian matrix.   
-Alternatively, one can look at the [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
+Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
 
 **Orientation weight (0-1):** It is a bit complicated parameter. Basically, when the plugin searches for the best path between two points, it minimizes the "travel function" (or cost) based on the "tubeness" of voxels along the path **and** the orientation of the curve inside those voxels. This parameter defines, how much each term contributes to the cost minimization (0 = only "tubeness", 1 = only orientation). The implementation is similar to [NeuronJ](https://imagescience.org/meijering/software/neuronj/), see [the paper](https://imagescience.org/meijering/publications/1016/) for details. 
 
