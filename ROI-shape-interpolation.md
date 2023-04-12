@@ -64,6 +64,7 @@ So now this new "backbone" curve will be used for equidistant sampling.
   
 The smooth operation is applied to preserve the position of the ends of the trace. For that, for the first (and last) point the averaging window size is 1, for the second (and second before last) point it is equal to 3, and so on, until the window reaches the specified value.  
 
-The recommended size of the _Smoothing window_ parameter is in the range of 3-11 points (but depends on the application. Since ROI appearance reflects this parameter, it is easy to spot artifacts. The large values of this parameter lead to "over smoothing", shown in an example below. 
+The recommended size of the _Smoothing window_ parameter is in the range of 3-11 points. But, of course, it depends on the specific tracing/application.  
+Since ROI appearance reflects this parameter, it is easy to spot artifacts. The large values of this parameter lead to "over smoothing", illustrated in an example below. 
 
 ![Large smooth window artifact](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/smooth_short.gif)
