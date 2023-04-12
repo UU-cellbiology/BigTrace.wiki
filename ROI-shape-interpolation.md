@@ -1,7 +1,7 @@
 **TL;DR (Summary):** 
 * **Voxel** mode of interpolation is coarse-grained to centers of voxels;
 * **Smooth** mode builds more smooth shape by using the running average of coordinates (depends on _Smoothing window_);
-* **Spline** mode fits spline to the smooth approximation (also depends on _Smoothing window_);
+* **Spline** mode fits a spline to the smooth approximation (also depends on _Smoothing window_);
 * Usable _Smoothing window_ values are in the range between 3 and 11 points;
 
 ***
@@ -11,33 +11,33 @@
 The loaded analyzed image (volume) consists of discrete blocks, called voxels (3D pixels). So it is basically a grid in XYZ space.     
 When the plugin creates ROIs, their defining shape points are specified and [[stored|File format]] with precision of this grid.   
 Basically, each point could be positioned only at the center of the grid's voxel cell.  
-But for visualization and analysis sometimes it is better to treat ROIs as more continuous or smooth shapes.  
-Therefore there are two main modes of ROI shape interpolation in the plugin: **voxel** (grid level) and **subvoxel** (continuous/smooth).   
-This page describes details of this interpolation for each type of ROI.
+But for visualization, analysis and measurements sometimes it is better to treat ROIs as more continuous or smooth shapes.  
+Therefore there are three main modes of ROI shape interpolation in the plugin: **voxel** (grid level), **smooth** (averaged) and **spline** (continuous and most smooth).   
+This page describes the details of interpolations for each type of ROI.
 
 ### Point ROI
 
 Since it is just one point, its coordinates always belong to some voxel, and no interpolation is necessary.  
 It is independent of interpolation mode, results would always be the same.   
-Note, again, that currently measurements will ignore point size/radius and provide intensity measurements only at its center.
+Note that current measurements will ignore point size/radius and provide intensity measurements only at its center.  
+(soon to be updated)
 
 ### Polyline ROI
 
-Polyline ROI consists of a set of points that are connected by lines. Basically, only point coordinates are stored.   
+Polyline ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
 The selected mode of interpolation defines, how connecting lines are reconstructed.  And how measurements will be performed along those lines.  
-The picture below illustrates an example of Polyline ROI in 2D case. The ROI's set of points is specified by blue dots and there is a voxel grid. In this case, for the illustration, the voxel depth value is large than the voxel height. 
+The picture below illustrates an example of Polyline ROI in 2D case. The ROI's set of points is specified by blue dots and there is a voxel grid. In this case, for the illustration, the voxel depth value is larger than the voxel height. 
 
 ![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
 
-In the case of **voxel** interpolation, lines between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
-The last link provides detailed info, but it is just a way to draw a continuous line on a grid.   
-In this case points (intensity) values sampled along the lines are positioned at the centers of voxels (shown in purple on a picture below), so there is no need for intensity interpolation.
+In the case of **voxel** interpolation, connecting segments between points will be reconstructed using [Bresenham algorithm](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm).    
+The last link provides detailed info, but it is just a way to draw a continuous line on a grid. 
+In this case, the base "backbone" curve will be passing through the centers of voxels (shown in purple on a picture below).  
+For he measurements purpose this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). The tangent of the curve will be calculated using piece-wise linear interpolation.
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_voxel_2D.png)   
 
-In the case of **subvoxel** interpolation, lines between points will be sampled continuously   
-(with a step approximately equal to the smallest voxel dimension, cyan color below).   
-So intensity values at these locations will be calculated according to _Intensity interpolation_ parameter.
+In the case of **smooth** interpolation, lines between points will be treated as continuous and sampled accordingly.   
 
 ![PolyLine ROI subvoxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_subvoxel_2D.png)  
 
