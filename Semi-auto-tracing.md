@@ -1,5 +1,6 @@
 BigTrace has a semi-auto tracing mode ![semi-auto tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) that allows you to trace curves between a sequence of user-selected 3D points.  
-When you start tracing a new point/ROI (with the **`F`** shortcut), the plugin switches to "TraceBox" mode. This zooms-in to the clicked point and shows a TraceBox around this point. 
+When you start tracing a new point/ROI (with the **`F`** shortcut) in this mode, the plugin switches to "TraceBox" mode.  
+This zooms-in to the clicked point and shows a TraceBox around this point. 
 
 The TraceBox is a special sub-volume of the original data, and the image shown inside it is a type of "tubeness" called "curve saliency." This is made by calculating the Hessian matrix of the subvolume and summing up the two largest negative eigenvalues for each voxel.
 
@@ -16,7 +17,7 @@ In this mode:
 * **Finish/deseclect** current tracing with **`H`** shortcut. *
 * **Start new trace** in the TraceBox mode with **`V`** shortcut. 
 
-Since algorithm connecting points sometimes gives weird results, especially trying to jump over gaps in lines, in some areas straight line **`R`** connection works better.
+Since algorithm connecting points sometimes gives weird results, especially trying to jump over gaps in lines, in some areas straight line **`R`** connection works better (no tracing).
 
 If you want to edit/**continue** an existing trace, select it in the list first (or at the canvas using **`E`**) and press **`F`**. The plugin will calculate and show TraceBox around the last added point. 
 
