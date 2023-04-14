@@ -27,7 +27,7 @@ Note that current measurements will ignore point size/radius and provide intensi
 
 _PolyLine3D_ ROI consists of a set of points that are connected by lines. Basically, only points' coordinates are stored.   
 The selected mode of interpolation defines, how connecting lines are reconstructed. And how measurements will be performed along those lines.    
-The picture below illustrates an example of PolyLine3D ROI in 2D case. The ROI's set of points is specified by blue dots and a voxel grid is shown.  
+The picture below illustrates an example of _PolyLine3D_ ROI in 2D case. The ROI's set of points is specified by blue dots and a voxel grid is shown.  
 In this example, for a more realistic illustration case, the voxel depth value is larger than the voxel height. 
 
 ![PolyLine ROI example](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline_2D.png)   
