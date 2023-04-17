@@ -97,4 +97,15 @@ Using these nodes, an interpolating cubic spline is built (green line):
 This spline is now sampled equidistantly along the spline arclength:  
 ![spline sample](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/linetrace3Dsplinesample_crop.png)  
 Tangent vectors at sampled locations are calculated from the interpolating spline.  
-Usually this mode of shape interpolation is the most smooth with respect to the measurement parameters.
+Usually, this mode of shape interpolation is the most smooth with respect to the measurement parameters.  
+
+## Sampling voxels intensity for the curve-like ROIs
+
+The section above describes how curve-like ROIs are sampled along their arclength (taking into account corresponding curve interpolation).  
+But volumetric intensity measurement of a "thick" curve requires sampling voxels around the curve (as "inside the pipe around it").  
+For this purpose, the plugin first calculates the curve's tangent vectors at sampled locations. Then it constructs a set of normal planes (using [[rotation minimizing frame]](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten).  
+After that it samples interpolated intensity values on a circular pixel grid in each plane. 
+Here is an example showing voxel sampled locations (green dots) in the first 5 normal planes of the curve ROI:   
+![pipe_measure](https://user-images.githubusercontent.com/779131/232466057-6976c4ad-abf7-44aa-b3fa-80aec85690d9.gif)  
+The radius of the circle is equal to 0.5*_floor_(_Line thickness_). So the efficient radius (and intensity values) will change only if the _Line thickness_ parameter is increased (or decreased) by 2 pixels.   
+The pixelated circular shapes of line's profile for small thicknesses (radii) are shown below:  
