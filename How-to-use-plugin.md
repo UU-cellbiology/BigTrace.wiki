@@ -15,3 +15,4 @@ At this point, to get started, please refer to:
   
 * **[[Display and navigation]]** page describing dataset browsing;
 * **[[Creating ROIs]]** page that covers basics of working with 3D ROIs.
+* **[[Panel Measure]]** gives details on different measurements and volume extraction.
