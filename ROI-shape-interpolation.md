@@ -87,3 +87,11 @@ Since ROI appearance reflects this parameter, it is easy to spot artifacts. The 
 ![Large smooth window artifact](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/smooth_short.gif)
 
 ### LineTrace3D ROI spline
+
+In **spline** mode, at the first step, a smooth version of the curve is built (magenta dots).  
+Then using the same _Smoothing window_ parameter step, spline nodes points are selected from it (shown as green dots):  
+![spline nodes](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/linetrace3Dsplinenodes_crop.png)  
+Notice that end points are always included.  
+Using these nodes, an interpolating cubic spline is built (green line):  
+![spline nodes & spline](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/linetrace3Dsplinenodesfit_crop.png)  
+This spline is now sampled equidistantly along the spline arclength: 
