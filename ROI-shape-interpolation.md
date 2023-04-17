@@ -38,7 +38,7 @@ In this case, the base "_backbone_" curve will be passing through the centers of
 So it is a piece-wise linear polyline. The measured length of the curve would be equal to the arc length (sum of all segments).  
 For intensity measurements, this base curve will be sampled with a step equal to the minimum [voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). 
 The tangents of the curve at sampling positions will be calculated using piece-wise linear interpolation (for coalignment measurements and visualization).  
-The sampled positions are shown in cyan on the right plot:   
+The sampled positions are shown in cyan on the second plot:   
 
 ![PolyLine ROI voxel](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline3Dvoxel_crop.png) ![PolyLine ROI voxel sample](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/polyline3Dvoxelsample_crop.png)     
 
