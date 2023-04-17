@@ -109,3 +109,5 @@ Here is an example showing voxel sampled locations (green dots) in the first 5 n
 ![pipe_measure](https://user-images.githubusercontent.com/779131/232466057-6976c4ad-abf7-44aa-b3fa-80aec85690d9.gif)  
 The radius of the circle is equal to 0.5*_floor_(_Line thickness_). So the efficient radius (and intensity values) will change only if the _Line thickness_ parameter is increased (or decreased) by 2 pixels.   
 The pixelated circular shapes of line's profile for small thicknesses (radii) are shown below:  
+![pipe_measure](https://katpyxa.info/software/BigTrace/ROIsShapeInterpolation/line_thickness.gif)  
+(2D [hypersphere](https://imagej.net/libs/imglib2/examples#example-4---specialized-iterables) from imglib2 is used).
