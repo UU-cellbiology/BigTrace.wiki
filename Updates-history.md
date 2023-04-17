@@ -1,4 +1,4 @@
-## 0.2.0 (work in progress)
+## 0.2.0
 Major update concerning curves' shapes interpolation and measurements:
 
 - line profile and intensity measurements now take into account "curve thickness" parameter;
