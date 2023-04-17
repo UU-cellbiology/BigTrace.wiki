@@ -4,7 +4,7 @@ This zooms-in to the clicked point and shows a TraceBox around this point.
 
 The TraceBox is a special sub-volume of the original data, and the image shown inside it is a type of "tubeness" called "curve saliency." This is made by calculating the Hessian matrix of the subvolume and summing up the two largest negative eigenvalues for each voxel.
 
-![start tracing](https://katpyxa.info/software/BigTrace/BigTrace_start_tracing.gif)
+![semi-auto_optim](https://user-images.githubusercontent.com/779131/232474378-7f259b0b-5418-412e-b6e1-ba982dba4375.gif)
 
 In semi-auto tracing mode, you can keep adding new points inside the current location of the _TraceBox_ using the **`F`** shortcut. The plugin will try to find the most optimal path through the volume connecting the last added point.
 
@@ -12,7 +12,7 @@ In this mode:
 
 * the last added (tip) point of the trace can be **removed** using **`G`** shortcut.
 * **Advance TraceBox forward** happens with **`T`** shortcut. It moves TraceBox so it is positioned around the last added point.
-* **Reverse** active tracing point of current curve with **`Y`** shortcut. The other end (tip) of the trace becomes active.
+* **Reverse** active tracing endpoint of the current curve with **`Y`** shortcut. The other end (tip) of the trace becomes active.
 * **Straight line** connection/segment (not tracing) can be added with **`R`** shortcut.
 * **Finish/deseclect** current tracing with **`H`** shortcut. *
 * **Start new trace** in the TraceBox mode with **`V`** shortcut. 
