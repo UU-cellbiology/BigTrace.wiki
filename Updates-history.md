@@ -1,3 +1,6 @@
+## 0.2.1
+- added intensity/SD measurements for _Point3D_ ROI (sphere of 0.5*floor(Point size) radius);
+
 ## 0.2.0
 Major update concerning curves' shapes interpolation and measurements:
 
