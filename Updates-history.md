@@ -1,4 +1,5 @@
 ## 0.2.1
+- fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
 - finally fixed _Point3D_ shader for the proper scale and window aspect ratio;
 - added intensity/SD measurements for _Point3D_ ROI (sphere of 0.5*floor(Point size) radius);
 
