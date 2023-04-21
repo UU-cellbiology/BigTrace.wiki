@@ -1,4 +1,5 @@
 ## 0.2.1
+- finally fixed _Point3D_ shader for the proper scale and window aspect ratio;
 - added intensity/SD measurements for _Point3D_ ROI (sphere of 0.5*floor(Point size) radius);
 
 ## 0.2.0
