@@ -77,8 +77,10 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 
 * _Length_ - ROI length (depends on [[ROI Shape interpolation]]);
 * _Distance between ends_ - the distance between endpoints of a curve;
-* _Mean intensity_ - average intensity along ROI (for curves depends on both Shape and Intensity interpolation). For curve ROIs first an average intensity of a circle in the normal plane is calculated at each sampling step (see more [here](https://github.com/ekatrukha/BigTrace/wiki/ROI-shape-interpolation#sampling-voxels-intensity-for-the-curve-like-rois)). The circle's radius is equal to 0.5*_floor_(_Line thickness_). Then the mean of these values is reported.
-* _SD intensity_ - standard deviation of the intensity along ROI (depends on both Shape and Intensity interpolation);
+* _Mean intensity_ - average intensity along ROI (for curves depends on both Shape and Intensity interpolation). 
+   * For _Point3D_ ROI calculated among voxels inside the sphere of _Point size_ diameter. 
+   * For curve-like ROIs first an average intensity of a circle in the normal plane is calculated at each sampling step (see more [here](https://github.com/ekatrukha/BigTrace/wiki/ROI-shape-interpolation#sampling-voxels-intensity-for-the-curve-like-rois)). The circle's radius is equal to 0.5*_floor_(_Line thickness_). Then the mean of these values is reported.
+* _SD intensity_ - standard deviation of the intensity along a ROI. For point ROI it is an SD of voxels inside the sphere. For the curve-like ROIs it is SD of average values in normal planes;
 * _Straightness_ - the ratio of the distance between endpoints to total curve length (depends on ROI Shape interpolation);
 * _Ends coordinates_ - XYZ coordinates of curve's endpoints in space units;
 * _End-end direction_ - normalized vector (length equals one) of vector difference between endpoints;
