@@ -20,8 +20,7 @@ This page describes the details of each interpolation depending on the ROI type.
 
 Since it is just one point, its coordinates always belong to some voxel, and no interpolation is necessary.  
 It is independent of interpolation mode, results would always be the same.   
-Note that current measurements will ignore point size/radius and provide intensity measurements only at its center.  
-(soon to be updated)
+The voxels inside a sphere of radius 0.5*_floor_(_Point size_) are used to measure intensity.
 
 ## PolyLine3D ROI
 
