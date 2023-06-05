@@ -16,3 +16,10 @@ At this point, to get started, please refer to:
 * **[[Display and navigation]]** page describing dataset browsing;
 * **[[Creating ROIs]]** page that covers basics of working with 3D ROIs.
 * **[[Panel Measure]]** gives details on different measurements and volume extraction.
+
+### Video tutorial
+
+There is an excellent video tutorial made by Johanna M. Dela Cruz, see below.  
+
+
+[![video tutorial BigTrace](http://img.youtube.com/vi/Viqf4txCCJ0/0.jpg)](http://www.youtube.com/watch?v=Viqf4txCCJ0 "BigTrace tutorial")
