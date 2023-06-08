@@ -1,3 +1,10 @@
+## 0.3.0
+Major update: time addition
+- added the possibility of loading imaging data containing a time;
+- each ROI is now assigned to a specific time point/frame. It can be changed it in the ROI settings;
+- ROI save csv format slightly changed;
+- ROIs are now measured at specific time points;
+
 ## 0.2.1
 - fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
 - finally fixed _Point3D_ shader for the proper scale and window aspect ratio;
