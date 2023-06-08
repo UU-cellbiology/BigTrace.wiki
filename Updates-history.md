@@ -1,10 +1,10 @@
 ## 0.3.0
 Major update: time addition
-- added the possibility of loading imaging data containing a time;
-- each ROI is now assigned to a specific time point/frame. It can be changed it in the ROI settings;
-- ROI save csv format slightly changed;
+- added the possibility of loading imaging data containing a time dimension;
+- each ROI is now assigned to a specific time point/frame. It can be changed  in the ROI settings;
+- ROI save _csv_ format slightly changed;
 - ROIs are now measured at specific time points;
-- straighten curve works on timelapse data;
+- straighten curve command works on timelapse data;
 
 ## 0.2.1
 - fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
