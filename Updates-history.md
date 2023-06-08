@@ -4,6 +4,7 @@ Major update: time addition
 - each ROI is now assigned to a specific time point/frame. It can be changed it in the ROI settings;
 - ROI save csv format slightly changed;
 - ROIs are now measured at specific time points;
+- straighten curve works on timelapse data;
 
 ## 0.2.1
 - fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
