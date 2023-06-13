@@ -5,6 +5,7 @@ Major update: time addition
 - ROI save _csv_ format slightly changed;
 - ROIs are now measured at specific time points;
 - straighten curve command works on timelapse data;
+- split volume across the plane ROI command works on timelapse data;
 
 ## 0.2.1
 - fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
