@@ -6,6 +6,11 @@ Major update: time addition
 - ROIs are now measured at specific time points;
 - straighten curve command works on timelapse data;
 - split volume across the plane ROI command works on timelapse data;
+- added import of Point3D ROIs from [Trackmate](https://imagej.net/plugins/trackmate/) XML files;
+- added possibility to see ROIs from previous or future time frames with adjusted transparency;
+
+Other changes:
+- for Point3D ROI added the possibility to render it as a circle (in outline/wire modes), not as a disk;
 
 ## 0.2.1
 - fixed a bug when the very last segment of curve-like ROI was not removed from the scene;
