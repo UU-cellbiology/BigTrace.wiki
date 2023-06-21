@@ -1,6 +1,6 @@
 ## Point3D
 
-Represents a sphere around a single point in 3D.
+It is actually not a point, but rather a sphere around a single point in 3D. It is rendered as a circle (in Outline/Wireframe modes) or a disk (in Surface render mode) that is positioned in a plane perpendicular to a viewing direction.
 
 ## Polyline3D
 
