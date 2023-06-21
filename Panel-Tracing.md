@@ -1,6 +1,6 @@
 The panel under the ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) icon shows ROI creation/grouping options:  
 
-![tracing panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_tracing_v0.2.0.png)
+![tracing panel](https://github.com/ekatrukha/BigTrace/assets/779131/8ba1cc6c-55bb-465e-910a-16715400333d)
 
 ## Tracing type
 
@@ -10,6 +10,8 @@ For the description of ROI interface please refer to **[[Creating ROIs]]** page.
   
   
 A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+
+There is a possibility to [import ROIs](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#importing-rois) from external data using ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button.
 
 ## ROI Manager
 This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in these settings, see below).   
@@ -22,7 +24,9 @@ If an ROI is a member of **[[Groups]]**, its name will contain a prefix in squar
 
 **Properties** dialog defines individual ROI's render and measurement parameters: 
 
-![ROI properties dialog](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_properties.png)
+![ROI properties dialog](https://github.com/ekatrukha/BigTrace/assets/779131/c2d4d308-18b7-461f-b0d2-6da900772128)
+
+**Time Point** field specifies to which time frame the ROI is assigned. Time frames are indexed from zero.
 
 The values of **Point size** and **Line thickness** parameters are specified in **voxels**. They define intensity and volume measurements for this ROI. 
 
@@ -56,22 +60,22 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
   
 These are global rendering parameters, common for all ROIs.
 
-![roi render settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_roi_render.png)
+![roi render settings dialog](https://github.com/ekatrukha/BigTrace/assets/779131/f4488032-9d0e-45e8-b575-4fac90085502)
 
 The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
 
 **[[ROI shape interpolation]]** option specifies how ROIs are displayed and measured. **NB:** it is synchronized with the corresponding measurement option.
 
-**Trace smoothing window (points)** defines a window for smoothing of line traces ([_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)) in _Smooth_ mode and positioning of nodes for the spline fitting (in a _Spline_ mode). In short, the larger the value, the more smooth the trace will be. See link above for more details on the procedure. 
+**Trace smoothing window (points)** defines a window for smoothing of line traces ([_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)) in _Smooth_ mode and positioning of nodes for the spline fitting (in a _Spline_ mode). In short, the larger the value, the more smooth the trace will be. See the link above for more details on the procedure. 
 
 **# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around [_PolyLine3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
-Here is an example of the same ROI rendered with sectors number 4, 10 and 20:   
+Here is an example of the same ROI rendered with sectors number 4, 10, and 20:   
 
 ![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw.png)
 
-**Wireframe contour distance (px)** defines the distance between pipe's contours along the ROI.   
+**Curve contour distance (px)** defines the distance between pipe's contours along the ROI.   
 It can be useful if you want to "see inside ROI".  
-Here is the same ROI rendered with the distance of 1, 5 and 20 pixels between contours:   
+Here is the same ROI rendered with the distance of 1, 5, and 20 pixels between contours:   
 
 ![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw.png)
 
@@ -80,7 +84,11 @@ Here is an example with the step of 10 (left) and 50 (right) pixels:
 
 ![cross-section grid step](https://katpyxa.info/software/BigTrace/panels/tracing/plane_grid.png) 
 
-In short, it allows to tune the "transparency" of the cross-section plane ROI.
+In short, it allows tuning the "transparency" of the cross-section plane ROI.
+
+**Show ROI over time:** option available for timelapse data. In the **current timepoint** mode, only ROIs present at the current time frame will be rendered on canvas.  
+
+**Backward/forward in time** modes allow to render ROIs from previous/next time points specified by the range indicated in **Time fade range (frames)** parameter. ROIs from adjacent time points are rendered with decreasing opacity, depending on their "time distance" from the current position.
 
 ### Tracing
 
@@ -101,3 +109,5 @@ Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatru
 **Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with **`T`**) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or the center of the box (value 0).
 
 **Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
+
+### Importing ROIs
