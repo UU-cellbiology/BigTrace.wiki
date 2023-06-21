@@ -38,8 +38,9 @@ In the "_Outline_" mode only a center line (for curve ROIs) and cross-section bo
 In the "_Wire_" mode the wireframes of ROIs are rendered:  
 ![wireframe render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_wireframe.png)   
 and in the "_Surface_" mode, well, the surface is rendered:   
-![surface render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_surface.png) 
-
+![surface render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_surface.png)   
+[_Point ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) are rendered as circles in _Outline/Wire_ modes and as disks in the _Surface_ mode.  
+  
 These settings are for visualization only, they do not affect ROI measurements.  
 To change the appearance of a batch of ROIs, a similar dialog of **[[Groups]]** can be used. 
 
