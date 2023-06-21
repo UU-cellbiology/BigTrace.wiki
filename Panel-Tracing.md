@@ -39,7 +39,7 @@ In the "_Wire_" mode the wireframes of ROIs are rendered:
 ![wireframe render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_wireframe.png)   
 and in the "_Surface_" mode, well, the surface is rendered:   
 ![surface render](https://katpyxa.info/software/BigTrace/panels/tracing/ROI_render_surface.png)   
-[_Point ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) are rendered as circles in _Outline/Wire_ modes and as disks in the _Surface_ mode.  
+[_Point3D ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) are rendered as circles in _Outline/Wire_ modes and as disks in the _Surface_ mode.  
   
 These settings are for visualization only, they do not affect ROI measurements.  
 To change the appearance of a batch of ROIs, a similar dialog of **[[Groups]]** can be used. 
@@ -112,3 +112,15 @@ Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatru
 **Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
 
 ### Importing ROIs
+
+The dialog under ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button allows importing of ROIs from external sources.   
+At the current moment (v.0.3.0) only import of [_Point3D ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) from [Trackmate](https://imagej.net/plugins/trackmate/) XML files   
+produced by executing "_Export tracks to XML file_" command (in the last panel of Trackmate) are supported.   
+
+**NB:** The size and rendering details of the imported ROIs will be defined by the currently selected Group in the **[[Groups]]** box (by default _*undefined*_). 
+So we advise you to adjust these settings beforehand.   
+
+The color of imported ROIs can be either selected randomly per track or inherited from the Group settings.  
+Imported ROIs names reflect track number and point number within in. The visibility of ROIs from previous/next time points can be adjusted in [the settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render).   
+Note that since imported ROIs are just a set of points, track's edges are not rendered.  
+ 
