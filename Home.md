@@ -22,6 +22,7 @@ At the current moment, it implements 3D ROIs (points and lines) for manual/semi-
 * **[[ROI shape interpolation]]**
 * **[[File format]]**
 * **[[Main shortcuts]]** 
+* **[[Updates history]]** 
 
 <br />
 
