@@ -7,4 +7,4 @@ To use this plugin you would need to install the latest version of [Fiji](http:/
 * tick a check box next to it.
 
 **If this method didn't work**, try alternative way. Make sure you have BDV installed, it should appear in _Plugins_-> _BigDataViewer_.  
-Download and copy a set of binary jar files from the [current release](https://github.com/ekatrukha/BigTrace/releases/download/0.0.5/btrace-0.0.5.zip) to the _jar_ folder of FIJI.
+Download zip file, extract and copy a set of binary jar files from the [latest release](https://github.com/ekatrukha/BigTrace/releases) to the _jar_ folder of FIJI.
