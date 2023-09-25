@@ -1,3 +1,7 @@
+## 0.3.1
+
+Bug fix: conversion from float to unsignedbyte for "trace vectors" changed for new version of imglib2 (now 6.1.0).
+
 ## 0.3.0
 Major update: time addition
 - added the possibility of loading imaging data containing a time dimension;
