@@ -1,4 +1,6 @@
-First run _Plugins-> BigTrace X.X.X->Open TIF/BDV(xml) volume_ command to open an image file.
+After installation, first run _Plugins-> BigTrace X.X.X->Open TIF/BDV(xml) volume_ command to open an image file.
+
+It is assumed you are going to use a 3D dataset.
 
 The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks + timelapse in TIFF or HDF5/XML [BDV](https://imagej.net/plugins/bdv/) format.
 
