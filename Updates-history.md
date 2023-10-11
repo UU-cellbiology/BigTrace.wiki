@@ -1,3 +1,7 @@
+## 0.3.2
+
+- In "semi-auto" trace mode initial user click of the user (around intensity maximum) is further refined by finding the local maximum in the saliency (TraceBox) space;
+
 ## 0.3.1
 
 Bug fix: conversion from float to unsignedbyte for "trace vectors" changed for new version of imglib2 (now 6.1.0).
