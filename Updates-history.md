@@ -1,5 +1,6 @@
 ## 0.3.2
 
+- added "**one-click tracing**", so far initial, "proof-of-concept" version;
 - In "semi-auto" trace mode initial user click of the user (around intensity maximum) is further refined by finding the local maximum in the saliency (TraceBox) space;
 - Fixed a bug of "on-screen" ROI selection in case some of the curves have only one vertex; 
 
