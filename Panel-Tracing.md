@@ -1,11 +1,11 @@
 The panel under the ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) icon shows ROI creation/grouping options:  
 
-![tracing panel](https://github.com/ekatrukha/BigTrace/assets/779131/8ba1cc6c-55bb-465e-910a-16715400333d)
+![tracing panel](https://katpyxa.info/software/BigTrace/BigTrace_tracing_tab_0.3.2.png)
 
 ## Tracing type
 
 The set of toggle buttons defines, what [type of ROI](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types) will be added to the ROI manager upon point addition.  
- ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png)  ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png)  
+ ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png)  ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png)  ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png)  
 For the description of ROI interface please refer to **[[Creating ROIs]]** page.  
   
   
@@ -61,7 +61,7 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
   
 These are global rendering parameters, common for all ROIs.
 
-![roi render settings dialog](https://github.com/ekatrukha/BigTrace/assets/779131/f4488032-9d0e-45e8-b575-4fac90085502)
+![roi render settings dialog](https://katpyxa.info/software/BigTrace/BigTrace_but_settings_0.3.2.png)
 
 The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
 
@@ -93,15 +93,15 @@ In short, it allows tuning the "transparency" of the cross-section plane ROI.
 
 ### Tracing
 
-These settings define parameters for **[[Semi auto tracing]]** mode.
-
-![tracing settings dialog](https://katpyxa.info/software/BigTrace/panels/tracing/settings_tracing.png)
+Settings at this tab define parameters for **both** **[[Semi auto tracing]]** and **[[One-click tracing]]** modes.
 
 **Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
 Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate the Hessian matrix.   
 Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
 
-**Orientation weight (0-1):** It is a bit complicated parameter. Basically, when the plugin searches for the best path between two points, it minimizes the "travel function" (or cost) based on the "tubeness" of voxels along the path **and** the orientation of the curve inside those voxels. This parameter defines, how much each term contributes to the cost minimization (0 = only "tubeness", 1 = only orientation). The implementation is similar to [NeuronJ](https://imagescience.org/meijering/software/neuronj/), see [the paper](https://imagescience.org/meijering/publications/1016/) for details. 
+**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
+
+### Semi-auto
 
 **Trace box size (px)** specifies dimension of TraceBox. Basically, it is the length of the edge of the cube/box displayed in the [[Semi auto tracing]] mode.
 
@@ -109,7 +109,13 @@ Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatru
 
 **Trace box advance [0-center..1-edge]** initial TraceBox always has the initial point in the middle of the box. But after advancing it (with **`T`**) shortcut, this option specifies, where TraceBox will be positioned with respect to the last added point. The plugin calculates the last direction of the curve and positions the last point along this direction either at the edge (value 1) or the center of the box (value 0).
 
-**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
+**Orientation weight (0-1):** It is a bit complicated parameter. Basically, when the plugin searches for the best path between two points, it minimizes the "travel function" (or cost) based on the "tubeness" of voxels along the path **and** the orientation of the curve inside those voxels. This parameter defines, how much each term contributes to the cost minimization (0 = only "tubeness", 1 = only orientation). The implementation is similar to [NeuronJ](https://imagescience.org/meijering/software/neuronj/), see [the paper](https://imagescience.org/meijering/publications/1016/) for details. 
+
+### One click trace
+
+**Intermediate vertex placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
+
+** Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves. In more details: it is a minimum of a cosine of the angle between curve calculated direction in two neighboring voxels. 
 
 ### Importing ROIs
 
