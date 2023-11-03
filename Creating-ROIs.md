@@ -7,9 +7,10 @@ Depending on the [[ROI types]]:
 1. ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) single point (sphere);
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight or spline segments);
 3. ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) [semi-auto curve trace](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) (points, connected by curved traces);
-4. ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png) cross-section plane (a plane fitted to a set of points).
+4. ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) [one-click curve trace](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing) (points, connected by curved traces);
+5. ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png) cross-section plane (a plane fitted to a set of points).
 
-So the process of any ROI creation is basically a process of addition/deletion of 3D points. 
+So the process of any ROI creation is a process of addition/deletion of 3D points. 
 
 Point addition happens by clicking on the canvas displaying the dataset (shortcut **`F`**, see below). In this case, the plugin finds a maximum intensity voxel in the direction of the click, creates a 3D point/vertex with its coordinates, assigns it to the selected ROI type, and updates the displayed ROI shape.  
 
@@ -23,7 +24,7 @@ The addition/deletion of ROI points is managed by the following shortcuts/button
 
 In the case of multicolor images, the point location (maximum intensity voxel) will be determined only by the source (channel) selected in the "_Active_" drop-down list of **[[Panel Tracing]]**.  
 
-In the case of timelapse dataset, each ROI is assigned to a specific time point.
+In the timelapse dataset, each ROI is assigned to a specific time point.
 
 Newly added/created ROI will be automatically assigned to a group, currently selected in the **[[Groups]]** drop-down menu of the **[[Panel Tracing]]**.
 
@@ -33,4 +34,4 @@ Here is a short demo showing interface usage:
 
 This covers the basic features of ROIs creation/editing.  
 For more information about ROIs features,  
-please read about ROIs [[Groups]], [[Panel Tracing]], [[Semi-auto tracing]].
+please read about ROIs [[Groups]], [[Panel Tracing]], [[Semi-auto tracing]], [[One-click tracing]].
