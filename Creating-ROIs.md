@@ -7,7 +7,7 @@ Depending on the [[ROI types]]:
 1. ![button point](https://katpyxa.info/software/BigTrace/BigTrace_but_point.png) single point (sphere);
 2. ![button polyline](https://katpyxa.info/software/BigTrace/BigTrace_but_polyline.png) polyline (points, connected by straight or spline segments);
 3. ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) [semi-auto curve trace](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) (points, connected by curved traces);
-4. ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) [one-click curve trace](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing) (points, connected by curved traces);
+4. ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) [one-click curve trace](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing) (points, connected by curved traces);
 5. ![button crossection](https://katpyxa.info/software/BigTrace/BigTrace_but_crosssection.png) cross-section plane (a plane fitted to a set of points).
 
 So the process of any ROI creation is a process of addition/deletion of 3D points. 
