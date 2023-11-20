@@ -1,3 +1,10 @@
+## 0.3.3
+
+- switched to [bvv-playground v.0.1.1](https://github.com/ekatrukha/bvv-playground/releases/tag/bvv-playground-0.1.1), updated to bvv [v.0.3.3](https://github.com/bigdataviewer/bigvolumeviewer-core/tree/60fe3d0595f1a68dd45f85e216f09b369eaa165d);
+- minor code refactoring;
+- for timelapse datasets "current point" now shows ROI only at the current timepoint.
+ 
+
 ## 0.3.2
 
 - added "**one-click tracing**", so far initial, "proof-of-concept" version;
