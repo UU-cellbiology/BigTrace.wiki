@@ -40,5 +40,9 @@ in detail on the **[[Panel View/Crop]]** page.
 
 After getting familiar with dataset navigation, continue to **[[Creating ROIs]]**.
 
+## Bookmarks
+
+To save a specific location/orientation, you can press **`⇧ Shift`** +  **`B`**, and a short message "set bookmark" will appear. Press a button on a keyboard to assign/bookmark this location. To return to it, first press **`B`** and then the button for the corresponding bookmark.  
+
 
  
