@@ -14,7 +14,7 @@ In this sub panel you can toggle:
 This selection box defines the way the dataset is rendered.  
 One can choose between "_Maximum intensity_" projection and "_Volumetric_" rendering.  
 "_Volumetric_" here corresponds to the "transparency rendering" or "alpha-blending" ray-casting.   
-Alternatively, one can switch between them using shortcut **`P`**  
+Alternatively, one can switch between them using shortcut **`O`**  
 Here is an example illustrating a difference:  
 _Maximum intensity_  
 
