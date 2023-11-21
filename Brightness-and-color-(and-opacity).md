@@ -33,14 +33,14 @@ The checkboxes on the right part of the box allow you to **group** channels toge
 
 ## Visibility & Grouping
 
-This dialog can be shown using **`F6`** shortcut.
+An alternative way to change brightness/contrast for one or multiple channels or to switch some sources on/off is to use Cards panel on the right side of BigVolumeViewer canvas. This panel can be extended using shortcut **`P`** (and collapsed with **`⌃ Ctrl`** + **`P`**).     
+Or using arrows at the middle of the right edge of the canvas.
 
-![Visibility & Grouping dialog](https://katpyxa.info/software/BigTrace/brightness/Vis_group.png) 
- 
+![Cards_panel](https://github.com/ekatrukha/BigTrace/assets/779131/e623aceb-2ac4-4898-b4ee-c5f278c6f029)
 
-It is pretty much the same as its [BDV version](https://imagej.net/plugins/bdv/#displaying-multiple-sources), follow the link for more information.   
-By default "**enable fused mode**" shows all active channels (otherwise just current).  
-You can toggle channel (source) visibility with corresponding checkboxes at the top. It can be handy to focus on one channel at a time.  
+By default Display mode "**Fused**" mode shows all active channels (otherwise just current).  
+You can toggle channel (source) visibility with corresponding checkboxes at the **Sources** inset. It can be handy to focus on one channel at a time. A similar brightness/contrast panel per one source is displayed at the bottom of the inset.
 
+**Groups** panel inset allows you to create a group of sources/channels and change their parameters simultaneously.
 
 **NB:** The channel for ROI selection/Measurements is specified in the BigTrace window "Active channel" box. Even if the channel is "not active" in this dialog, BigTrace will use its intensity volume to create/measure ROIs.
