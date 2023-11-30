@@ -1,3 +1,11 @@
+## 0.3.4
+
+- added lazy loading of BioFormats using [bigdataviewer-image-loaders](https://github.com/BIOP/bigdataviewer-image-loaders);
+- switched to [bvv-playground v.0.1.2](https://github.com/ekatrukha/bvv-playground/releases/tag/bvv-playground-0.1.2) that allows to apply transform to 'crop' function;
+- added 'on-the-fly' data deskew of Zeiss CZI LLS7 files;
+- as a plug, wrote modified bigdataviewer-image-loaders to load 8-bit data as 16-bit, since BVV supports only 16-bit texture;
+
+
 ## 0.3.3
 
 - switched to [bvv-playground v.0.1.1](https://github.com/ekatrukha/bvv-playground/releases/tag/bvv-playground-0.1.1), updated to bvv [v.0.3.3](https://github.com/bigdataviewer/bigvolumeviewer-core/tree/60fe3d0595f1a68dd45f85e216f09b369eaa165d);
