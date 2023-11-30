@@ -12,11 +12,13 @@
 ### View/Navigation
 
 * **`S`** - BDV dialog [brighness/contrast](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)) and LUTs of sources
+* **`P`** - Cards version of BDV dialog [brighness/contrast](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)) and visibility and grouping of sources
 * **`D`** - [zoom in](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) to a local volume
 * **`C`** - [zoom out](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) and fit dataset to screen
 * **`X`** - reset [crop](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#crop)
-* **`P`** - toggle [render method](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#render-method)
+* **`O`** - toggle [render method](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#render-method)
 * **`1`** - zoom out and align to XY plane
 * **`2`** - zoom out and align to YZ plane 
 * **`3`** - zoom out and align to YZ plane 
-* **`F6`** - Visibility & Grouping [BDV dialog](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)#visibility--grouping)
+* **`M`** or **`>`** - move one time point forward 
+* **`N`** or **`<`** - move one time point backwards
