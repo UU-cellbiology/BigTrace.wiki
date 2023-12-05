@@ -8,6 +8,7 @@
 - added possibility to show CropBox and extract cropped volume;
 - double-click on the ROI list focuses viewer on the ROI;
 - added time point to the measurements Results table;
+- the last added vertex for all ROIs (except Point3D) is now displayed as a square, not a round point;
 - some interface adjustments, mostly auto-expanded ROI list.
 
 
