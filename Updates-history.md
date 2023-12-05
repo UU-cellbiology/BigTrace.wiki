@@ -5,7 +5,10 @@
 - added 'on-the-fly' data deskew of [Zeiss LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) CZI files;
 - as a plug, wrote modified methods from bigdataviewer-image-loaders (in a pretty ugly way) to load 8-bit data as 16-bit, since BVV supports only 16-bit texture;
 - added possibility to [Streighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) all visible curve ROIs and save results as TIF files;
-- some interface adjustment, mostly auto-expanded ROI list.
+- added possibility to show CropBox and extract cropped volume;
+- double-click on the ROI list focuses viewer on the ROI;
+- added time point to the measurements Results table;
+- some interface adjustments, mostly auto-expanded ROI list.
 
 
 ## 0.3.3
