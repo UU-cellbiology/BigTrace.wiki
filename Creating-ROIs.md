@@ -26,6 +26,8 @@ In the case of multicolor images, the point location (maximum intensity voxel) w
 
 In the timelapse dataset, each ROI is assigned to a specific time point.
 
+**Double-click** on the ROI name in the ROI Manager list brings the viewer's focus on it.
+
 Newly added/created ROI will be automatically assigned to a group, currently selected in the **[[Groups]]** drop-down menu of the **[[Panel Tracing]]**.
 
 Here is a short demo showing interface usage:  
