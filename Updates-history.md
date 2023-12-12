@@ -1,3 +1,8 @@
+## 0.3.5
+
+- added check for self-intersection during "one-click" tracing to avoid infinite circular tracing;
+- adjusted initial canvas render settings a bit;
+
 ## 0.3.4
 
 - added lazy loading of BioFormats using [bigdataviewer-image-loaders](https://github.com/BIOP/bigdataviewer-image-loaders);
