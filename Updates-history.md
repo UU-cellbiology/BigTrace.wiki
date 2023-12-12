@@ -2,6 +2,7 @@
 
 - added check for self-intersection during "one-click" tracing to avoid infinite circular tracing;
 - adjusted initial canvas render settings a bit;
+- added ROI and intensity interpolation settings to Straighten and Crop extraction dialogs.
 
 ## 0.3.4
 
