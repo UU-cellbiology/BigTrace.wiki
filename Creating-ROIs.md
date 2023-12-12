@@ -19,7 +19,7 @@ The addition/deletion of ROI points is managed by the following shortcuts/button
 * shortcut **`F`** **adds a new point** to the ROI _selected_ in the ROI Manager list. If no ROI is selected, it creates a new ROI with one point. If you want to make a new ROI, first use _deselect_ shortcut (see below).
 * shortcut **`G`** **removes/deletes** the last point added to ROI.
 * shortcut **`H`** **deselects** ROI (or stops tracing).
-* shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, in polyline/semi-auto trace ROIs it makes another end of a curve active, so new points will be added from that end. The current final added point has a square around it. 
+* shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, for polyline/trace ROIs it makes another end of a curve active, so new points will be added from that end. The current final added point has a square around it. 
 * shortcut **`E`** **selects** the ROI closest to the clicked point.
 
 In the case of multicolor images, the point location (maximum intensity voxel) will be determined only by the source (channel) selected in the "_Active_" drop-down list of **[[Panel Tracing]]**.  
