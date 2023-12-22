@@ -1,3 +1,9 @@
+## 0.3.6
+
+- added curve ROI's surface rendering using mesh, so a variety of lighting became available: plain, diffuse, shiny, silhouette;
+- changed alignment of elements in different settings dialogs;
+- moved tracing settings from the RoiManager settings dialog to separate dialogs for semi-auto and one-click. They are invoked by double-clicking corresponding icons now; 
+
 ## 0.3.5
 
 - added check for self-intersection during "one-click" tracing to avoid infinite circular tracing;
