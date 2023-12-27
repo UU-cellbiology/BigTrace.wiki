@@ -1,6 +1,7 @@
 ## 0.3.6
 
 - ROI's surface rendering is performed using mesh now, so a variety of lighting became available: plain, diffuse, shiny, silhouette;
+- Cross-section (plane) ROI render a bit tweaked to fit these new renders;
 - changed the alignment of elements in different settings dialogs;
 - moved tracing settings from the RoiManager settings dialog to separate dialogs for semi-auto and one-click. They are invoked by double-clicking corresponding icons now; 
 
