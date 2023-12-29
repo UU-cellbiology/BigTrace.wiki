@@ -4,6 +4,7 @@
 - Cross-section (plane) ROI render a bit tweaked to fit these new renders;
 - changed the alignment of elements in different settings dialogs;
 - moved tracing settings from the RoiManager settings dialog to separate dialogs for semi-auto and one-click. They are invoked by double-clicking corresponding icons now; 
+- updated to bigdataviewer-image-loaders v.0.6.4, thanks to [@NicoKiaru](https://github.com/NicoKiaru) a lot of unnecessary IO code is removed (loading 8-bit images to BVV as 16-bit).
 
 ## 0.3.5
 
