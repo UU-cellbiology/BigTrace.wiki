@@ -107,7 +107,7 @@ In short, it allows tuning the "transparency" of the cross-section plane ROI.
  
 **ROI surface render type** parameter defines how the ROI is rendered in the "Surface" mode, it is a copy of the [[Panel View/Crop#roi-surface]] choice box.
 
-### Importing ROIs
+## Importing ROIs
 
 The dialog under ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button allows importing of ROIs from external sources.   
 
