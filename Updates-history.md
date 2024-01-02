@@ -1,5 +1,6 @@
 ## 0.3.7
 
+- added option to clip ROIs, not only volume;
 - changed "Crop" name to "Clipping" everywhere, as more precise term;
 
 ## 0.3.6
