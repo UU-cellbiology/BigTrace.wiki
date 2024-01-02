@@ -9,7 +9,9 @@ The set of toggle buttons defines, what [type of ROI](https://github.com/ekatruk
 For the description of ROI interface please refer to **[[Creating ROIs]]** page.  
   
   
-A general ROI render settings and [semi-auto tracing](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) parameters are configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+A general ROI render settings can be configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
+
+Dialogs showing [[semi-auto tracing]] and [[one-click tracing]] parameters can be opened by double-clicking on the corresponding ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) and ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icons.
 
 There is a possibility to [import ROIs](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#importing-rois) from external data using ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button.
 
@@ -58,13 +60,13 @@ ROI group visibility can be toggled using button ![visibility group icon](https:
 
 ## Panel Tracing settings
 
-This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines ROI render and tracing options.
+This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines ROI render options.
 
 ### ROI render
   
 These are global rendering parameters, common for all ROIs.
 
-![roi render settings dialog](https://katpyxa.info/software/BigTrace/BigTrace_but_settings_0.3.2.png)
+![roi render settings dialog](https://katpyxa.info/software/BigTrace/BigTrace_but_settings_0.3.7.png)
 
 The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
 
@@ -72,27 +74,35 @@ The first two parameters (**Selected ROI point and line color**) specify colors 
 
 **Trace smoothing window (points)** defines a window for smoothing of line traces ([_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)) in _Smooth_ mode and positioning of nodes for the spline fitting (in a _Spline_ mode). In short, the larger the value, the more smooth the trace will be. See the link above for more details on the procedure. 
 
-**# sectors line render** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around [_PolyLine3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
+---- **Time** ----  
+
+**Show ROIs over time:** option available for timelapse data. In the **current timepoint** mode, only ROIs present at the current time frame will be rendered on canvas.  
+**Backward/forward in time** modes allow to render ROIs from previous/next time points specified by the range indicated in **Time fade range (frames)** parameter. ROIs from adjacent time points are rendered with decreasing opacity, depending on their "time distance" from the current position.
+
+### ROI surface
+
+This panel specifies how the surface or ROIs is rendered
+
+**# edges at curve cross-section** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around [_PolyLine3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
 Here is an example of the same ROI rendered with sectors number 4, 10, and 20:   
 
 ![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw.png)
 
-**Curve contour distance (px)** defines the distance between pipe's contours along the ROI.   
-It can be useful if you want to "see inside ROI".  
+---- **Wire** mode ----  
+
+**Distance between curve contours (px)** defines the distance between the pipe's contours along the ROI.   
+It can be useful if you want to "look inside ROI".  
 Here is the same ROI rendered with the distance of 1, 5, and 20 pixels between contours:   
 
 ![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw.png)
 
-**Cross-section grid step (px):** defines the density of the displayed grid for the [_CrossSection3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI type. The larger the value, the more sparse the grid.   
+**Plane/cross-section ROI grid step (px):** defines the density of the displayed grid for the [_CrossSection3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI type. The larger the value, the more sparse the grid.   
 Here is an example with the step of 10 (left) and 50 (right) pixels:
 
 ![cross-section grid step](https://katpyxa.info/software/BigTrace/panels/tracing/plane_grid.png) 
 
 In short, it allows tuning the "transparency" of the cross-section plane ROI.
 
-**Show ROI over time:** option available for timelapse data. In the **current timepoint** mode, only ROIs present at the current time frame will be rendered on canvas.  
-
-**Backward/forward in time** modes allow to render ROIs from previous/next time points specified by the range indicated in **Time fade range (frames)** parameter. ROIs from adjacent time points are rendered with decreasing opacity, depending on their "time distance" from the current position.
 
 ### Tracing
 
