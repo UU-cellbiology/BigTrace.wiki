@@ -102,7 +102,10 @@ Here is an example with the step of 10 (left) and 50 (right) pixels:
 ![cross-section grid step](https://katpyxa.info/software/BigTrace/panels/tracing/plane_grid.png) 
 
 In short, it allows tuning the "transparency" of the cross-section plane ROI.
-
+ 
+---- **Surface** mode ----  
+ 
+**ROI surface render type** parameter defines how the ROI is rendered in the "Surface" mode, it is a copy of the [[Panel View/Crop#roi-surface]] choice box.
 
 ### Tracing
 
