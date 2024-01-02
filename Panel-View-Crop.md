@@ -32,6 +32,8 @@ using a separate opacity ("**α** range") slider in the [[Brightness and color (
 
 This box defines a choice of ROI's rendering in the 'Surface' mode: "plain", "silhouette", "shaded" or "shiny". 
 
+![ROI Surface](https://katpyxa.info/software/BigTrace/BigTrace_surface_render.png)
+
 ## Voxel size
 
 This subpanel specifies the dataset's voxel dimensions (anisotropy) and physical units.  
