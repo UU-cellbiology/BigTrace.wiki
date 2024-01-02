@@ -11,7 +11,7 @@ For the description of ROI interface please refer to **[[Creating ROIs]]** page.
   
 A general ROI render settings can be configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
 
-Dialogs showing [[semi-auto tracing]] and [[one-click tracing]] parameters can be opened by double-clicking on the corresponding ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) and ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icons.
+Dialogs showing [[semi-auto tracing]] and [[one-click tracing]] parameters can be opened by **double-clicking** on the corresponding ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) and ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icons.
 
 There is a possibility to [import ROIs](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#importing-rois) from external data using ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button.
 
