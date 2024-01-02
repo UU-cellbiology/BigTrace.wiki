@@ -1,3 +1,7 @@
+## 0.3.7
+
+- changed "Crop" name to "Clipping" everywhere, as more precise term;
+
 ## 0.3.6
 
 - ROI's surface rendering is performed using mesh now, so a variety of lighting became available: plain, diffuse, shiny, silhouette;
