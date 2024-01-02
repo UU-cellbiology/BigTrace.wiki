@@ -86,7 +86,7 @@ This panel specifies how the surface or ROIs is rendered
 **# edges at curve cross-section** parameter defines how many sectors are created for the visualization of pipe (cylinder) contours around [_PolyLine3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROIs. It affects _only visualization_, the intensity measurements will always happen around a circle (up to pixelization rounding).     
 Here is an example of the same ROI rendered with sectors number 4, 10, and 20:   
 
-![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw.png)
+![different sector number](https://katpyxa.info/software/BigTrace/panels/tracing/sectors_render_bw-0.3.6.png)
 
 ---- **Wire** mode ----  
 
@@ -94,7 +94,7 @@ Here is an example of the same ROI rendered with sectors number 4, 10, and 20:
 It can be useful if you want to "look inside ROI".  
 Here is the same ROI rendered with the distance of 1, 5, and 20 pixels between contours:   
 
-![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw.png)
+![contour distance illustration](https://katpyxa.info/software/BigTrace/panels/tracing/wireframe_step_bw-0.3.6.png)
 
 **Plane/cross-section ROI grid step (px):** defines the density of the displayed grid for the [_CrossSection3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI type. The larger the value, the more sparse the grid.   
 Here is an example with the step of 10 (left) and 50 (right) pixels:
