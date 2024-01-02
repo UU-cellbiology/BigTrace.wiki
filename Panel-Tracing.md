@@ -109,9 +109,9 @@ In short, it allows tuning the "transparency" of the cross-section plane ROI.
 
 ## Importing ROIs
 
-The dialog under ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button allows importing of ROIs from external sources.   
+The dialog under the ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button allows importing of ROIs from external sources.   
 
-At the current moment (v.0.3.0) only import of [_Point3D ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) from [Trackmate](https://imagej.net/plugins/trackmate/) XML files   
+At the current moment only import of [_Point3D ROIs_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) from [Trackmate](https://imagej.net/plugins/trackmate/) XML files   
 produced by executing "_Export tracks to XML file_" command (in the last panel of Trackmate) are supported.   
 
 **NB:** The size and rendering details of the imported ROIs will be defined by the currently selected Group in the **[[Groups]]** box (by default _*undefined*_). 
