@@ -17,12 +17,10 @@ This selection box defines the way the dataset is rendered.
 One can choose between "_Max intensity_" projection and "_Volumetric_" rendering.  
 "_Volumetric_" here corresponds to the "transparency rendering" or "alpha-blending" ray-casting.   
 Alternatively, one can switch between them using the shortcut **`O`**  
-Here is an example illustrating a difference:  
-_Maximum intensity_  
+Here is an example illustrating a difference of _Maximum intensity_ vs _Volumetric_ render: 
 
-![max int projection](https://katpyxa.info/software/BigTrace/panels/view/max_intensity.png)  
-_Volumetric_  
-![volumetric rendering](https://katpyxa.info/software/BigTrace/panels/view/render_volume.png)
+![max int projection](https://katpyxa.info/software/BigTrace/panels/view/max_intensity-0.3.6.png) 
+![volumetric rendering](https://katpyxa.info/software/BigTrace/panels/view/render_volume-0.3.6.png)
 
 Each representation has its pros and cons, depending on the dataset.  
 Usually, the "_volumetric_" rendering can be tweaked to look better  
