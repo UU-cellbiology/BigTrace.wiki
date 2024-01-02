@@ -19,8 +19,7 @@ One can choose between "_Max intensity_" projection and "_Volumetric_" rendering
 Alternatively, one can switch between them using the shortcut **`O`**  
 Here is an example illustrating a difference of _Maximum intensity_ vs _Volumetric_ render: 
 
-![max int projection](https://katpyxa.info/software/BigTrace/panels/view/max_intensity-0.3.6.png) 
-![volumetric rendering](https://katpyxa.info/software/BigTrace/panels/view/render_volume-0.3.6.png)
+![max vs volumetric rendering](https://katpyxa.info/software/BigTrace/panels/view/render_comparison.png)
 
 Each representation has its pros and cons, depending on the dataset.  
 Usually, the "_volumetric_" rendering can be tweaked to look better  
