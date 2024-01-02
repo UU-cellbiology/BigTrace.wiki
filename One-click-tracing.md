@@ -3,9 +3,28 @@ In this mode, selecting a point on the canvas with the **`F`** shortcut initiate
 
 ![final_one_click](https://github.com/ekatrukha/BigTrace/assets/779131/777281ce-dd23-4bf4-80a6-9ddfab12fb0b)
 
-Until the tracing is finished, the ROI manager is locked, but dataset navigation and zoom in/out shortcuts (**`D`** and **`C`**) are still available. A small box is displayed around active end to highlight the process.   
-The parameters of this mode can be adjusted in [the settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) dialog.
+Until the tracing is finished, the ROI manager is locked, but dataset navigation and zoom in/out shortcuts (**`D`** and **`C`**) are still available. A small box is displayed around the active end to highlight the process.   
 
 As a result, it adds a new [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI, that can be further edited/refined using **[[Semi-auto-tracing]]** mode.  
 
-As of version 0.3.2 it is a new "proof-of-concept" feature, we are aware that sometimes it gets confused at the intersections. But it is work in progress, so further improvements are expected. 
+For now, this is a new "proof-of-concept" feature, we are aware that sometimes it gets confused at the intersections. But it is a work in progress, so further improvements are expected. 
+
+## Settings
+
+To show the parameters dialog, **double-click** on the ![one-click tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icon. 
+
+### Tracing
+
+Settings at this tab define parameters for **both** **[[Semi auto tracing]]** and **[[One-click tracing]]** modes.
+
+**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
+Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate the Hessian matrix.   
+Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
+
+**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
+
+### One click trace
+
+**Intermediate vertex placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
+
+**Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves. In more detail: it is a minimum of a cosine of the angle between the curve calculated direction in two neighboring voxels. 
