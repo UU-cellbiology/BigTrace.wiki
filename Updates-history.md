@@ -1,7 +1,9 @@
 ## 0.3.7
 
+- redesigned UI a bit, optimized shader changes;
+- new additional options for silhouette surface rendering mode (transparent and front culling); 
 - added option to clip ROIs, not only volume;
-- changed "Crop" name to "Clipping" everywhere, as more precise term;
+- changed "Crop" name to "Clipping" everywhere (incl bvv-playground), as a more precise term.
 
 ## 0.3.6
 
