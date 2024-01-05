@@ -1,5 +1,6 @@
 ## 0.3.7
 
+- PointSize equal to zero now makes point ROIs invisible;
 - redesigned UI a bit, optimized shader changes;
 - new additional options for silhouette surface rendering mode (transparent and front culling); 
 - added option to clip ROIs, not only volume;
