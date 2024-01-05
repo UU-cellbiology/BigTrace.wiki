@@ -1,5 +1,6 @@
 ## 0.3.7
 
+- vertex/click point selection in _Volumetric_ rendering mode is now different (comparing to _Max Intensity_) and depends on opacity/rendering settings for the dataset. Basically, it selects first point with opaqueness ~1 closest to the viewer (and looks locally for the maximum intensity);
 - PointSize equal to zero now makes point ROIs invisible;
 - redesigned UI a bit, optimized shader changes;
 - new additional options for silhouette surface rendering mode (transparent and front culling); 
