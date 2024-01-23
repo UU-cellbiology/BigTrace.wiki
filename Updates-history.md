@@ -1,3 +1,7 @@
+## 0.3.8
+
+- added possibility to extract bounding box around ROI.
+
 ## 0.3.7
 
 - vertex/click point selection in _Volumetric_ rendering mode is now different (comparing to _Max Intensity_) and depends on opacity/rendering settings for the dataset. It selects the closest to the viewer point with opaqueness ~1 (and looks locally for the maximum intensity);
