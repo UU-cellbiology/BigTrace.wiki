@@ -1,5 +1,7 @@
 ## 0.3.9
 
+- added feature to extend LineTrace ROI with a straight segment (shortcut **`R`**) in [[one click tracing]] mode;
+- after running the initial [[one click tracing]], ROI is automatically deselected;
 - changed to bvv-playground distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~);
 - updated and cleaned up pom a bit.
 
@@ -9,7 +11,7 @@
 
 ## 0.3.7
 
-- vertex/click point selection in _Volumetric_ rendering mode is now different (comparing to _Max Intensity_) and depends on opacity/rendering settings for the dataset. It selects the closest to the viewer point with opaqueness ~1 (and looks locally for the maximum intensity);
+- vertex/click point selection in _Volumetric_ rendering mode is now different (compared to _Max Intensity_) and depends on opacity/rendering settings for the dataset. It selects the closest to the viewer point with opaqueness ~1 (and looks locally for the maximum intensity);
 - related to this: new, faster algorithm is now used to find a vertex in _Max Intensity_ mode; 
 - PointSize equal to zero now makes point ROIs invisible;
 - redesigned UI a bit, optimized shader changes;
