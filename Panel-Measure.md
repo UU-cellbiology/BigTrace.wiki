@@ -41,7 +41,7 @@ It allows to "straighten" the volume intensity data along the curve by using _ro
 For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf), and for details of the specific plugin implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure/_edit#settings) chapter below.  
   
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size) and the output volume has the same isotropic voxel size.  
-This method works best with _Spline_ mode for [[ROI Shape Interpolation]] and depends on the mode of **Intesity Interpolation** (see below in Settings section).
+This method works best with _Spline_ mode for [[ROI Shape Interpolation]] and depends on the mode of **Intesity Interpolation** (see below in Settings section).    
 Here is a toy dataset example of two spirals with a shift along the main axis:  
 ![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
 The cyan curve was traced using [[Semi auto tracing]]:  
@@ -88,7 +88,9 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 **Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers. There are three options, listed below by increasing the precision and decreasing speed:
 - [Nearest Neighbor](https://en.wikipedia.org/wiki/Nearest-neighbor_interpolation);
 - [Linear](https://en.wikipedia.org/wiki/Linear_interpolation);
-- [Lanczos](https://en.wikipedia.org/wiki/Lanczos_resampling).
+- [Lanczos](https://en.wikipedia.org/wiki/Lanczos_resampling).   
+
+
 This setting will affect intensity measurements and "straighten" results.   
   
 **[[Roi Shape Interpolation]]** parameter provides a choice between _Voxel_ coarse-grained, _Smooth_ or _Spline_ ROI shape models (last two are controlled by the smoothing window parameter below). These settings control both the appearance and measurements of ROIs and are synchronized with the same values in the [Tracing tab/ROI Render settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-render). For implementation details, refer to the [[ROI shape interpolation]] page.
