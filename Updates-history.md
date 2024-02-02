@@ -1,3 +1,8 @@
+## 0.3.9
+
+- changed to bvv-playground distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~);
+- updated and cleaned up pom a bit.
+
 ## 0.3.8
 
 - added possibility to extract bounding box around ROI.
