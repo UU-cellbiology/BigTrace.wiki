@@ -1,5 +1,6 @@
 ## 0.3.9
 
+- there is an option now to crop the volume around ROI when double-clicking on it in the ROI list/manager;
 - added feature to continue [[one click tracing]] of the selected LineTrace ROI the **`F`** shortcut;
 - added feature to extend LineTrace ROI with a straight segment (shortcut **`R`**) in [[one click tracing]] mode;
 - after running the initial [[one click tracing]], ROI is automatically deselected;
