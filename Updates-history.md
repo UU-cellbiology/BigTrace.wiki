@@ -2,7 +2,7 @@
 
 - there is an option now to crop the volume around ROI when double-clicking on it in the ROI list/manager;
 - added feature to continue [[one click tracing]] of the selected LineTrace ROI the **`F`** shortcut;
-- for [[one click tracing]] mode ROI visualization is always performed in WIRE mode now, since somehow SURFACE takes to much time to compute and sometimes breaks the plugin (need to figure out why);
+- for [[one click tracing]] mode ROI visualization is always performed in WIRE mode now, since somehow SURFACE takes to much time to compute and sometimes breaks the plugin (need to figure out why, but most probably it is a concurrency issue);
 - added feature to extend LineTrace ROI with a straight segment (shortcut **`R`**) in [[one click tracing]] mode;
 - after running the initial [[one click tracing]], ROI is automatically deselected;
 - fixed a bug with vertex location after click for volumetric rendering of multichannel data; 
