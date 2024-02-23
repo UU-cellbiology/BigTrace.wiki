@@ -1,12 +1,13 @@
 ## 0.3.9
 
-- there is an option now to crop the volume around ROI when double-clicking on it in the ROI list/manager;
+- new option: a user can select the output axis along the curve in the output of [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command; 
+- there is an option now to clip the volume around ROI when double-clicking on it in the ROI list/manager;
 - added feature to continue [[one click tracing]] of the selected LineTrace ROI the **`F`** shortcut;
-- for [[one click tracing]] mode ROI visualization is always performed in WIRE mode now, since somehow SURFACE takes to much time to compute and sometimes breaks the plugin (need to figure out why, but most probably it is a concurrency issue);
+- for [[one click tracing]] mode ROI visualization is always performed in WIRE mode now, since somehow SURFACE takes too much time to compute and sometimes breaks the plugin (need to figure out why, but most probably it is a concurrency issue);
 - added feature to extend LineTrace ROI with a straight segment (shortcut **`R`**) in [[one click tracing]] mode;
 - after running the initial [[one click tracing]], ROI is automatically deselected;
-- fixed a bug with vertex location after click for volumetric rendering of multichannel data; 
-- changed to bvv-playground distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~);
+- fixed a bug with vertex location after clicking in volumetric rendering mode of multichannel data; 
+- changed to [bvv-playground](https://github.com/UU-cellbiology/bvv-playground) distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~);
 - updated and cleaned up pom a bit.
 
 ## 0.3.8
@@ -45,9 +46,9 @@
 - as a plug, wrote modified methods from bigdataviewer-image-loaders (in a pretty ugly way) to load 8-bit data as 16-bit, since BVV supports only 16-bit texture;
 - added possibility to [Streighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) all visible curve ROIs and save results as TIF files;
 - added possibility to show CropBox and extract cropped volume;
-- double-click on the ROI list focuses viewer on the ROI;
+- double-click on the ROI list makes the viewer focus on the clicked ROI volume;
 - added time point to the measurements Results table;
-- the last added vertex for all ROIs (except Point3D) is now displayed with a square around point;
+- the last added vertex for all ROIs (except Point3D) is now displayed with a square around the point;
 - some interface adjustments, mostly auto-expanded ROI list.
 
 
@@ -67,7 +68,7 @@
 
 ## 0.3.1
 
-Bug fix: conversion from float to unsignedbyte for "trace vectors" changed for new version of imglib2 (now 6.1.0).
+Bug fix: conversion from float to unsignedbyte for "trace vectors" changed for the new version of imglib2 (now 6.1.0).
 
 ## 0.3.0
 Major update: time addition
