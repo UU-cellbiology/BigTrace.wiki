@@ -7,7 +7,7 @@
 - added feature to extend LineTrace ROI with a straight segment (shortcut **`R`**) in [[one click tracing]] mode;
 - after running the initial [[one click tracing]], ROI is automatically deselected;
 - fixed a bug with vertex location after clicking in volumetric rendering mode of multichannel data; 
-- changed to [bvv-playground](https://github.com/UU-cellbiology/bvv-playground) distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~);
+- changed to [bvv-playground](https://github.com/UU-cellbiology/bvv-playground) distribution via [scijava maven](https://maven.scijava.org/#nexus-search;gav~nl.uu.science.cellbiology~bvv-playground~~~) with the help from [@ctrueden](https://github.com/ctrueden);
 - updated and cleaned up pom a bit.
 
 ## 0.3.8
