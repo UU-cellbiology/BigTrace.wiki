@@ -22,13 +22,13 @@ To **zoom-out** use the shortcut **`C`**.
 
 ![zoom in and out](https://github.com/ekatrukha/BigTrace/assets/779131/ed575244-7de2-4c4e-b1ce-2d338fdbca66)
 
-The shortcut **`C`** can be useful in other cases, when you completely lost your volume, for example. It is used to return "focus" on a currently visible part of the dataset.  
+The shortcut **`C`** can be useful in other cases, when you completely lose the view of your volume, for example. It is used to return "focus" on a currently visible part of the dataset.  
 
-The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in the [[Panel View/Crop#zoom-settings]]. If the "_Crop volume when zooming in_" option of [[Panel View/Crop#zoom-settings]] is activated, the plugin performs automatic clipping of the volume to the zoom box (see below). It can be helpful when there is a need to focus on some specific part of the volume.  
+The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in the [[Panel View/Clip#zoom-settings]]. If the "_Clip volume when zooming in_" option of [[Panel View/Clip#zoom-settings]] is activated, the plugin performs automatic clipping of the volume to the zoom box (see below). It can be helpful when there is a need to focus on some specific part of the volume.  
 
-![zoom and crop](https://github.com/ekatrukha/BigTrace/assets/779131/7cff90b0-0028-466b-9b7a-a3a9fdf08cb2)
+![zoom and clip](https://github.com/ekatrukha/BigTrace/assets/779131/7cff90b0-0028-466b-9b7a-a3a9fdf08cb2)
 
-In this video, pressing **`D`** leads to a zoom-and-crop. Shortcut **`X`** removes the crop and **`C`** centers dataset in the viewer.
+In this video, pressing **`D`** leads to a zoom-and-clip. Shortcut **`X`** removes the clipping and **`C`** centers the dataset in the viewer.
 
 Additional shortcuts that help to position the dataset to axis planes are:
 * button **`1`** - zoom out and align to XY plane;
@@ -36,7 +36,7 @@ Additional shortcuts that help to position the dataset to axis planes are:
 * button **`3`** - zoom out and align to XZ plane;
 
 The rest of the display options (rendering method, voxel dimensions/anisotropy, volume clipping) are described   
-in detail on the **[[Panel View/Crop]]** page.
+in detail on the **[[Panel View/Clip]]** page.
 
 After getting familiar with dataset navigation, continue to **[[Creating ROIs]]**.
 
