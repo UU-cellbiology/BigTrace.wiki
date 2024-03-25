@@ -1,13 +1,13 @@
 The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/icons/cube_icon.png) icon specifies volumetric dataset internal and rendering parameters:
 
-![View Clip panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_view_crop_v0.3.6.png)
+![View Clip panel](https://github.com/ekatrukha/BigTrace/assets/779131/d623d044-11d4-4f92-a5f9-a04a05fde825)
 
 ## View
 
 In this sub panel you can toggle:
 * show the origin of coordinates ![origin of coordinates icon](https://katpyxa.info/software/BigTrace/icons/orig.png), where each axis is colored according to the icon (X red, Y green, Z blue). Right-handed system is used.
 * render a box ![box volume icon](https://katpyxa.info/software/BigTrace/icons/boxvolume.png) around the original volume;
-* interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#view-crop-panel-settings).
+* interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#view-clip-panel-settings).
 
 ## Render
 
@@ -17,7 +17,7 @@ This selection box defines the way the dataset is rendered.
 One can choose between "_Max intensity_" projection and "_Volumetric_" rendering.  
 "_Volumetric_" here corresponds to the "transparency rendering" or "alpha-blending" ray-casting.   
 Alternatively, one can switch between them using the shortcut **`O`**  
-Here is an example illustrating a difference of _Maximum intensity_ vs _Volumetric_ render: 
+Here is an example illustrating the difference of _Maximum intensity_ vs _Volumetric_ render: 
 
 ![max vs volumetric rendering](https://katpyxa.info/software/BigTrace/panels/view/render_comparison.png)
 
@@ -39,23 +39,21 @@ This subpanel specifies the dataset's voxel dimensions (anisotropy) and physical
 
 **NB:** Pay attention, all measurement results take these parameters into account. 
 
-## Crop
+## Clipping
 
-This subpanel allows dataset cropping by adjusting the range in each axis (**in voxel units, not physical units**).  
+This subpanel allows dataset clipping by adjusting the range in each axis (**in voxel units, not physical units**).  
 The range can be moved by clicking and dragging the middle of the slider.  
  
-![crop example](https://katpyxa.info/software/BigTrace/panels/view/crop_v.0.2.0.gif)
+![clip example](https://katpyxa.info/software/BigTrace/panels/view/crop_v.0.2.0.gif)
 
-**NB:** Pay attention, if an ROI is outside the cropped area, its intensity at this part will be **equal to zero**!   
-The selected crop range applies to all channels.  
-The crop can be reset to the full volume using shortcut **`X`**.    
-"**Show box?**" checkbox adds an extra box around the cropped volume.    
-"**Extract**" button allows to extract cropped part as a new ImageJ window or save it to disk.  
+The clipping can be reset to the full volume using shortcut **`X`**.    
+"**Show box?**" checkbox adds an extra box around the clipped volume.    
+"**Extract**" button allows to extract clipped part as a new ImageJ window or save it to disk.  
 
-## View Crop panel settings
+## View Clip panel settings
 This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
-![view crop settings](https://katpyxa.info/software/BigTrace/panels/view/view_settings_0.3.6.png)
+![view clip settings](https://katpyxa.info/software/BigTrace/panels/view/view_settings_0.3.6.png)
 
 **Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
   
@@ -63,7 +61,7 @@ This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigT
 
 ### Zoom settings
  
-**Crop volume when zooming in?** will apply crop equal to the zoom box size (see below) upon zoom in (shortcut **`D`**). See an example [here](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center).  
+**Clip volume when zooming in?** will apply clipping equal to the zoom box size (see below) upon zoom in (shortcut **`D`**). See an example [here](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center).  
   
 **Zoom box volume size (px):** is the length of a cube box (in pixels) around the voxel with maximum intensity used to "focus" the view upon "zoom-in click".   
 
