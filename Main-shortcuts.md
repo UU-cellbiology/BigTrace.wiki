@@ -15,8 +15,8 @@
 * **`P`** - Cards version of BDV dialog [brighness/contrast](https://github.com/ekatrukha/BigTrace/wiki/Brightness-and-color-(and-opacity)) and visibility and grouping of sources
 * **`D`** - [zoom in](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) to a local volume
 * **`C`** - [zoom out](https://github.com/ekatrukha/BigTrace/wiki/Display-and-navigation#zooming-inout-center) and fit dataset to screen
-* **`X`** - reset [crop](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#crop)
-* **`O`** - toggle [render method](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#render-method)
+* **`X`** - reset [clipping](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#clipping)
+* **`O`** - toggle [render method](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#render-method)
 * **`1`** - zoom out and align to XY plane
 * **`2`** - zoom out and align to YZ plane 
 * **`3`** - zoom out and align to YZ plane 
