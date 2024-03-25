@@ -15,7 +15,7 @@ At the current moment, it implements 3D ROIs (points and lines) for manual/semi-
 * **[[Display and navigation]]**
 * **[[Creating ROIs]]**
 * Panels: 
-   * [**View/crop**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop)
+   * [**View/clip**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip)
    * [**Tracing**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing)
    * [**Measure**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure) 
 * **[[Semi-auto tracing]]**
