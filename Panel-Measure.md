@@ -6,7 +6,7 @@ At the center, this panel contains a list of ROIs (it is synchronized/the same a
 
 All measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
 
-If there is a [**crop**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#crop) applied to the dataset, intensity outside of visible volume will **be equal to zero**.
+If there is a [**clipping**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#clipping) applied to the dataset, intensity outside of visible volume will **be equal to zero**.
 
 Button "**Measure**" measures only selected ROI, while "**Measure All**" works with all ROIs in the list.  
 The measured parameters are specified in the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) (see below).
