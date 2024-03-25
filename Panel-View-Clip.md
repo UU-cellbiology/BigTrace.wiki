@@ -1,6 +1,6 @@
 The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/icons/cube_icon.png) icon specifies volumetric dataset internal and rendering parameters:
 
-![View Crop panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_view_crop_v0.3.6.png)
+![View Clip panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_view_crop_v0.3.6.png)
 
 ## View
 
