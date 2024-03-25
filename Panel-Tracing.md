@@ -66,9 +66,13 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
   
 These are global rendering parameters, common for all ROIs.
 
-![roi render settings dialog](https://katpyxa.info/software/BigTrace/BigTrace_but_settings_0.3.7.png)
+![roi render settings dialog](https://github.com/ekatrukha/BigTrace/assets/779131/8e9d5cb1-7805-4bd0-b07b-52bc980daad5)
 
-The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI.
+The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI. 
+
+**Clip volume on ROI double-click** option adjusts volume clipping to the volume the ROI on its double-click in the list.  
+
+**Expand clipping by (voxels)** related to the previous option, expands the clipping by the specified number of voxels.  
 
 **[[ROI shape interpolation]]** option specifies how ROIs are displayed and measured. **NB:** it is synchronized with the corresponding measurement option.
 
