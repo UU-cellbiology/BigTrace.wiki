@@ -48,6 +48,7 @@ The range can be moved by clicking and dragging the middle of the slider.
 
 The clipping can be reset to the full volume using shortcut **`X`**.    
 "**Show box?**" checkbox adds an extra box around the clipped volume.    
+"**Clip ROIs**" checkbox will additionally clip rendered ROIs.    
 "**Extract**" button allows to extract clipped part as a new ImageJ window or save it to disk.  
 
 ## View Clip panel settings
