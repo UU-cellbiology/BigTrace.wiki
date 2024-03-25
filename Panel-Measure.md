@@ -1,6 +1,6 @@
 The panel under the ![measure icon](https://katpyxa.info/software/BigTrace/icons/measure.png) icon shows options for ROIs measurements and volume extraction:  
 
-![measure panel](https://katpyxa.info/software/BigTrace/panels/BigTrace_measure_v0.2.0.png)
+![measure panel v.0.3.9](https://github.com/ekatrukha/BigTrace/assets/779131/f8a154d8-1f52-4c7c-b44c-517dd8d462da)
 
 At the center, this panel contains a list of ROIs (it is synchronized/the same as the list at the [[Panel Tracing]]). 
 
@@ -32,6 +32,10 @@ This toggle button specifies the output of two previous methods:
 * In the ![make plot icon](https://katpyxa.info/software/BigTrace/icons/make_plot.png) "_Make plot, press for file export_" a single ROI's intensity profile/coalignment plot will be shown.
 * In the ![file export icon](https://katpyxa.info/software/BigTrace/icons/file_export.png) "_Export to file, press for plot_" mode **all ROIs** would be measured and saved in the _csv_ file. In this case, in addition to intensity/coalignment values, the plugin will output XYZ coordinated of measured position.
 
+### Extract ROI Box
+
+This button ![extract box icon](https://katpyxa.info/software/BigTrace/icons/extract_box.png) extracts a bounding box around the ROI. I.e. it outputs the minimal volume of the dataset that includes the whole ROI. The settings dialog allows to expand or shrink this box by a defined number of pixels.
+
 ### Straighten
 
 This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe.png) works only with curve-like ROIs ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)).  
@@ -41,13 +45,14 @@ It allows to "straighten" the volume intensity data along the curve by using _ro
 For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf), and for details of the specific plugin implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure/_edit#settings) chapter below.  
   
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size) and the output volume has the same isotropic voxel size.  
-This method works best with _Spline_ mode for [[ROI Shape Interpolation]] and depends on the mode of **Intesity Interpolation** (see below in Settings section).    
+This method depends on [[ROI Shape Interpolation]] (_Spline_ mode recommended) and on the mode of **Intensity Interpolation** (see below in Settings section).  
+In the method's dialog window, it is possible to specify axes order or output preferences.
 Here is a toy dataset example of two spirals with a shift along the main axis:  
 ![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
 The cyan curve was traced using [[Semi auto tracing]]:  
 ![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_with_ROI.png)  
 The result of "straighten" operation:  
-![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_straigntened.png)  
+![spiral with ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_straigntened.png)    
 
 ### Split volume
 
