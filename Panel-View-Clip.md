@@ -54,7 +54,7 @@ The clipping can be reset to the full volume using shortcut **`X`**.
 ## View Clip panel settings
 This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
-![view clip settings](https://katpyxa.info/software/BigTrace/panels/view/view_settings_0.3.6.png)
+![view clip settings](https://github.com/ekatrukha/BigTrace/assets/779131/fe8cf044-6ebf-4598-a2c9-bf902f3903e7)
 
 **Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
   
