@@ -109,7 +109,7 @@ In short, it allows tuning the "transparency" of the cross-section plane ROI.
  
 ---- **Surface** mode ----  
  
-**ROI surface render type** parameter defines how the ROI is rendered in the "Surface" mode, it is a copy of the [[Panel View/Crop#roi-surface]] choice box.
+**ROI surface render type** parameter defines how the ROI is rendered in the "Surface" mode, it is a copy of the [[Panel View/Clip#roi-surface]] choice box.
 
 ## Importing ROIs
 
