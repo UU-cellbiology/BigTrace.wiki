@@ -18,7 +18,7 @@ There is a possibility to [import ROIs](https://github.com/ekatrukha/BigTrace/wi
 ## ROI Manager
 This subpanel contains an interactive list of ROIs. A _selected ROI_ is usually rendered with different colors (they can be defined in these settings, see below).  
 
-**Double-clicking** on the ROI name in the ROI Manager list brings the viewer's focus (zoom) to it. The fraction of screen occupied by ROI after zooming in can be adjusted by [Zoom box screen fraction](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#view-crop-panel-settings) parameter.
+**Double-clicking** on the ROI name in the ROI Manager list brings the viewer's focus (zoom) to it. The fraction of screen occupied by ROI after zooming in can be adjusted by [Zoom box screen fraction](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#view-clip-panel-settings) parameter.
   
 A name for a new ROI is generated automatically and can be changed using **Rename** button.   
 If an ROI is a member of **[[Groups]]**, its name will contain a prefix in square brackets (first three letters of the group name).  
