@@ -6,6 +6,9 @@ In this mode, selecting a point on the canvas with the **`F`** shortcut initiate
 Until the tracing is finished, the ROI manager is locked, but dataset navigation and zoom in/out shortcuts (**`D`** and **`C`**) are still available. A small box is displayed around the active end to highlight the process.   
 
 As a result, it adds a new [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI, that can be further edited/refined using **[[Semi-auto-tracing]]** mode.  
+Alternatively, when the ROI is selected, using shortcut **`R`** it is possible to add straight segments at the end of the curve (no tracing is performed). Or delete end segments using shortcut **`G`**.   
+If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI is edited and selected, at any moment one can continue tracing from one end using the same shortcut **`F`**.
+
 
 For now, this is a new "proof-of-concept" feature, we are aware that sometimes it gets confused at the intersections. But it is a work in progress, so further improvements are expected. 
 
