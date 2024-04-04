@@ -1,6 +1,6 @@
 ## 0.3.10
 
-- updated some generics hangling;
+- updated some generics handling;
 
 ## 0.3.9
 
