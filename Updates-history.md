@@ -1,3 +1,7 @@
+## 0.3.10
+
+- updated some generics hangling;
+
 ## 0.3.9
 
 - new option: a user can select the output axis along the curve in the output of [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command; 
