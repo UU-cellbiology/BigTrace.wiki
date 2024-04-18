@@ -1,5 +1,6 @@
 ## 0.3.10
 
+- changed parallelization for TraceBox a bit;
 - updated some generics handling;
 
 ## 0.3.9
