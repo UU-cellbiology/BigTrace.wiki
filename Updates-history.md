@@ -1,6 +1,6 @@
 ## 0.4.0
 
-- fixed a bug with a storage of extended click volume around the ROI;
+- fixed a bug with a IJ.prefs storage of extended click volume around the ROI parameter;
 - changed parallelization for TraceBox a bit;
 - updated some generics handling;
 
