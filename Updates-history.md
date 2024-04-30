@@ -1,5 +1,6 @@
-## 0.3.10
+## 0.4.0
 
+- fixed a bug with a storage of extended click volume around the ROI;
 - changed parallelization for TraceBox a bit;
 - updated some generics handling;
 
