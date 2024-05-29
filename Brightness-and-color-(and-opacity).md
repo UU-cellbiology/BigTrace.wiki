@@ -41,6 +41,6 @@ Or using arrows at the middle of the right edge of the canvas.
 By default Display mode "**Fused**" mode shows all active channels (otherwise just current).  
 You can toggle channel (source) visibility with corresponding checkboxes at the **Sources** inset. It can be handy to focus on one channel at a time. A similar brightness/contrast panel per one source is displayed at the bottom of the inset.
 
-**Groups** panel inset allows you to create a group of sources/channels and change their parameters simultaneously. In this case it is a group of sources, not ROIs.
+**Groups** panel inset allows you to create a group of sources/channels and change their parameters simultaneously. In this case it is a group of sources, not ROIs. You can click a "channel" from the Source tab and drag it to any element of the Groups list (like copying a file to a folder). It will put this channel/source under this group.
 
 **NB:** The channel for ROI selection/Measurements is specified in the BigTrace window "Active channel" box. Even if the channel is "not active" in this dialog, BigTrace will use its intensity volume to create/measure ROIs.
