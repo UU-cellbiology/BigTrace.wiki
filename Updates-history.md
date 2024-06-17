@@ -1,5 +1,6 @@
 ## 0.4.0
 
+- added a shorcut to delete selected ROI using "Delete" button;
 - added macro function to load ROIs;
 - moved actions to a separate class;
 - switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
