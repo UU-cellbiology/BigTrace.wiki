@@ -1,5 +1,7 @@
 ## 0.4.0
 
+- fixed initial snapping of tracing point to the larges saliency value;
+- fixed concurrency render problem for [[one click tracing]] mode ROI visualization, any render type is possible now;
 - added a shorcut to delete selected ROI using "Delete" button;
 - added macro function to load ROIs;
 - moved actions to a separate class;
