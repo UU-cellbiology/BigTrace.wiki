@@ -6,7 +6,9 @@
 - fixed initial snapping of tracing point to the largest local saliency value (now inside the volume);
 - fixed concurrency render problem for [[one click tracing]] mode ROI visualization, any render type is possible now;
 - added a shortcut to delete selected ROI using "Delete" key;
-- added macro function to load ROIs;
+- added **macro** function to load ROIs;
+- added **macro** function to export straightened ROIs;
+- added **macro** function to close BigTrace;
 - moved actions to a separate class;
 - switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
 - fixed a bug with a IJ.prefs storage of extended click volume around the ROI parameter;
