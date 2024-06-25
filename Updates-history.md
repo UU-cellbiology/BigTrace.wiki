@@ -1,6 +1,9 @@
-## 0.4.0
+## 0.4.0 (coming soon)
 
-- fixed initial snapping of tracing point to the larges saliency value;
+- added **Tracking** option to track curves over time;
+- added optional user-provided intensity threshold termination of [[one click tracing]];
+- intensity measurements outside of the volume now ignored, rather then padded with zeros;
+- fixed initial snapping of tracing point to the largest local saliency value (now inside the volume);
 - fixed concurrency render problem for [[one click tracing]] mode ROI visualization, any render type is possible now;
 - added a shorcut to delete selected ROI using "Delete" button;
 - added macro function to load ROIs;
