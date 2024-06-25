@@ -2,10 +2,10 @@
 
 - added **Tracking** option to track curves over time;
 - added optional user-provided intensity threshold termination of [[one click tracing]];
-- intensity measurements outside of the volume now ignored, rather then padded with zeros;
+- intensity measurements outside of the volume are now ignored, rather than padded with zeros;
 - fixed initial snapping of tracing point to the largest local saliency value (now inside the volume);
 - fixed concurrency render problem for [[one click tracing]] mode ROI visualization, any render type is possible now;
-- added a shorcut to delete selected ROI using "Delete" button;
+- added a shortcut to delete selected ROI using "Delete" key;
 - added macro function to load ROIs;
 - moved actions to a separate class;
 - switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
@@ -105,7 +105,7 @@ Other changes:
 - added intensity/SD measurements for _Point3D_ ROI (sphere of 0.5*_floor_(_Point size_) radius);
 
 ## 0.2.0
-Major update concerning curves' shapes interpolation and measurements:
+Major update concerning curves' shape interpolation and measurements:
 
 - line profile and intensity measurements now take into account "curve thickness" parameter;
 - new **shortcut** "**select ROI by clicking on the volume**" with **E**; 
@@ -197,7 +197,7 @@ large update, alpha release;
 - added **multicolor** image support (still they should be 8-bit);
 - added **zoom-in** by click option (shortcut **D**) / and zoom-in box size adjustment in options;
 - added reading image range from ImageJ tiff and setting it to display;
-- adjusted display range for each source/channels to [0..255];
+- adjusted display range for each source/channel to [0..255];
 
 ## 0.0.2
 - first version released for internal testing;
