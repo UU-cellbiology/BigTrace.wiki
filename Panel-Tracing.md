@@ -70,9 +70,9 @@ These are global rendering parameters, common for all ROIs.
 
 The first two parameters (**Selected ROI point and line color**) specify colors of active (selected) ROI. 
 
-**Clip volume on ROI double-click** option adjusts volume clipping to the volume the ROI on its double-click in the list.  
+**Clip volume on ROI double-click** option adjusts volume clipping to the bounding box around the ROI.  
 
-**Expand clipping by (voxels)** related to the previous option, expands the clipping by the specified number of voxels.  
+**Expand clipping by (voxels)** related to the previous option, expands the clipping ROI boinging box by the specified number of voxels.  
 
 **[[ROI shape interpolation]]** option specifies how ROIs are displayed and measured. **NB:** it is synchronized with the corresponding measurement option.
 
