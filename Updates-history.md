@@ -1,5 +1,7 @@
 ## 0.4.0 (coming soon)
 
+Major update: time tracking addition
+
 - added a new **Tracking** panel to track curves over time (appears only with timelapse datasets);
 - added a button to align ROI end-to-end direction in the same group;
 - added optional user-provided intensity threshold termination of [[one click tracing]];
