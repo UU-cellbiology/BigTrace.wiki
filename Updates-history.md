@@ -3,6 +3,7 @@
 - added **Tracking** option to track curves over time;
 - added optional user-provided intensity threshold termination of [[one click tracing]];
 - intensity measurements outside of the volume are now ignored, rather than padded with zeros;
+- added ROI's point size and line thickness to the measurements Results table;
 - fixed initial snapping of tracing point to the largest local saliency value (now inside the volume);
 - fixed concurrency render problem for [[one click tracing]] mode ROI visualization, any render type is possible now;
 - added a shortcut to delete selected ROI using "Delete" key;
