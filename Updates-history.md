@@ -1,6 +1,6 @@
 ## 0.4.0 (coming soon)
 
-- added **Tracking** option to track curves over time;
+- added **Tracking** option to track curves over time, appearing only with timelapse;
 - added optional user-provided intensity threshold termination of [[one click tracing]];
 - intensity measurements outside of the volume are now ignored, rather than padded with zeros;
 - added ROI's point size and line thickness to the measurements Results table;
@@ -10,6 +10,8 @@
 - added **macro** function to load ROIs;
 - added **macro** function to export straightened ROIs;
 - added **macro** function to close BigTrace;
+- added a button to store default settings for the *undefined* Group;
+- storage of active ROI colors is enabled;
 - moved actions to a separate class;
 - switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
 - fixed a bug with a IJ.prefs storage of extended click volume around the ROI parameter;
