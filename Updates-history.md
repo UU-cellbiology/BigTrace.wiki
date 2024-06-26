@@ -1,6 +1,6 @@
 ## 0.4.0 (coming soon)
 
-- added **Tracking** option to track curves over time, appearing only with timelapse;
+- added a new **Tracking** panel to track curves over time (appears only with timelapse datasets);
 - added optional user-provided intensity threshold termination of [[one click tracing]];
 - intensity measurements outside of the volume are now ignored, rather than padded with zeros;
 - added ROI's point size and line thickness to the measurements Results table;
