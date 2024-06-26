@@ -11,6 +11,7 @@
 - added **macro** function to export straightened ROIs;
 - added **macro** function to close BigTrace;
 - added a button to store default settings for the *undefined* Group;
+- added a button to merge Groups in Groups Manager;
 - storage of active ROI colors is enabled;
 - moved actions to a separate class;
 - switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
