@@ -28,6 +28,10 @@ Then it will move to the next timeframe, find a maximum intensity voxel
 in this bounding box and run [[one-click tracing]] command on it, generating a new trace.  
 It will find a bounding box around this new trace ROI, move to the next timeframe, etc.   
 
+This is the first implementation of the tracking algorithm,   
+therefore it is simple and works only with relatively sparse samples.     
+In the case of dense (many curves next to each other) samples, it can give linking errors.   
+
 It is important to realize, that ROIs appearance parameters (line thickness)  
 will affect the size of the bounding box.  
 It can be further tweaked by "Expand ROI box search" parameter to increase  
