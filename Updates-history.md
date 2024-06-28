@@ -17,7 +17,7 @@ Major update: time tracking addition
 - added a button to merge Groups in Groups Manager;
 - storage of active ROI colors is enabled;
 - moved actions to a separate class;
-- switched to bvv-playground v.0.2.1, so now can use LUTs to display volume data;
+- switched to bvv-playground v.0.2.1, so now can use **LUTs** to display volume data;
 - fixed a bug with a IJ.prefs storage of extended click volume around the ROI parameter;
 - changed parallelization for TraceBox a bit;
 - updated some generics handling;
