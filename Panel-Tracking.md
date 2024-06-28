@@ -7,7 +7,7 @@ an extra "Tracking" panel will appear with under the
 
 ## Curve tracking
 
-To start curve tracking over time, first, a "seed" ROI needs to be selected in the list,  
+To start curve tracking over time, first, a starting "seed" ROI needs to be selected in the list,  
 and then the train 
 ![TRAIN](https://github.com/ekatrukha/BigTrace/assets/779131/952bad1a-7d05-45d4-887b-b3fac051b77d) button can be pressed.  
 
@@ -30,7 +30,10 @@ It can be further tweaked by "Expand ROI box search" parameter to increase
 
 The bounding box of an ROI can be visualized by double-clicking  
 on its name in the ROI list (given it is activated in [the settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing/_edit#panel-tracing-settings)). 
+ 
+Performed [[one-click tracing]] will be run with the currently [selected parameters](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#settings),  
+therefore the settings icon ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) provides a shortcut to change them.   
 
-
+### How the output is organized? 
 
 
