@@ -1,4 +1,4 @@
-## 0.4.0 (coming soon)
+## 0.4.0
 
 Major update: time tracking addition
 
