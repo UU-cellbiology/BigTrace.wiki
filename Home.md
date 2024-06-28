@@ -3,8 +3,10 @@
 <img src="https://katpyxa.info/software/BigTrace.png" align="right" style="padding:100px" /> [FIJI](https://fiji.sc/) plugin for tracing and analysis of curvilinear structures in volumetric microscopy datasets  
 (using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) for visualization). 
 
-At the current moment, it implements 3D ROIs (points and lines)  
-for manual/semi-manual segmentation of lines, curves, and spotty objects. 
+At the current moment, it implements 3D ROIs (points, straight/curved lines, planes)  
+for manual/semi-manual segmentation of lines, curves, and spotty objects.  
+
+The plugin is [scriptable](https://github.com/ekatrukha/BigTrace/wiki/Macros) using ImageJ macros.  
 
 **Main pages of Wiki to start with:**
 * **[[How to install plugin]]**
@@ -20,6 +22,7 @@ for manual/semi-manual segmentation of lines, curves, and spotty objects.
    * [**View/Clip**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip)
    * [**Tracing**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing)
    * [**Measure**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure) 
+   * [**Tracking**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracking) 
 * **[[Semi-auto tracing]]**
 * **[[One click tracing]]**
 * **[[ROI shape interpolation]]**
