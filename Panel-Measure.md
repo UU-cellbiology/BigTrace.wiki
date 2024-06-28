@@ -36,7 +36,9 @@ This toggle button specifies the output of two previous methods:
 
 ### Extract ROI Box
 
-This button ![extract box icon](https://katpyxa.info/software/BigTrace/icons/extract_box.png) extracts a bounding box around the ROI. I.e. it outputs the minimal volume of the dataset that includes the whole ROI. The settings dialog allows to expand or shrink this box by a defined number of pixels.
+This button ![extract box icon](https://katpyxa.info/software/BigTrace/icons/extract_box.png) extracts a bounding box around the ROI. I.e. it outputs the minimal volume of the dataset that includes the whole ROI. The settings dialog allows to expand or shrink this box by a defined number of pixels.  
+Note that the calibration of extracted image (voxel size) will be equal   
+to the current settings of BigTrace, if they are different to the original image.
 
 ### Straighten
 
