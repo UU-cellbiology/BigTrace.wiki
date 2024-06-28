@@ -7,10 +7,8 @@ Until the tracing is finished, the ROI manager is locked, but dataset navigation
 
 As a result, it adds a new [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI, that can be further edited/refined using **[[Semi-auto-tracing]]** mode.  
 Alternatively, when the ROI is selected, using shortcut **`R`** it is possible to add straight segments at the end of the curve (no tracing is performed). Or delete end segments using shortcut **`G`**.   
+
 If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI is edited and selected, at any moment one can continue tracing from one end using the same shortcut **`F`**.
-
-
-For now, this is a new "proof-of-concept" feature, we are aware that sometimes it gets confused at the intersections. But it is a work in progress, so further improvements are expected. 
 
 ## Settings
 
@@ -30,4 +28,8 @@ Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatru
 
 **Intermediate vertex placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
 
-**Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves. In more detail: it is a minimum of a cosine of the angle between the curve calculated direction in two neighboring voxels. 
+**Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves.  
+Decrease it if the trace ends earlier than you expect and increase if it is too long.  
+In more detail: it is a minimum of a cosine of the angle between the curve calculated direction in two neighboring voxels. 
+ 
+**Use intensity threshold** adds an extra constraint to the tracing, i.e. it cannot pass through voxels below the **Minimum intensity** value, specified by a user. This option can be helpful in case of "overtracing". 
