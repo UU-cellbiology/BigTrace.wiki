@@ -4,12 +4,18 @@ It is actually not a point, but rather a sphere around a single point in 3D. It 
 
 ## Polyline3D
 
-Represents a set of points connected by straight lines (or by interpolating spline).
+Represents a set of points connected by straight lines (or by interpolating spline).  
+This ROI has a "direction", i.e. points in it (and so measurements) are ordered   
+from one end (beginning) to another (end).   
+The last point (end) is rendered with an extra square around it.  
 
 ## LineTrace3D
 
 Represents a set of reference points connected by curved segments that follow maximum "tubeness".  
-This type of ROI can be created using **[[Semi-auto-tracing]]** or **[[One-click-tracing]]** modes.
+This type of ROI can be created using **[[Semi-auto-tracing]]** or **[[One-click-tracing]]** modes.   
+This ROI alse has a "direction", i.e. points in it (and so measurements) are ordered   
+from one end (beginning) to another (end).   
+The last point (end) is rendered with an extra square around it.  
 
 ## CrossSection3D
 
