@@ -10,19 +10,30 @@ To start, you always need to run BigTrace on some image file and then call the f
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
 
-### Ext.btLoadROIs (File, Mode)
+### Ext.btLoadROIs (String sFile, String sMode)
 Takes two string arguments as an input:   
 `Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean");`   
 The first parameter is full path to [ROIs csv file](https://github.com/ekatrukha/BigTrace/wiki/File-format). 
 The second parameter can be "Clean", i.e. delete all ROIs and load new ones from the file.  
 Or it can be "Append", so the newly loaded ROIs will be added to existing ones. 
 
-### Ext.btStraighten (Axis, OutputFolder)
+### Ext.btStraighten (Integer nAxis, String sOutputFolder)
 This command runs [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function on all visible ROIs in the list.   
 It takes an integer and a string as arguments:  
 `Ext.btStraighten(1, "C:/path_to_store_output/");`  
 The integer specifies the axis of the output, which becomes the centerline of a ROI curve.  
-The value of 0 corresponds to the X axis, 1 to Y and 2 to Z. 
+The value of 0 corresponds to the X axis, 1 to Y and 2 to Z.   
+Note that the output depends on the Intensity Interpolation and [[ROI Shape Interpolation]],  
+which can be specified by the two functions below.  
+
+### Ext.btShapeInterpolation (String sShapeInterpolation, Integer nSmoothWindow)  
+Specifies current [[ROI Shape Interpolation]].  
+The first string parameter should be either "Voxel", "Smooth" or "Spline".  
+The second integer parameter specifies smoothing window.  
+
+### Ext.btIntensityInterpolation (String sIntInterpolation)   
+Sets current intensity interpolation.  
+A single string parameter with possible values of "Neighbor", "Linear" or "Lanczos".  
 
 ### Ext.btClose()
 Closes the current session of BigTrace (if there is one). 
