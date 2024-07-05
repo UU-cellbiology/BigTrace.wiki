@@ -1,3 +1,8 @@
+## 0.4.1
+
+- fixed an error of [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function in case some of the ROIs have only one vertex;
+- added methods to set [[ROI shape interpolation]] and [Intensity interpolation](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) in [[macros]]; 
+
 ## 0.4.0
 
 Major update: time tracking addition
