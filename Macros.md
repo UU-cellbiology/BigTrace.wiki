@@ -4,7 +4,7 @@ For that, we implemented a set of commands/functions starting from "Ext." namesp
 To start, you always need to run BigTrace on some image file and then call the function, for example: 
 
 `run("Open 3D image", "open=C:/path_to/my_file.tif"); //open my_file.tif in BigTrace`    
-`Ext.btLoadROIs("path_toRois_btrois.csv","Clean"); //load ROIs from file`   
+`Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean"); //load ROIs from file`   
 `Ext.btClose(); //close BT`   
 
 The description of available commands is shown below.  
