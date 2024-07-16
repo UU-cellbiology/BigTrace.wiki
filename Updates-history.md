@@ -1,6 +1,6 @@
 ## 0.4.2
 
-- Additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes;
+- new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes;
 
 ## 0.4.1
 
