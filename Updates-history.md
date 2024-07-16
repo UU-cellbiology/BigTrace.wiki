@@ -1,3 +1,7 @@
+## 0.4.2
+
+- Additional option in the [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes;
+
 ## 0.4.1
 
 - fixed an error of [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function in case some of the ROIs have only one vertex;
