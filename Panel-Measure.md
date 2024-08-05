@@ -46,7 +46,7 @@ This button ![straighten icon](https://katpyxa.info/software/BigTrace/icons/pipe
 It allows to "straighten" the volume intensity data along the curve by using _rotation minimizing frame (RMF)_.  
 
 
-For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf), and for details of the specific plugin implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure/_edit#settings) chapter below.  
+For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf), and for details of the specific plugin implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) chapter below.  
   
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size) and the output volume has the same isotropic voxel size.  
 This method depends on [[ROI Shape Interpolation]] (_Spline_ mode recommended) and on the mode of **Intensity Interpolation** (see below in Settings section).  
