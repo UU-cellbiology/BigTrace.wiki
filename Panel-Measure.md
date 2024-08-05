@@ -18,13 +18,13 @@ This subpanel provides extra methods for measurements and volume extraction.
 
 ### Plot intensity profile
 
-The ![line profile icon](https://katpyxa.info/software/BigTrace/icons/line_profile.png) button calculates intensity profile along a curve-like ROI ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)). The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size), so it depends on [[ROI Shape interpolation]]. At each step the average intensity of a circle in a normal plane is calculated. The circle's radius is equal to 0.5*_floor_([_Line thickness_](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-manager)). See below for multiple ROI measurements at once.
+The ![line profile icon](https://katpyxa.info/software/BigTrace/icons/line_profile.png) button calculates intensity profile along a curve-like ROI ([_Polyline3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) and [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)). The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size), so it depends on [[ROI Shape interpolation]]. At each step the average intensity of a circle in a normal plane is calculated. The circle's radius is equal to 0.5*_floor_([_Line thickness_](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-manager)). See below for multiple ROI measurements at once.
 
 ### Curve Coalignment
 The ![coalignment icon](https://katpyxa.info/software/BigTrace/icons/line_align.png) calculates the "coalignment" of the curve's tangent vectors with a provided reference "orientation" vector. Upon clicking the button in the following dialog one can specify the reference 3D vector:   
 ![vector dialog](https://katpyxa.info/software/BigTrace/panels/measure/coalignment_vector.png)  
 The vector does not have to be normalized, the plugin will do it.  
-Again, the curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size), so it depends on [[ROI Shape interpolation]].   
+Again, the curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size), so it depends on [[ROI Shape interpolation]].   
 The tangent vector at each step is calculated using piece-wise linear interpolation for _Voxel_ and _Smooth_ modes and using spline derivative for _Spline_ (so is more precise). 
 The "coalignment" value is basically a cosine between reference and tangent vectors (dot product with normalized vectors). I.e. it is equal to 1 when vectors coalign, 0 if they are perpendicular, and -1 if they are opposite. So the absolute value of this measurement often makes more sense, because it does not depend on the curve direction.
 
@@ -48,7 +48,7 @@ It allows to "straighten" the volume intensity data along the curve by using _ro
 
 For the general RMF intro, check [this link](https://medium.com/intuition/lockdown-geometry-rotation-minimizing-frames-ff373d2f355b), for the academic review, see [this one](https://escholarship.org/content/qt8dk4s1kd/qt8dk4s1kd_noSplash_7431a14a28f28924f957eac9bc404eb3.pdf), and for details of the specific plugin implementation, the end of [Settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure/_edit#settings) chapter below.  
   
-The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size) and the output volume has the same isotropic voxel size.  
+The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size) and the output volume has the same isotropic voxel size.  
 This method depends on [[ROI Shape Interpolation]] (_Spline_ mode recommended) and on the mode of **Intensity Interpolation** (see below in Settings section).  
 In the method's dialog window, it is possible to specify axes order or output preferences.
 Here is a toy dataset example of two spirals with a shift along the main axis:  
@@ -78,11 +78,11 @@ Measurements results depend on selected [[ROI Shape Interpolation]].
 
 ![Measure settings](https://katpyxa.info/software/BigTrace/panels/measure/measure_settings_0.2.0.png)
 
-Curve-like ROIs are sampled along their length using a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size).  
+Curve-like ROIs are sampled along their length using a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size).  
 
 Again intensity measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
 
-All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Crop#voxel-size). 
+All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size). 
 
 * _Length_ - ROI length (depends on [[ROI Shape interpolation]]);
 * _Distance between ends_ - the distance between endpoints of a curve;
