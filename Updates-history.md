@@ -9,7 +9,7 @@ Major update: imglib2-mesh and animation addition
 - introduced `getSingle3DVolumeCursor` ROI function, providing an iterator over voxels inside ROI;
 - changed Point3D intensity measurements using `EllipsoidNeighborhood` to account for anisotropic voxel size;
 - in the [measurements setting](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) one can choose to ignore clipped volume;
-- new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes;
+- new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes. The [corresponding macro command](https://github.com/ekatrukha/BigTrace/wiki/Macros#extbtstraighten-integer-naxis-string-soutputfolder) received an extra parameter;
 
 ## 0.4.1
 
