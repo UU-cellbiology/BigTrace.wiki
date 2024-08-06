@@ -1,5 +1,8 @@
-## 0.4.2
+## 0.5.0
 
+- switch to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that allows to work with voxels inside ROIs;
+- introduced `getSingle3DVolumeCursor` ROI function, providing iterator over voxels inside ROI;
+- changed Point3D intensity measurements using `EllipsoidNeighborhood` to account for anisotropic voxel size;
 - new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes;
 
 ## 0.4.1
