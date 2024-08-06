@@ -1,8 +1,8 @@
 ## 0.5.0 (coming soon)
 
-Major update:
+Major update, imglib2-mesh and animation
 
-- switched to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that working directly with voxels inside ROIs; it made possible
+- switched to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that working directly with voxels inside ROIs;
 - in the [extract ROI box](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#extract-roi-box) method now it is possible to extract only voxels inside the ROI shape;
 - former _Mean_ and _SD Intensity_ measurements are renamed to _Mean Linear (SD) Intensity_ and calculated only for curve ROIs;
 - current values of _Mean_ and _SD intensities_ calculated over the voxels inside the ROI shape;
