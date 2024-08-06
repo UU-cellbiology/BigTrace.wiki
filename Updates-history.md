@@ -1,4 +1,4 @@
-## 0.5.0
+## 0.5.0 (coming soon)
 
 Major update: imglib2-mesh and animation addition
 
