@@ -1,6 +1,6 @@
 **Welcome to the BigTrace wiki!**
 
-<img src="https://katpyxa.info/software/BigTrace.png" align="right" style="padding:100px" /> [FIJI](https://fiji.sc/) plugin for tracing and analysis of curvilinear structures in volumetric microscopy datasets  
+<img src="https://katpyxa.info/software/BigTrace.png" align="right" style="padding:100px" /> This is a [FIJI](https://fiji.sc/) plugin for tracing and analysis of curvilinear structures in volumetric microscopy datasets  
 (using [BigVolumeViewer](https://forum.image.sc/t/bigvolumeviewer-tech-demo/12104) for visualization). 
 
 BigTrace provides an interface of 3D ROIs (points, straight/curved lines, planes)  
