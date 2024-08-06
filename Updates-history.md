@@ -1,8 +1,8 @@
 ## 0.5.0 (coming soon)
 
-Major update: imglib2-mesh and animation addition
+Major update:
 
-- switched to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that working directly with voxels inside ROIs;
+- switched to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that working directly with voxels inside ROIs; it made possible
 - in the [extract ROI box](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#extract-roi-box) method now it is possible to extract only voxels inside the ROI shape;
 - former _Mean_ and _SD Intensity_ measurements are renamed to _Mean Linear (SD) Intensity_ and calculated only for curve ROIs;
 - current values of _Mean_ and _SD intensities_ calculated over the voxels inside the ROI shape;
@@ -11,6 +11,8 @@ Major update: imglib2-mesh and animation addition
 - in the [measurements setting](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) one can choose to ignore clipped volume;
 - introduced `getSingle3DVolumeCursor` ROI function, providing an iterator over voxels inside ROI;
 - changed [Point3D](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#point3d) intensity measurements using `EllipsoidNeighborhood` to account for anisotropic voxel size;
+- for the [tracking](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracking), corrected behaviour for multi-color datasets;
+- a search for the next curve inside the ROI's shape (and not in the bounding box) is now a new option for the [tracking](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracking);
 - new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes. The [corresponding macro command](https://github.com/ekatrukha/BigTrace/wiki/Macros#extbtstraighten-integer-naxis-string-soutputfolder) received an extra parameter;
 
 ## 0.4.1
