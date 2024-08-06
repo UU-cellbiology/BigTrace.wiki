@@ -1,5 +1,7 @@
 ## 0.5.0
 
+Major update: imglib2-mesh and animation addition
+
 - switch to [imglib2-mesh](https://github.com/imglib/imglib2-mesh), that allows to work with voxels inside ROIs;
 - introduced `getSingle3DVolumeCursor` ROI function, providing iterator over voxels inside ROI;
 - changed Point3D intensity measurements using `EllipsoidNeighborhood` to account for anisotropic voxel size;
