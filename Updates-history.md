@@ -18,7 +18,13 @@ Major update, imglib2-mesh, anti-aliasing and animation
 - implemented rendering of anti-aliased 3D lines in OpenGL shader, following [this book recipe](https://www.labri.fr/perso/nrougier/python-opengl/#d-lines). Some tweaks had to be added (xyz to check uv + blunt ends);
 - the box around the volume and axis origin is now rendered with it;
 - there is an option for curved ROIs wire shape to be rendered with anti-aliasing in the settings;
-- since it is uses transparency, need to adjust rendering order;
+- since it uses transparency, we need to adjust the rendering order;
+
+**animation**
+
+- new Animation panel with the following features;
+- create keyframe animation;
+- generate curve ROI gradual "straightening" volumes animations and save them as TIF or BDV HDF5;
 
 other
 - for the [tracking](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracking), corrected behaviour for multi-color datasets;
