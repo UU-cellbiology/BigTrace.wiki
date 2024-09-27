@@ -27,8 +27,8 @@ Congratulations. To get started, proceed to essentials:
 and advanced topics covered in: 
 
 * **[[Panel Measure]]** provides details on different measurements and volume extraction;
-* **[[Panel Animation]]** used for creation of movies;
-* **[[Panel Tracking]]** is used for timelapse;
+* **[[Panel Animation]]** for movies creation;
+* **[[Panel Tracking]]** for timelapse analysis;
 
 ### Video tutorial
 
