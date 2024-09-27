@@ -19,7 +19,8 @@ but there are extra tools available to make navigation easier (see below).
 
 ## Zooming in/out, center
 
-By positioning the mouse cursor at the desired area of the canvas and pressing shortcut **`D`**, the viewer will **zoom in** to this point.  
+By positioning the mouse cursor at the desired area of the canvas and pressing shortcut **`D`**,  
+the viewer will **zoom in** to this point.  
 To **zoom-out** use the shortcut **`C`**.
 
 ![zoom in and out](https://github.com/ekatrukha/BigTrace/assets/779131/ed575244-7de2-4c4e-b1ce-2d338fdbca66)
