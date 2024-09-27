@@ -14,7 +14,8 @@ And for the rest (axis rotation, etc), please check the corresponding [BDV docum
 
 Since left/right mouse buttons are reserved for navigation, the majority of additional functionality is implemented by positioning a mouse pointer to a desired space of the viewer and pressing specific keyboard buttons (so they serve as "extra" mouse buttons).
 
-The 3D view is a little bit more overwhelming compared to a single-slice view, there are extra tools to make navigation easier.
+The 3D view is a little bit more overwhelming compared to a single-slice view,  
+but there are extra tools available to make navigation easier (see below).
 
 ## Zooming in/out, center
 
