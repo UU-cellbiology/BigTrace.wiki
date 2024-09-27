@@ -30,8 +30,8 @@ At this point, to get started, please refer to:
 
 ### Video tutorial
 
-Johanna M. Dela Cruz made an excellent video explanation, see below.  
-It does not include many recently added features,  
+Johanna M. Dela Cruz made an excellent video introduction to BigTrace, see below.  
+But it does not include many recently added features,  
 so please refer to this documentation.  
 
 
