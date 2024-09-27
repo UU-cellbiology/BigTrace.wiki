@@ -1,0 +1,1 @@
+Images that do not fit into the computer's memory (RAM) will be "lazy-loaded", i.e. the data shown on the 3D canvas will be read from the disk "on demand". It can be slow and not very responsive, therefore it is recommended to [[Convert large dataset to BDV format]], before opening them in BigTrace.
