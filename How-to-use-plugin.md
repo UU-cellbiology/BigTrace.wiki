@@ -1,9 +1,17 @@
-After installation, first run _Plugins-> BigTrace X.X.X->Open 3D image_ command to open an image file.
+After installation, a new menu _Plugins-> BigTrace X.X.X_ should appear in your Fiji.  
 
-It is assumed you are going to use a 3D dataset.
+It has two commands, the main one that you need is the first: _Open 3D image_.  
+It will start the plugin and request a path/file to load the data.   
+Later you can read about [[Volume Render Settings]], let's skip it for now. 
 
-The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks + timelapse stored as TIFF, [BioFormats](https://www.openmicroscopy.org/bio-formats/) readable (.lif/.czi etc) or HDF5/XML [BDV](https://imagej.net/plugins/bdv/) files.  
-In addition, there is an experimental support of on-the-fly deskew of [Zeiss LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) czi files.  
+Run the _Open 3D image_ and select your 3D dataset.
+
+The plugin supports 3D [composite multicolor](https://imagej.net/imaging/color-image-processing#color-composite-images) images/stacks + (optional) timelapse stored as:
+- TIFF files; 
+- proprietary [BioFormats](https://www.openmicroscopy.org/bio-formats/) readable formats (.lif/.czi etc);
+- HDF5/XML [BDV](https://imagej.net/plugins/bdv/) files.   
+
+In addition, there is experimental support of on-the-fly deskew of [Zeiss LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) czi files.  
 
 Images that do not fit into the computer's memory (RAM) will be "lazy-loaded", i.e. the data shown on the 3D canvas will be read from the disk "on demand". It can be slow and not very responsive, therefore it is recommended to [[Convert large dataset to BDV format]], before opening them in BigTrace.
 
@@ -22,8 +30,9 @@ At this point, to get started, please refer to:
 
 ### Video tutorial
 
-There is an excellent video tutorial made by Johanna M. Dela Cruz, see below.  
-It does not include some recently added features, so please refer to this documentation.  
+Johanna M. Dela Cruz made an excellent video explanation, see below.  
+It does not include many recently added features,  
+so please refer to this documentation.  
 
 
 [![video tutorial BigTrace](http://img.youtube.com/vi/Viqf4txCCJ0/0.jpg)](http://www.youtube.com/watch?v=Viqf4txCCJ0 "BigTrace tutorial")
