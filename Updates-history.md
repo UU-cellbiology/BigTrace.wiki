@@ -29,6 +29,8 @@ Major update, imglib2-mesh, anti-aliasing and animation
 other
 - for the [tracking](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracking), corrected behaviour for multi-color datasets;
 - new additional option in the [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) command to output round shapes. The [corresponding macro command](https://github.com/ekatrukha/BigTrace/wiki/Macros#extbtstraighten-integer-naxis-string-soutputfolder) received an extra parameter;
+- added checking/error message for 3D when loading TIF files;
+- removed channel ranges reading for 32-bit ImageJ images, since they are re-normalized to 16-bit anyway;
 
 ## 0.4.1
 
