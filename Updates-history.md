@@ -1,4 +1,4 @@
-## 0.5.0 (coming soon)
+## 0.5.0
 
 Major update, imglib2-mesh, anti-aliasing and animation
 
