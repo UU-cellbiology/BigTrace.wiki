@@ -36,9 +36,12 @@ This toggle button specifies the output of two previous methods:
 
 ### Extract ROI Box
 
-This button ![extract box icon](https://katpyxa.info/software/BigTrace/icons/extract_box.png) extracts a bounding box around the ROI. I.e. it outputs the minimal volume of the dataset that includes the whole ROI. The settings dialog allows to expand or shrink this box by a defined number of pixels.  
-Note that the calibration of extracted image (voxel size) will be equal   
-to the current settings of BigTrace, if they are different to the original image.
+This button ![extract box icon](https://katpyxa.info/software/BigTrace/icons/extract_box.png) extracts a bounding box around the ROI. I.e. it outputs the minimal volume of the dataset that includes the whole ROI. The settings dialog allows you to expand or shrink this box by a defined number of pixels.  
+If "_Extract only voxels inside ROI_" option is selected, the intensity of voxels outside of ROI shape will be zeros.  
+This can help to remove structures obscuring intensity of ROI.  
+
+Note that the calibration of the extracted image (voxel size) will be equal   
+to the current settings of BigTrace, if they are different from the original (saved) image.
 
 ### Straighten
 
@@ -50,7 +53,8 @@ For the general RMF intro, check [this link](https://medium.com/intuition/lockdo
   
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size) and the output volume has the same isotropic voxel size.  
 This method depends on [[ROI Shape Interpolation]] (_Spline_ mode recommended) and on the mode of **Intensity Interpolation** (see below in Settings section).  
-In the method's dialog window, it is possible to specify axes order or output preferences.
+In the method's dialog window, it is possible to specify axes order or output preferences.  
+One can choose if the final volume planes will contain all "Square" pixels or "Round" (same distance form a centerline).  
 Here is a toy dataset example of two spirals with a shift along the main axis:  
 ![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
 The cyan curve was traced using [[Semi auto tracing]]:  
