@@ -1,5 +1,6 @@
 Before creating ROIs it is useful to be familiar with [[Display and navigation]] options.  
-In the beginning, we advise to activate ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) [[Panel Tracing]]. 
+To start, you need to switch to the [[Panel Tracing]] by clicking on ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) 
+ icon. 
 
 In general, all types of ROIs in BigTrace are made by creating a set of points in 3D (3D vertices).   
 Depending on the [[ROI types]]:
@@ -12,14 +13,14 @@ Depending on the [[ROI types]]:
 
 So the process of any ROI creation is a process of addition/deletion of 3D points. 
 
-Point addition happens by clicking on the canvas displaying the dataset (shortcut **`F`**, see below). In this case, the plugin finds a maximum intensity voxel in the direction of the click, creates a 3D point/vertex with its coordinates, assigns it to the selected ROI type, and updates the displayed ROI shape.  
+Point addition happens by clicking on the canvas displaying the dataset (shortcut **`F`**, see below). In this case, the plugin finds a maximum intensity voxel in the direction of the click (or closest opaque in volumetric mode), creates a 3D point/vertex at its coordinates, assigns it to the selected ROI type, and updates the displayed ROI shape.  
 
 The addition/deletion of ROI points is managed by the following shortcuts/buttons. They all are arranged close to each other on the keyboard (like arrow keys or WASD combination in computer games), so it should be convenient to keep left-hand fingers on them.  
 
 * shortcut **`F`** **adds a new point** to the ROI _selected_ in the ROI Manager list. If no ROI is selected, it creates a new ROI with one point. If you want to make a new ROI, first use _deselect_ shortcut (see below).
 * shortcut **`G`** **removes/deletes** the last point added to ROI.
-* shortcut **`H`** **deselects** ROI (or stops tracing).
-* shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, for polyline/trace ROIs it makes another end of a curve active, so new points will be added from that end. The current final added point has a square around it. 
+* shortcut **`H`** **deselects** ROI (or stops tracing in semi-auto mode).
+* shortcut **`Y`** **reverses** the order of points (first becomes last and vice versa). Basically, for polyline/trace ROIs it makes another end of a curve active, so new points will be added from that end. The current last point has a square around it. 
 * shortcut **`E`** **selects** the ROI closest to the clicked point.
 
 In the case of multicolor images, the point location (maximum intensity voxel) will be determined only by the source (channel) selected in the "_Active_" drop-down list of **[[Panel Tracing]]**.  
