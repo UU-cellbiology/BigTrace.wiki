@@ -94,7 +94,7 @@ All coordinates/distances/lengths/volumes are measured in [provided space units]
 * _Mean intensity_ - average intensity of voxels inside ROI (for curves depends on Shape interpolation). I.e. integrated intensity divided by volume. For _Point3D_ it is calculated among voxels inside the sphere of _Point size_ diameter; 
 * _SD intensity_ - standard deviation of the intensity of voxels inside an ROI. 
 * _Mean linear intensity_ - average intensity along ROI. It is valid only for curve-like ROI and depends on both _Shape_ and _Intensity interpolation_. It represents the average intensity of a circle in the plane normal to the curve tangent at a given length position. It is calculated at each sampling step (see more [here](https://github.com/ekatrukha/BigTrace/wiki/ROI-shape-interpolation#sampling-voxels-intensity-for-the-curve-like-rois)). The circle's radius is equal to 0.5*_floor_(_Line thickness_). Then the mean of these values is reported.
-* _SD intensity_ - standard deviation of the intensity along an ROI, i.e. of values in normal plane, see above;
+* _SD linear intensity_ - standard deviation of the intensity along an ROI, i.e. of values in normal plane, see above;
 * _Integrated intensity_ - sum of intensities of voxels inside ROI shape;
 * _Distance between ends_ - the distance between endpoints of a curve;
 * _Straightness_ - the ratio of the distance between endpoints to total curve length (depends on ROI Shape interpolation);
