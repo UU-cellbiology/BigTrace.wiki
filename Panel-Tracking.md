@@ -11,7 +11,9 @@ To start curve tracking over time, first, a starting "seed" ROI needs to be sele
 and then the train 
 ![TRAIN](https://github.com/ekatrukha/BigTrace/assets/779131/952bad1a-7d05-45d4-887b-b3fac051b77d) button can be pressed.  
 
-In the appearing dialog, one can specify the time range/time direction of the tracking and ROI box expansion.  
+In the appearing dialog, you can specify the time range/time direction of the tracking.  
+The "_Search next curve inside_" element offers two options:
+ROI bounding box and ROI's shape (more constrained).   
 The plugin will interactively search for the ROIs in the next timeframes,  
 until it can find the next curve or all frames are processed.  
 
@@ -23,18 +25,22 @@ Tracking can be stopped by pressing the "train" button again
 
 ### How does the tracking work?   
 Starting from the initial "seed" ROI (it must be [PolyLine3D](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#polyline3d) or [LineTrace3D](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d)),   
-the plugin will calculate a bounding box around it.  
-Then it will move to the next timeframe, find a maximum intensity voxel  
-in this bounding box and run [[one-click tracing]] command on it, generating a new trace.  
-It will find a bounding box around this new trace ROI, move to the next timeframe, etc.   
+the plugin will calculate a bounding box around it or a mask of voxels inside the ROI's shape.  
+This would be a new "search subvolume".  
+Then it will move to the next timeframe and find a maximum intensity voxel  
+in this subvolume and run [[one-click tracing]] command on it, generating a new trace.  
+Then the process is going to be repeated.  
+The plugin will find a "search subvolume" around this new trace ROI, move to the next timeframe, etc.   
 
 This is the first implementation of the tracking algorithm,   
-therefore it is simple and works only with relatively sparse samples.     
-In the case of dense (many curves next to each other) samples, it can give linking errors.   
+therefore it is relatively simple at this point.  
+The _ROI bounding box_ option works better with relatively sparse samples,  
+where curves move a lot from frame to frame.  
+The "_ROI's shape_" option is better for dense samples with less movement.    
 
-It is important to realize, that ROIs appearance parameters (line thickness)  
-will affect the size of the bounding box.  
-It can be further tweaked by "Expand ROI box search" parameter to increase  
+It is important to take into account that ROIs appearance parameters (line thickness)  
+will affect the size of the "next frame search subvolume".  
+In case of bounding box, its size can be further tweaked by "_Expand ROI box search_" parameter to increase  
 (or decrease, given negative values) bounding box in all dimensions by the provided number of voxels.  
 
 The bounding box of an ROI can be visualized by double-clicking  
