@@ -94,6 +94,8 @@ Here is an example of the same ROI rendered with sectors number 4, 10, and 20:
 
 ---- **Wire** mode ----  
 
+**Use anti-aliased lines** selection makes wireframe lines render smoother, so it looks better. It comes at the expense of losing the proper depth information, so it is a bit harder to distinguish, which ROI is in front and which is at the back.
+
 **Distance between curve contours (px)** defines the distance between the pipe's contours along the ROI.   
 It can be useful if you want to "look inside ROI".  
 Here is the same ROI rendered with the distance of 1, 5, and 20 pixels between contours:   
