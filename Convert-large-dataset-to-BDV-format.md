@@ -1,4 +1,5 @@
-To work with large datasets, exceeding the computer's memory (RAM), they first need to be converted to [BDV](https://imagej.net/plugins/bdv/) XML/HDF5 format. Here is a short instruction on how to do it.
+To work with large datasets, exceeding the computer's memory (RAM) and GPU memory, they first need to be converted to [BDV](https://imagej.net/plugins/bdv/) XML/HDF5 format. This will create the pyramidal data structure, so only blocks of required resolution will be loaded.  
+Here are some short instructions on how to do it.
 
 1) Open your file in [FIJI](https://fiji.sc/) as a _Virtual stack_. 
 * If opening regular TIFFs, use _File->Import->TIFF Virtual Stack_ command.
