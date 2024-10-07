@@ -17,14 +17,17 @@ The first parameter is full path to [ROIs csv file](https://github.com/ekatrukha
 The second parameter can be "Clean", i.e. delete all ROIs and load new ones from the file.  
 Or it can be "Append", so the newly loaded ROIs will be added to existing ones. 
 
-### Ext.btStraighten (Integer nAxis, String sOutputFolder)
+### Ext.btStraighten (Integer nAxis, String sOutputFolder, String sShape)
 This command runs [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function on all visible ROIs in the list.   
-It takes an integer and a string as arguments:  
-`Ext.btStraighten(1, "C:/path_to_store_output/");`  
+It takes an integer and two strings as arguments:  
+`Ext.btStraighten(1, "C:/path_to_store_output/", "Round");`  
 The integer specifies the axis of the output, which becomes the centerline of a ROI curve.  
 The value of 0 corresponds to the X axis, 1 to Y and 2 to Z.   
 Note that the output depends on the Intensity Interpolation and [[ROI Shape Interpolation]],  
 which can be specified by the two functions below.  
+The first string argument is the path to the folder for the output.  
+The second (optional) string argument specifies the shape of extracted volume around centerline,  
+it could be either "Square" (default) or "Round".  
 
 ### Ext.btShapeInterpolation (String sShapeInterpolation, Integer nSmoothWindow)  
 Specifies current [[ROI Shape Interpolation]].  
