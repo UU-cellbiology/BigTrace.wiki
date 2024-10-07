@@ -8,7 +8,7 @@ All measurements will be performed using the intensity **taken only from the cha
 
 If an ROI's volume is outside the data volume, the measurements will ignore that part.  
 
-If there is a [**clipping**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#clipping) applied to the dataset, intensity outside of visible volume will **be equal to zero**.
+If there is a [**clipping**](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#clipping) applied to the dataset, depending on the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) clipped volume's intensity can be ignored.
 
 Button "**Measure**" measures only selected ROI, while "**Measure All**" works with all ROIs in the list.  
 The measured parameters are specified in the [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#settings) (see below).
@@ -97,6 +97,8 @@ All coordinates/distances/lengths are measured in [provided space units](https:/
 * _Straightness_ - the ratio of the distance between endpoints to total curve length (depends on ROI Shape interpolation);
 * _Ends coordinates_ - XYZ coordinates of curve's endpoints in space units;
 * _End-end direction_ - normalized vector (length equals one) of vector difference between endpoints;
+
+If **Ignore clipped volume** option is selected, all measurements will be ignored (or equal to zero for measurements using profile).
 
 **Intensity interpolation** parameter specifies the interpolation scheme for points outside of voxels' centers. There are three options, listed below by increasing the precision and decreasing speed:
 - [Nearest Neighbor](https://en.wikipedia.org/wiki/Nearest-neighbor_interpolation);
