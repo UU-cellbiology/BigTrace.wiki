@@ -54,7 +54,7 @@ For the general RMF intro, check [this link](https://medium.com/intuition/lockdo
 The curve is sampled with a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size) and the output volume has the same isotropic voxel size.  
 This method depends on [[ROI Shape Interpolation]] (_Spline_ mode recommended) and on the mode of **Intensity Interpolation** (see below in Settings section).  
 In the method's dialog window, it is possible to specify axes order or output preferences.  
-One can choose if the final volume planes will contain all "Square" pixels or "Round" (same distance form a centerline).  
+One can choose if the final volume planes will contain all "_Square_" pixels or "_Round_" (limited by curve thickness).  
 Here is a toy dataset example of two spirals with a shift along the main axis:  
 ![spiral no ROI](https://katpyxa.info/software/BigTrace/panels/measure/spiral_no_ROI.png)  
 The cyan curve was traced using [[Semi auto tracing]]:  
@@ -65,10 +65,10 @@ The result of "straighten" operation:
 ### Split volume
 
 This button ![split volume icon](https://katpyxa.info/software/BigTrace/icons/slice_volume.png) works only with a [cross-section](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#crosssection3d) ROI.   
-It produces two new datasets obtained by splitting the original along the selected cross-section ROI. In a dialog one can choose if the size of these two new will be "_As original_" (and missing part padded with zeros) or "_Tight crop_" (shrink the size to include sliced part).  
+It produces two new datasets obtained by splitting the original along the selected cross-section ROI. In a dialog, one can choose if the size of these two new will be "_As original_" (and missing part padded with zeros) or "_Tight crop_" (shrink the size to include sliced part).  
 Here is an example volume with a cross-section plane ROI before splitting:  
 ![example before](https://katpyxa.info/software/BigTrace/panels/measure/split_before.png)  
-And here it is after, two obtained dataset merged together and colorcoded:  
+And here it is after, two obtained datasets merged together and colorcoded:  
 ![example after](https://katpyxa.info/software/BigTrace/panels/measure/split_after.png)  
 
 ## Settings
@@ -80,20 +80,24 @@ All current **intensity** measurements (including plot profiles) take into accou
 Measurements results depend on selected [[ROI Shape Interpolation]].  
 **NB:** 32-bit images are rescaled to 16-bit using their min and max values.
 
-![Measure settings](https://katpyxa.info/software/BigTrace/panels/measure/measure_settings_0.2.0.png)
+![Measure settings](https://github.com/user-attachments/assets/4fc066a0-e5a3-4295-8757-7d491e9f5e1d)  
+
 
 Curve-like ROIs are sampled along their length using a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size).  
 
 Again intensity measurements will be performed using the intensity **taken only from the channel** selected at the **Measure** box.  
 
-All coordinates/distances/lengths are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size). 
+All coordinates/distances/lengths/volumes are measured in [provided space units](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size). 
 
+* _Volume_ - of voxels inside the ROI's shape (depends on [[ROI Shape interpolation]]);
 * _Length_ - ROI length (depends on [[ROI Shape interpolation]]);
-* _Distance between ends_ - the distance between endpoints of a curve;
-* _Mean intensity_ - average intensity along ROI (for curves depends on both Shape and Intensity interpolation). 
+* _Mean intensity_ - average intensity of voxels inside ROI (for curves depends on both Shape interpolation). For _Point3D_ ROI it is calculated among voxels inside the sphere of _Point size_ diameter; 
+* _SD intensity_ - standard deviation of the intensity of voxels inside an ROI. 
+* _Mean linear intensity_ - average intensity along ROI. It is valid only for curve-like ROI and depends on both _Shape_ and _Intensity interpolation_.  It represents an average intensity at 
    * For _Point3D_ ROI calculated among voxels inside the sphere of _Point size_ diameter. 
    * For curve-like ROIs first an average intensity of a circle in the normal plane is calculated at each sampling step (see more [here](https://github.com/ekatrukha/BigTrace/wiki/ROI-shape-interpolation#sampling-voxels-intensity-for-the-curve-like-rois)). The circle's radius is equal to 0.5*_floor_(_Line thickness_). Then the mean of these values is reported.
 * _SD intensity_ - standard deviation of the intensity along a ROI. For point ROI it is an SD of voxels inside the sphere. For the curve-like ROIs it is SD of average values in normal planes;
+* _Distance between ends_ - the distance between endpoints of a curve;
 * _Straightness_ - the ratio of the distance between endpoints to total curve length (depends on ROI Shape interpolation);
 * _Ends coordinates_ - XYZ coordinates of curve's endpoints in space units;
 * _End-end direction_ - normalized vector (length equals one) of vector difference between endpoints;
