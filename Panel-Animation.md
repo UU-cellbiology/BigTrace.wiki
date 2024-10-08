@@ -24,10 +24,16 @@ Here is a short illustration.
 The **play** button ![play_button](https://github.com/user-attachments/assets/b488691b-533f-4f57-a3fe-5a892b5b1bb2) starts preview of the animation. Upon right-clicking on it, one can choose play speed and the "back-and-forth" option.  
 
 Pressing **render** button 
-![render_button](https://github.com/user-attachments/assets/f4fab871-9c61-45b3-bd10-8b25c65dff40) activates a dialog with specifications of frames-per-second and dimensions of the output. At the current moment, the animation is rendered as a set of PNG files to a folder, specified by a user. During the animation rendering process, the dataset canvas is locked. The render can be interrupted at any moment by pressing the stop button.  
-For more details on the configuration of the render output, see the _Settings_ below.
+![render_button](https://github.com/user-attachments/assets/f4fab871-9c61-45b3-bd10-8b25c65dff40) activates a dialog with specifications of frames-per-second and pixel dimensions of the output pictures. Note that the true rendering resolution depends on the OpenGL viewport resolution (see the _Settings_ below).   
+Currently, the animation is rendered as a set of PNG files to a folder, specified by a user. During the animation rendering process, the dataset canvas is locked. The render can be interrupted at any moment by pressing the stop button.  
+For extra options of the render output, see the _Settings_ below.
 
 ### Settings
 
+**Render BVV multibox** option specifies if you want to include a multibox (usually rendered in the left top corner of the canvas) in the final render.   
 
+**Render scalebar** is an option to show the scalebar. It does not work properly yet for all cases.   
 
+**Maximum frame render limit (s)** puts a cap on the maximum time spent rendering a single frame. For large datasets and when rendering in high resolution/pixel size outputs it can take some time for BVV to load the volumetric dataset from disk at the highest resolution possible. Especially when the RAM/GPU memories are full, since BVV uses caching, it can take some time to clear it and load a new time point, for example. But in many cases full loading is unnecessary and the frame picture already looks good. In these cases putting this limit speeds up the final render.  
+
+**OpenGL viewport resolution** is an important parameter defining the final quality of the render. In the end, the final picture is rendered with this quality, but then stretched or shrunk to the BVV window size. You need to change this parameter in the separate plugin [[Volume Render Settings]] menu command and restart the BigTrace.  
