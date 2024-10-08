@@ -37,3 +37,26 @@ For extra options of the render output, see the _Settings_ below.
 **Maximum frame render limit (s)** puts a cap on the maximum time spent rendering a single frame. For large datasets and when rendering in high resolution/pixel size outputs it can take some time for BVV to load the volumetric dataset from disk at the highest resolution possible. Especially when the RAM/GPU memories are full, since BVV uses caching, it can take some time to clear it and load a new time point, for example. But in many cases full loading is unnecessary and the frame picture already looks good. In these cases putting this limit speeds up the final render.  
 
 **OpenGL viewport resolution** is an important parameter defining the final quality of the render. In the end, the final picture is rendered with this quality, but then stretched or shrunk to the BVV window size. You need to change this parameter in the separate plugin [[Volume Render Settings]] menu command and restart the BigTrace.  
+
+## Uncoil Straighten Animation
+
+The 
+![uncoil](https://github.com/user-attachments/assets/0755236e-4a05-4a44-ae29-c4c2f0ce4a9a) button produces volumetric data of gradual uncoiling/straightening of a single curve-like ROI.   
+To use it, first, a _PoyLine_ or _LineTrace_ ROI must be selected.  
+The uncoil "animation" operation is sensitive to the direction of the line (i.e. which end is start and which end is finish).  
+You can switch ends with a **`Y`** shortcut. Uncoiling happens from the "finish" end to the "start".   
+The following dialog should appear:   
+![Clipboard-1](https://github.com/user-attachments/assets/546ab21b-3c10-463a-b60c-d2f7e33ca4c1)  
+
+**Straighten/Uncoil Task** defines, if you want just generate intermediate ROIs as a test. Or perform full volume-timeseries generation, which is usually time-consuming.  
+
+**Total number of frames** defines how many intermediate ROIs/volumes will be constructed. The first would be the original ROI/volume, the last would be a straight line.   
+
+**Specify final orientation vector?** Once selected, it allows the definition of the final 3D direction/orientation of the straight line in the final frame.   
+
+**Use modified straight volume?** Sometimes to generate an animation you do not want to use the original straightened volume, but maybe clean it up a bit. This option allows you to load TIF that was [straightened](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) using _the same ROI_. The straighten command should save the output with the curve oriented along X axis.  
+
+Here is an example of animation volume generation, then loading it again to BigTrace and rendering using the keyframe animation.   
+
+![ezgif-1-7736fc95f0](https://github.com/user-attachments/assets/9142ce0b-ffdf-4203-bf76-aa644b4970c3)
+
