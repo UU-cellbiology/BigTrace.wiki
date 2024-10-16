@@ -1,3 +1,8 @@
+## 0.5.1 (work in progress)
+
+- added an option to choose background color;
+
+
 ## 0.5.0
 
 Major update, imglib2-mesh, anti-aliasing and animation
