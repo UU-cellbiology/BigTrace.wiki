@@ -1,9 +1,10 @@
 ## 0.5.1 (work in progress)
 
-- added an option to choose background color;
+- added an option to choose a background color;
 - option to color-code all ROIs from a group using user-supplied LUT;
 - in Max Intensity render use alpha instead of color (bvv-playground 0.2.7 bump);
 - use bigdataviewer-image-loaders-0.8.6;
+- CrossSection ROI render shader fixed.
 
 
 ## 0.5.0
