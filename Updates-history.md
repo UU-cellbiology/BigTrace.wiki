@@ -1,8 +1,8 @@
 ## 0.5.1 (work in progress)
 
+- updated to bvv-playground 0.3.0, jide-oss 3.7.15 and flatlaf jide oss 3.5;
 - added an option to choose a background color;
 - option to color-code all ROIs from a group using user-supplied LUT;
-- in Max Intensity render use alpha instead of color (bvv-playground 0.2.7 bump);
 - use bigdataviewer-image-loaders-0.8.6;
 - CrossSection ROI render shader fixed.
 
