@@ -1,5 +1,6 @@
 ## 0.5.1 (work in progress)
 
+- added "cancel/stop" button for one-click tracing;
 - updated to bvv-playground 0.3.3, jide-oss 3.7.15 and flatlaf jide oss 3.0;
 - added an option to choose a background color;
 - option to color-code all ROIs from a group using user-supplied LUT;
