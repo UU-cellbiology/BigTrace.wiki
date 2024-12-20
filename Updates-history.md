@@ -4,7 +4,8 @@
 - updated to bvv-playground 0.3.3, jide-oss 3.7.15 and flatlaf jide oss 3.0;
 - added an option to choose a background color;
 - option to color-code all ROIs from a group using user-supplied LUT;
-- CrossSection ROI render shader fixed.
+- CrossSection ROI render shader fixed;
+- improved detection of Zeiss LLS7 datasets.
 
 
 ## 0.5.0
