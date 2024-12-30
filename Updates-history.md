@@ -1,3 +1,7 @@
+## 0.5.2
+
+- fixed group coloring if a group has one ROI;
+
 ## 0.5.1
 
 - added export of interpolated traces to CSV and SWC (tested, compatible with [SNT](https://imagej.net/plugins/snt/));
