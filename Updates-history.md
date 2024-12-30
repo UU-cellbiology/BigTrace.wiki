@@ -1,6 +1,5 @@
 ## 0.5.2 (in development)
 
-- fixed group coloring if a group has one ROI;
 
 ## 0.5.1
 
