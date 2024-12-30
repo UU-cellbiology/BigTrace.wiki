@@ -33,7 +33,7 @@ End of BigTrace ROIs
 ```
 The header contains **voxel's/time scale** information and corresponding **units**.  
 
-Upon loading the ROIs file it will be applied to the current dataset (see [[Panel View Crop]]) panel). 
+Upon loading the ROIs file it will be applied to the current dataset (see [[Panel View Clip]]) panel). 
 
 Each ROI record starts with a header information about its appearance, type, and corresponding time point:
 ```
