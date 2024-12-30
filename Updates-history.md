@@ -2,6 +2,7 @@
 
 - added export of interpolated traces to CSV and SWC (tested, compatible with [SNT](https://imagej.net/plugins/snt/));
 - added "save/load" view buttons, saving current BT settings and sources view properties;
+- added Intensity and Roi Interpolation settings to the ROI file;
 - added "cancel/stop" button for one-click tracing;
 - updated to bvv-playground 0.3.3, jide-oss 3.7.15 and flatlaf jide oss 3.0;
 - added an option to choose a background color;
