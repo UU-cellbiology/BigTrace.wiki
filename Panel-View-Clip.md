@@ -1,11 +1,15 @@
 The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/icons/cube_icon.png) icon specifies volumetric dataset internal and rendering parameters:
 
-![View Clip panel](https://github.com/ekatrukha/BigTrace/assets/779131/d623d044-11d4-4f92-a5f9-a04a05fde825)
+![Panel_view](https://github.com/user-attachments/assets/497e33e2-7a67-408d-8f1e-ccb486d6b349)
+
 
 ## View
 
 In this sub panel you can toggle:
-* show the origin of coordinates ![origin of coordinates icon](https://katpyxa.info/software/BigTrace/icons/orig.png), where each axis is colored according to the icon (X red, Y green, Z blue). Right-handed system is used.
+* show the origin of coordinates ![origin of coordinates icon](https://katpyxa.info/software/BigTrace/icons/orig.png), where each axis is colored according to the icon (X red, Y green, Z blue). A right-handed system is used.
+* save 
+![save](https://github.com/user-attachments/assets/590e5a90-1736-4f80-bd60-32a98827566a) and load 
+![load](https://github.com/user-attachments/assets/4b50e664-3b1c-4433-9d77-3bfcd4fc130a) current view, displayed brightness/color LUT and general BigTrace settings.
 * render a box ![box volume icon](https://katpyxa.info/software/BigTrace/icons/boxvolume.png) around the original volume;
 * interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#view-clip-panel-settings).
 
@@ -54,7 +58,9 @@ The clipping can be reset to the full volume using shortcut **`X`**.
 ## View Clip panel settings
 This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
-![view clip settings](https://github.com/ekatrukha/BigTrace/assets/779131/fe8cf044-6ebf-4598-a2c9-bf902f3903e7)
+![View_settings](https://github.com/user-attachments/assets/3c872872-7623-4aa0-82f4-3acbdb8e697d)
+
+**Background color** option allows you to change the canvas background color. White can be handy for poster presentations.  
 
 **Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
   
@@ -71,6 +77,7 @@ This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigT
 ### Perspective
 
 **Camera position** and **Near/far clipping plane positions** parameters define [viewing frustum](https://en.wikipedia.org/wiki/Viewing_frustum) of the [perspective projection](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) virtual camera. See the picture below to get an idea. “Camera distance” should always be larger than “clip distance near”:      
-![bvv_frustum](https://github.com/user-attachments/assets/5a288067-e6ef-42a4-8b47-5df341646ded)
+![bvv_frustum-1](https://github.com/user-attachments/assets/322fe23f-5dba-4fd6-a8f1-6210ab9b6f0f)
+
 
 
