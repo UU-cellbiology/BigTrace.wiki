@@ -66,6 +66,7 @@ from the same time point can be present in the same group,
 and there are no checks/warnings about it.   
 The ROIs endpoints alignment procedure (see above) can be applied  
 to a user-specified group using **Align** button.  
+To color-code ROIs based on time, one can apply LUT using **Color** button.   
  
 Bounding boxes around traced ROIs or their straightened versions  
 can be exported to tif files using [Extract ROI Box](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#extract-roi-box) or [Straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) commands of [[Panel Measure]].  
