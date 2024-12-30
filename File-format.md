@@ -17,7 +17,7 @@ End of BigTrace Groups
 ```
 Followed by a header and **ROIs** information:
 ```
-BigTrace_ROIs	version	0.0.5
+BigTrace_ROIs	version	0.5.1
 ImageUnits	micron
 ImageVoxelWidth  0.1326897526490514
 ImageVoxelHeight 0.1326897526490514
