@@ -66,10 +66,11 @@ This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigT
   
 **Zoom box volume size (px):** is the length of a cube box (in pixels) around the voxel with maximum intensity used to "focus" the view upon "zoom-in click".   
 
-**Zoom box screen fraction (0-1):** parameter defines how much of the canvas window width (or height, whatever is limiting) is going to be occupied by the final zoom box render at the end of zoom-in. This parameter also affects the final screen fraction of "zooming-in" on ROIs, when double clicked in the ROI list of [[Panel Tracing]].
+**Zoom box screen fraction (0-1):** parameter defines how much of the canvas window width (or height, whatever is limiting) is going to be occupied by the final zoom box render at the end of zoom-in. This parameter also affects the final screen fraction of "zooming-in" on ROIs, when double-clicked in the ROI list of [[Panel Tracing]].
 
 ### Perspective
 
-**Camera position** and **Near/far clipping plane positions**. These parameters define how the perspective projection of the volume is built. You can read more about it at [learnopengl](https://learnopengl.com/Getting-started/Coordinate-Systems), but here is an illustration of the idea:   
-![perspective projection](https://katpyxa.info/software/BigTrace/panels/view/perspective_frustum.png)
+**Camera position** and **Near/far clipping plane positions** parameters define [viewing frustum](https://en.wikipedia.org/wiki/Viewing_frustum) of the [perspective projection](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection) virtual camera. See the picture below to get an idea. “Camera distance” should always be larger than “clip distance near”:      
+![bvv_frustum](https://github.com/user-attachments/assets/5a288067-e6ef-42a4-8b47-5df341646ded)
+
 
