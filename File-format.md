@@ -8,7 +8,7 @@ Most importantly, the coordinates of points and lines are stored in **"pixel/vox
 Here is a typical structure of ROI file.
 It starts with a block about **Groups**:
 ```
-BigTrace_groups	version	0.3.0		
+BigTrace_groups	version	0.5.1		
 GroupsNumber	2			
 BT_Group	1			
 Name	*undefined*
@@ -24,6 +24,10 @@ ImageVoxelHeight 0.1326897526490514
 ImageVoxelDepth  0.3530060569122018
 TimeUnits	ms
 FrameInterval	100
+Intensity Interpolation 1
+ROI Shape Interpolation 0
+Rotation min frame type 0
+Smooth window 10
 ROIsNumber	3	
 BT_Roi	1	
 ....ROI parameters ....
