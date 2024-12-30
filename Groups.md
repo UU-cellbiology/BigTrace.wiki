@@ -14,7 +14,9 @@ The name of the group is included in measurement results.
 
 Visibility of all ROIs from a specific group can be toggled by ![visibility group icon](https://katpyxa.info/software/BigTrace/BigTrace_but_group_vis.png) icon of [[Panel Tracing]].
 
-The appearance of individual ROIs (even if they belong to a specific group) can be altered using  _Properties_ button at the [[Panel Tracing]] tab. However, editing group properties in Group Manager will reset the appearance of all ROIs from this group.
+The appearance of individual ROIs (even if they belong to a specific group) can be altered using  _Properties_ button at the [[Panel Tracing]] tab. However, editing group properties in Group Manager will reset the appearance of all ROIs from this group.  
+
+The button "**Color**" in the group manager can be used to assign LUT colors to ROIs. It can be useful if ROIs in the group come from [[Panel Tracking]], to color-code ROIs by time.
 
 We kept _**\*undefined\***_ group for cases when one of the groups is deleted.  
 At this point the plugin will offer a choice: either remove all ROIs of this group from the list or move them to the \*undefined\* group.
