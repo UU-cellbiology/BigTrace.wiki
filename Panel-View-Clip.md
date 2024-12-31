@@ -7,10 +7,10 @@ The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/ic
 
 In this sub panel you can toggle:
 * show the origin of coordinates ![origin of coordinates icon](https://katpyxa.info/software/BigTrace/icons/orig.png), where each axis is colored according to the icon (X red, Y green, Z blue). A right-handed system is used.
+* render a box ![box volume icon](https://katpyxa.info/software/BigTrace/icons/boxvolume.png) around the original volume;
 * save 
 ![save](https://github.com/user-attachments/assets/590e5a90-1736-4f80-bd60-32a98827566a) and load 
-![load](https://github.com/user-attachments/assets/4b50e664-3b1c-4433-9d77-3bfcd4fc130a) current view, displayed brightness/color LUT and general BigTrace settings.
-* render a box ![box volume icon](https://katpyxa.info/software/BigTrace/icons/boxvolume.png) around the original volume;
+![load](https://github.com/user-attachments/assets/4b50e664-3b1c-4433-9d77-3bfcd4fc130a) current view, including current displayed brightness/color/LUT for each channel/source and all current BigTrace settings.
 * interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#view-clip-panel-settings).
 
 ## Render
