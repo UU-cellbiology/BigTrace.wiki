@@ -49,7 +49,8 @@ and in the "_Surface_" mode, well, the surface is rendered:
 These settings are for visualization only, they do not affect ROI measurements.  
 To change the appearance of a batch of ROIs, a similar dialog of **[[Groups]]** can be used. 
 
-**Save/Load ROIs** buttons work with BigTrace ROIs [[File format]].
+**Save ROIs** button allows you to save ROIs either in BigTrace [[File format]] or export them to CSV or SWC.  
+**Load ROIs** button loads ROIs from Bigtrace format file.
 
 In the case of multi-channel images, only the intensity of the channel (source) selected in the **Active:** box will be used for [[Creating ROIs]].
 
