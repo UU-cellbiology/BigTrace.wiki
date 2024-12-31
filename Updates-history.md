@@ -3,7 +3,7 @@
 
 ## 0.5.1
 
-- added export of interpolated traces to CSV and SWC (tested, compatible with [SNT](https://imagej.net/plugins/snt/));
+- added export of interpolated traces to CSV and [SWC](https://swc-specification.readthedocs.io/en/latest/swc.html) (tested, compatible with [SNT](https://imagej.net/plugins/snt/));
 - added "save/load" view buttons, saving current BT settings and sources view properties;
 - added auto-detection of saved view file on startup;
 - added Intensity and Roi Interpolation settings to the ROI file;
