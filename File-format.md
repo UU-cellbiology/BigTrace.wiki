@@ -1,7 +1,29 @@
+Using **Save ROIs** button in the [[Panel Tracing]] offers options to save ROIs or **export** current interpolation shape.
+
+## Exporting ROIs 
+
+At this point, it is important to keep in mind, that BigTrace visualizes and measures ROIs using current [[ROI shape interpolation]] settings.  
+
+For the "outside" analysis and visualization, in most cases, you would need this interpolated shape.  
+To export ROIs coordinates using current settings, in the dialog of **Save ROIs** choose "_Export interpolated traces CSV_" option.  
+Exported csv has a first header line and comma-separated data below:  
+`ROI_Number	X_coord	Y_coord	Z_coord	Radius	ROI_Name	ROI_Type	ROI_Group	ROI_TimePoint`   
+`1	28.41847	20.00892	14.20923	0.50747	trace1239043678	LineTrace	*undefined*	0`   
+`1	28.41847	20.11145	...`   
+The coordinates and radius are provided **in the scaled units**, so make sure your pixel/[voxel size](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size) is correct.  
+This file format can be easily imported to Matlab or Python.  
+As an alternative, by switching [to file export](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#plot-profilecoalignment-output) in the [[Panel Measure]] and running [plot intensity profile](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#plot-intensity-profile) command,  
+you can get the same interpolated traces including measure intensity values along traces.  
+If you need "raw", non-interpolated traces, you can just select "Voxel" type of [[ROI shape interpolation]] before export.  
+
+If you traced some neurites, to export interpolated traces in [SWC](https://swc-specification.readthedocs.io/en/latest/swc.html) format (for using it in [SNT](https://imagej.net/plugins/snt/), for example), choose "_Export neurite SWC_" option.   
+After the import, it is possible to categorize traces by type, fit thickness, etc in SNT later.   
+
+## Saving ROIs in BigTrace format
+
+This format includes raw traces and internal BigTrace information.  
 For now, ROIs and Groups are saved in a regular text-based CSV format.   
 Hopefully, it is organized in a self-explanatory manner.   
-Not sure if it is the most optimal way. As the plugin develops, maybe it will change.   
-We are willing (and planning) to write an "ROIs reader" function for Matlab/Python, if there would be a request. 
 
 Most importantly, the coordinates of points and lines are stored in **"pixel/voxel" units**, not in scaled units (micrometers, etc). So you need to know the voxel characteristics of the original dataset to convert it to "true" measurements.  
 
