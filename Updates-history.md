@@ -1,5 +1,6 @@
-## 0.5.2 (in development)
+## 0.5.2
 
+- updated to FIJI pom version 40.0.0;
 
 ## 0.5.1
 
