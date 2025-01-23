@@ -1,6 +1,7 @@
 ## 0.5.2
 
 - updated to FIJI pom version 40.0.0;
+- changed volume rotation to "3D Viewer" style, hopefully more user-friendly;
 
 ## 0.5.1
 
