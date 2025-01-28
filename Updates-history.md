@@ -1,3 +1,8 @@
+## 0.5.3 (in progress)
+
+- RangeSlider implementation independent on jide-oss (bvvpg version bump);
+- minor refactor to imglib v7 methods;
+
 ## 0.5.2
 
 - updated to FIJI pom version 40.0.0;
