@@ -1,6 +1,7 @@
-## 0.5.3 (in progress)
+## 0.6.0 (in progress)
 
-- RangeSlider implementation independent on jide-oss (bvvpg version bump);
+- switched to bvv-playground 0.4.0, imglib-mesh 1.1.0, bdv-imgloaders 0.9.0;
+- RangeSlider implementation independent from jide-oss (bvvpg version bump);
 - minor refactor to imglib v7 methods;
 
 ## 0.5.2
