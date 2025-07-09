@@ -1,6 +1,7 @@
-## 0.6.0 (in progress)
+## 0.6.0
 
-- switched to bvv-playground 0.4.0, imglib-mesh 1.1.0, bdv-imgloaders 0.9.0;
+- fixed loading of Imaris multi-res, reported [here](https://forum.image.sc/t/bdv-imaris-files/90715/7);
+- switched to bvv-playground 0.4.0, imglib-mesh 1.1.0 (in pom), bdv-imgloaders 0.10.0;
 - RangeSlider implementation independent from jide-oss (bvvpg version bump);
 - minor refactor to imglib v7 methods;
 
