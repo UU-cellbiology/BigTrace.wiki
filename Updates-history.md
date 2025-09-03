@@ -4,6 +4,7 @@
 - fixed Zeiss LLS clipping and added extra detection;
 - changed the way spline interpolation works, now it falls to linear interpolation if there are only two points;
 - changed how spline arclength reparametrization works, this is a potentially breaking change;
+- ROI names in case of time-lapse data now have a timepoint prefix (partially addressing [#15](https://github.com/ekatrukha/BigTrace/issues/15);
 
 ## 0.6.0
 
