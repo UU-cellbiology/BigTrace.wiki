@@ -1,10 +1,11 @@
 ## 0.7.0 (coming soon)    
 
 - added full auto-tracing mode (thanks to Aafke Gros [aafkegros](https://github.com/aafkegros) contribution);
+- added "full screen" button and possibility to start in full screen mode;
 - fixed Zeiss LLS clipping and added extra detection;
 - changed the way spline interpolation works, now it falls to linear interpolation if there are only two points;
 - changed how spline arclength reparametrization works, this is a potentially breaking change;
-- ROI names in case of time-lapse data now have a timepoint prefix (partially addressing [#15](https://github.com/ekatrukha/BigTrace/issues/15);
+- ROI names in case of time-lapse data now have a timepoint prefix (partially addressing [#15](https://github.com/ekatrukha/BigTrace/issues/15) );
 
 ## 0.6.0
 
