@@ -2,6 +2,7 @@
 
 - added full auto-tracing mode (thanks to Aafke Gros [aafkegros](https://github.com/aafkegros) contribution);
 - added "full screen" button and possibility to start in full screen mode;
+- added macro function for saving ROIs;
 - fixed Zeiss LLS clipping and added extra detection;
 - changed the way spline interpolation works, now it falls to linear interpolation if there are only two points;
 - changed how spline arclength reparametrization works, this is a potentially breaking change;
