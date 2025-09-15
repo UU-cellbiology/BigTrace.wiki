@@ -1,5 +1,7 @@
 ## 0.7.0 (coming soon)    
 
+Major update, full auto trace, new macro function, memory leak fix.
+
 - added full auto-tracing mode (thanks to Aafke Gros [aafkegros](https://github.com/aafkegros) contribution);
 - added "full screen" button and possibility to start in full screen mode;
 - added macro function for saving ROIs;
