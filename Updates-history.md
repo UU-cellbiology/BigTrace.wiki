@@ -4,6 +4,7 @@
 - added "full screen" button and possibility to start in full screen mode;
 - added macro function for saving ROIs;
 - added macro functions to set parameters and run full auto trace;
+- fixed GPU memory leaks for tracebox, clipbox, and LineTrace ROIs;
 - fixed macro logic and optional parameters;
 - fixed Zeiss LLS clipping and added extra detection;
 - changed the way spline interpolation works, now it falls to linear interpolation if there are only two points;
