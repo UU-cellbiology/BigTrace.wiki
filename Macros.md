@@ -11,11 +11,17 @@ The description of available commands is shown below.
 If you want new ones to be implemented or tweak existing ones, please reach out. 
 
 ### Ext.btLoadROIs (String sFile, String sMode)
-Takes two string arguments as an input:   
+Takes two string arguments as input:   
 `Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean");`   
-The first parameter is full path to [ROIs csv file](https://github.com/ekatrukha/BigTrace/wiki/File-format). 
+The first parameter is the full path to [ROIs csv file](https://github.com/ekatrukha/BigTrace/wiki/File-format). 
 The second parameter can be "Clean", i.e. delete all ROIs and load new ones from the file.  
 Or it can be "Append", so the newly loaded ROIs will be added to existing ones. 
+
+### Ext.btSaveROIs (String sFile, String sMode)
+Takes two string arguments as input, for example:   
+`Ext.btSaveROIs("C:/path_to/Rois_btrois.csv","CSV");`   
+The first parameter is the full path + filename for saving. 
+The second (optional) parameter can be "BigTrace", "CSV" or "SWC". 
 
 ### Ext.btStraighten (Integer nAxis, String sOutputFolder, String sShape)
 This command runs [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function on all visible ROIs in the list.   
