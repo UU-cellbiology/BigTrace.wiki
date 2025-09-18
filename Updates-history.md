@@ -3,12 +3,14 @@
 Major update, full auto trace, new macro function, memory leak fix.
 
 - added full auto-tracing mode (thanks to Aafke Gros [aafkegros](https://github.com/aafkegros) contribution);
+- added a possibility to apply the existing ROIs volume mask during one-click tracing;
+- added a possibility to apply the existing ROIs volume mask during curve tracking (still experimental);
+- added an option to set ROI thickness depending on the tracing parameters;
 - added macro function for saving ROIs;
 - added macro functions to set parameters and run full auto trace;
 - fixed macro logic and optional parameters;
 - added "full screen" button and possibility to start in full screen mode;
 - fixed GPU memory leaks for tracebox, clipbox, and LineTrace ROIs;
-- added an option to set ROI thickness depending on the tracing parameters;
 - fixed Zeiss LLS clipping and added extra detection;
 - changed the way spline interpolation works, now it falls to linear interpolation if there are only two points;
 - changed how spline arclength reparametrization works, this is a potentially breaking change;
