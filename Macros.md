@@ -10,18 +10,27 @@ To start, you always need to run BigTrace on some image file and then call the f
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
 
-### Ext.btLoadROIs (String sFile, String sMode)
-Takes two string arguments as input:   
-`Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean");`   
-The first parameter is the full path to [ROIs csv file](https://github.com/ekatrukha/BigTrace/wiki/File-format). 
-The second parameter can be "Clean", i.e. delete all ROIs and load new ones from the file.  
-Or it can be "Append", so the newly loaded ROIs will be added to existing ones. 
+## Settings
 
-### Ext.btSaveROIs (String sFile, String sMode)
-Takes two string arguments as input, for example:   
-`Ext.btSaveROIs("C:/path_to/Rois_btrois.csv","CSV");`   
-The first parameter is the full path + filename for saving.  
-The second (optional) parameter can be "BigTrace", "CSV", or "SWC". 
+### Ext.btShapeInterpolation (String sShapeInterpolation, Integer nSmoothWindow)  
+Specifies current [[ROI Shape Interpolation]].  
+The first string parameter should be either "Voxel", "Smooth" or "Spline".  
+The second integer parameter specifies the smoothing window.  
+
+### Ext.btIntensityInterpolation (String sIntInterpolation)   
+Sets current intensity interpolation.  
+A single string parameter with possible values of "Neighbor", "Linear", or "Lanczos".  
+
+### Ext.btSetActiveChannel (Integer nActiveChannel)  
+Specifies the channel used for tracing and measurements (channel numbering 
+starts from 1).
+
+### Ext.btSetTracingThickness (Double sigmaX, Double sigmaY, Double sigmaZ)  
+Specify the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).  
+
+
+
+## Commands
 
 ### Ext.btStraighten (Integer nAxis, String sOutputFolder, String sShape)
 This command runs [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function on all visible ROIs in the list.   
@@ -33,18 +42,25 @@ Note that the output depends on the Intensity Interpolation and [[ROI Shape Inte
 which can be specified by the two functions below.  
 The first string argument is the path to the folder for the output.  
 The second (optional) string argument specifies the shape of the extracted volume around the centerline,  
-it could be either "Square" (default) or "Round".  
+it could be either "Square" (default) or "Round". 
 
-### Ext.btShapeInterpolation (String sShapeInterpolation, Integer nSmoothWindow)  
-Specifies current [[ROI Shape Interpolation]].  
-The first string parameter should be either "Voxel", "Smooth" or "Spline".  
-The second integer parameter specifies the smoothing window.  
-
-### Ext.btIntensityInterpolation (String sIntInterpolation)   
-Sets current intensity interpolation.  
-A single string parameter with possible values of "Neighbor", "Linear", or "Lanczos".  
 
 ### Ext.btClose()
 Closes the current session of BigTrace (if there is one). 
+
+## ROIs IO
+
+### Ext.btLoadROIs (String sFile, String sMode)
+Takes two string arguments as input:   
+`Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean");`   
+The first parameter is the full path to [ROIs csv file](https://github.com/ekatrukha/BigTrace/wiki/File-format). 
+The second parameter can be "Clean", i.e. delete all ROIs and load new ones from the file.  
+Or it can be "Append", so the newly loaded ROIs will be added to existing ones. 
+
+### Ext.btSaveROIs (String sFile, String sMode)
+Takes two string arguments as input, for example:   
+`Ext.btSaveROIs("C:/path_to/Rois_btrois.csv","CSV");`   
+The first parameter is the full path + filename for saving.  
+The second (optional) parameter can be "BigTrace" (default), "CSV", or "SWC".  
 
 
