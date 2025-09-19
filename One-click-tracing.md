@@ -14,17 +14,7 @@ If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrac
 
 To show the parameters dialog, **double-click** on the ![one-click tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icon. 
 
-### Tracing
-
-Settings at this tab define parameters for **both** **[[Semi auto tracing]]** and **[[One-click tracing]]** modes.
-
-**Curve thickness along axes** parameters specify the approximate thickness of curves of interest in each dimension (in pixels!). A good estimate for these values can be made by plotting the intensity profile perpendicular to a curve in each dimension and fitting it with the Gaussian function. SD of this Gaussian is the value that is needed.   
-Basically, it is an SD of Gaussian Derivative convolution filters for each dimension used to calculate the Hessian matrix.   
-Alternatively, one can look at the rendered [TraceBox](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing) volume, if the curves are too dotty, these values can be increased. 
-
-**Trace only cropped volume** checkbox decides, in case of crop applied to a dataset, whether the tracing will continue outside the cropped volume. 
-
-### One click trace
+The first tab shows common [[General tracing parameters]]. The second is specific to the one-click tracing mode.
 
 **Intermediate vertex placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
 
