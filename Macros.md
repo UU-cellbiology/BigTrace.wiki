@@ -26,8 +26,15 @@ Specifies the channel used for tracing and measurements (channel numbering
 starts from 1).
 
 ### Ext.btSetTracingThickness (Double sigmaX, Double sigmaY, Double sigmaZ)  
-Specify the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).  
+Sets the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).   
+Those are the values set for [[General tracing parameters]]. 
 
+### Ext.btSetTracingROI ("Boolean" String bEnable, Double dCoeff, String sMethod)
+Sets the diameter of ROIs created by semi-, one-click and full-auto tracing routines  
+using values of "tracing thickness". Basically, the same as in [[General tracing parameters]] panel (see for more details).    
+The `bEnable` string can have values "true" and "false", activating this feature.  
+`dCoeff` variable specifies a multiplication factor used to calculate the diameter  
+using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness (see above).   
 
 
 ## Commands
