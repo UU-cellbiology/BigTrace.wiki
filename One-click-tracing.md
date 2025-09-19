@@ -22,4 +22,4 @@ The first tab shows common [[General tracing parameters]]. The second is specifi
 Decrease it if the trace ends earlier than you expect, and increase it if it is too long.  
 In more detail, it is a minimum of a cosine of the angle between the curve's calculated direction in two neighboring voxels. 
  
-**Use intensity threshold** adds an extra constraint to the tracing, i.e., it cannot pass through voxels below the **Minimum intensity** value, specified by a user. This option can be helpful in case of "overtracing". 
+**Use intensity threshold** adds an extra constraint to stop the tracing, i.e., it cannot pass through voxels below the **Minimum intensity** value, specified by a user. This option can be helpful in case of "overtracing". 
