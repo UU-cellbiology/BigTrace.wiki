@@ -1,6 +1,6 @@
 The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/icons/cube_icon.png) icon specifies volumetric dataset internal and rendering parameters:
 
-![Panel_view](https://github.com/user-attachments/assets/497e33e2-7a67-408d-8f1e-ccb486d6b349)
+<img width="451" height="659" alt="ViewPanel" src="https://github.com/user-attachments/assets/2d342305-3e04-4f77-8f0d-565e1b2d9358" />
 
 
 ## View
@@ -11,6 +11,7 @@ In this sub panel you can toggle:
 * save 
 ![save](https://github.com/user-attachments/assets/590e5a90-1736-4f80-bd60-32a98827566a) and load 
 ![load](https://github.com/user-attachments/assets/4b50e664-3b1c-4433-9d77-3bfcd4fc130a) current view, including current displayed brightness/color/LUT for each channel/source and all current BigTrace settings.
+* switch to fullscreen mode ![fullscreen](https://github.com/user-attachments/assets/666ffe4a-c2a1-438e-a97a-f4daa2367335)
 * interface and render settings dialog ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png), described in detail [below](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#view-clip-panel-settings).
 
 ## Render
@@ -58,9 +59,12 @@ The clipping can be reset to the full volume using shortcut **`X`**.
 ## View Clip panel settings
 This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
-![View_settings](https://github.com/user-attachments/assets/3c872872-7623-4aa0-82f4-3acbdb8e697d)
+<img width="447" height="578" alt="view_panel_settings" src="https://github.com/user-attachments/assets/37f6d695-9cba-4e38-8e43-406696baaad8" />
+
 
 **Background color** option allows you to change the canvas background color. White can be handy for poster presentations.  
+
+**Start in fullscreen mode** option allows you to save one button click on startup, if you prefer fullscreen mode.  
 
 **Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
   
