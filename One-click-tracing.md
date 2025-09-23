@@ -36,7 +36,7 @@ the saliency and vector direction maps are calculated.
 What are these? First, for each voxel of the box, we calculate 
 [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix) of second derivatives.   
 We do this by convolving with the second [derivative of the Gaussian](https://staff.fnwi.uva.nl/r.vandenboomgaard/ComputerVision/LectureNotes/IP/LocalStructure/GaussianDerivatives.html) in each dimension,  
-specified by [[General tracing parameters]].  
+where Gaussian SD's are specified by [[General tracing parameters]].  
 Then, for each voxel/matrix we calculate [eigenvalues and eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors), 3 for each dimension.   
 After that, we inspect eigenvalues. We will use them to fill the saliency map.  
 If the two largest (by absolute value) eigenvalues are negative,  
