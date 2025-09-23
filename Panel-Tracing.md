@@ -1,6 +1,7 @@
 The panel under the ![tracing icon](https://katpyxa.info/software/BigTrace/icons/node.png) icon shows ROI creation/grouping options:  
 
-![tracing panel](https://katpyxa.info/software/BigTrace/BigTrace_tracing_tab_0.3.2.png)
+<img width="466" height="667" alt="Panel_Tracing" src="https://github.com/user-attachments/assets/26a5e160-cfc4-45df-93d6-d359e6cd20fb" />
+
 
 ## Tracing type
 
@@ -11,7 +12,9 @@ For the description of ROI interface please refer to **[[Creating ROIs]]** page.
   
 A general ROI render settings can be configured in [settings](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#tracing) ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png). 
 
-Dialogs showing [[semi-auto tracing]] and [[one-click tracing]] parameters can be opened by **double-clicking** on the corresponding ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) and ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icons.
+Dialogs showing [[semi-auto tracing]] and [[one-click tracing]] parameters can be opened by **double-clicking** on the corresponding ![button semi-auto](https://katpyxa.info/software/BigTrace/BigTrace_but_semiauto.png) and ![button one-click](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icons.  
+
+[[Full auto tracing]] icon ![full auto trace icon](https://github.com/user-attachments/assets/cbc64ae8-1564-45c3-b9a3-11d444749452) configures setting and runs fully automatic tracing.  
 
 There is a possibility to [import ROIs](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#importing-rois) from external data using ![import button](https://katpyxa.info/software/BigTrace/icons/import_ROIs.png) button.
 
