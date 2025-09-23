@@ -16,10 +16,12 @@ To show the parameters dialog, **double-click** on the ![one-click tracing mode 
 
 The first tab shows common [[General tracing parameters]]. The second is specific to the one-click tracing mode.
 
-**Intermediate vertex placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
-
 **Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves.  
 Decrease it if the trace ends earlier than you expect, and increase it if it is too long.  
 In more detail, it is a minimum of a cosine of the angle between the curve's calculated direction in two neighboring voxels. 
- 
+
 **Use intensity threshold** adds an extra constraint to stop the tracing, i.e., it cannot pass through voxels below the **Minimum intensity** value, specified by a user. This option can be helpful in case of "overtracing". 
+
+**Ref points placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
+
+**Avoid (mask) existing ROIs** option will stop the current one-click tracing, if it enters the volume of already existing ROIs. This option can be slow and memory-consuming (depending on your dataset size), it is still work in progress.  
