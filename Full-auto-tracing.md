@@ -17,7 +17,8 @@ Since it runs [[One-click tracing]], it depends on its settings, as well as on [
 
 In the case of timelapse data, it is possible to limit the number of analyzed frames.
 
-This is a recently added feature, so it is a bit experimental.   
+This is a recently added feature, so it is a bit experimental.  
+You may need to play with parameters to get useful results.    
 
 The memory size of the volumetric trace mask is proportional to the dataset volume (per timepoint),  
 so this mode could be very slow and memory-consuming when applied to large datasets.   
