@@ -1,4 +1,4 @@
-## 0.7.0 (coming soon)    
+## 0.7.0
 
 Major update, full auto trace, new macro function, memory leak fix.
 
