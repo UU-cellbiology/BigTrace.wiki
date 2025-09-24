@@ -26,6 +26,7 @@ The plugin is [scriptable](https://github.com/ekatrukha/BigTrace/wiki/Macros) us
    * [**Animation**](https://github.com/ekatrukha/BigTrace/wiki/Panel-Animation) 
 * **[[Semi-auto tracing]]**
 * **[[One click tracing]]**
+* **[[Full Auto tracing]]**
 * **[[ROI shape interpolation]]**
 * **[[File format]]**
 * **[[Main shortcuts]]** 
