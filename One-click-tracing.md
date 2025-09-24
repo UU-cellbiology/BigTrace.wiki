@@ -67,7 +67,9 @@ it gives us a possible local curve direction.
 
 Now that we have a saliency map (with zeros marking "non-curve" space)   
 and vector map, we inspect the direction of this tangent vector at the initial point (voxel).  
-We want to find the next curve's voxel among all 26 neighbors.  
+In principle, a tangent vector and its negative value (reverse)  
+both lie along the curve. We start with any of them.     
+We want to find the next curve's voxel among all 26 neighbors of the current voxel.  
 For that, we inspect only neighbors that are "aligned" with the tangent vector.  
 All possible combinations of vector and neighbor inspection can be 
 generalized into three cases  
@@ -78,12 +80,23 @@ The tangent vector is in orange, and all the neighbor voxels being inspected are
 The plugin cycles through the "neighbors" candidates and looks for the voxel with maximum saliency.  
 * If the absolute dot product between the inspected neighbor tangent vector  
 and the initial one is less than **Constrain directionality** value,  
-this candidate neighbor is skipped. I.e., the cosine of the angle between vectors is too small,  
-the vectors are not aligned enough.    
+this candidate neighbor is skipped (saliency = 0).   
+I.e., the cosine of the angle between vectors is too small, the vectors are not aligned enough.    
 * If **Use intensity threshold** is activated and the voxel's intensity   
 is below **Minimum intensity**, the neighbor is skipped.   
-* If **Avoid (mask) existing ROIs** is on (always for [[Full auto tracing]] and the voxel is marked as already 
-traced in the mask, the neighbor is skipped.  
+* If **Avoid (mask) existing ROIs** is on (always the case in [[Full auto tracing]] mode)  
+and the voxel is marked as already traced in the mask, the neighbor is skipped.  
+
+If in the end the plugin finds a candidate neighbor with saliency above zero,   
+it is added to the curve as the next voxel, and the process is repeated.  
+
+If the final maximum saliency is equal to zero, the tracing stops.  
+ 
+The plugin returns to the very initial point and resumes another tracing   
+with the negative tangent vector (i.e., in the opposite curve direction).   
+
+
+ 
 
 
 
