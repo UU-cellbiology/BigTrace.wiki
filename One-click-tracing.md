@@ -28,22 +28,64 @@ In more detail, it is a minimum of a cosine of the angle between the curve's cal
 
 ## How does it work?
 
-After a click, a voxel with maximum intensity is located along the click line.  
-This is the first point of the trace (almost, see below).    
+After a click, a voxel with maximum intensity is located along the 3D click line.  
+This is the first point of the trace (with some modification, see below).    
+
 Then, in a small box around it (6*SD(xyz) defined by tracing),   
 the saliency and vector direction maps are calculated.   
 
 What are these? First, for each voxel of the box, we calculate 
 [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix) of second derivatives.   
-We do this by convolving with the second [derivative of the Gaussian](https://staff.fnwi.uva.nl/r.vandenboomgaard/ComputerVision/LectureNotes/IP/LocalStructure/GaussianDerivatives.html) in each dimension,  
+We do this by convolving volumetric data with the second [derivative of the Gaussian](https://staff.fnwi.uva.nl/r.vandenboomgaard/ComputerVision/LectureNotes/IP/LocalStructure/GaussianDerivatives.html) in each dimension,  
 where Gaussian SD's are specified by [[General tracing parameters]].  
+ 
 Then, for each voxel/matrix we calculate [eigenvalues and eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors), 3 for each dimension.   
 After that, we inspect eigenvalues. We will use them to fill the saliency map.  
+
+
 If the two largest (by absolute value) eigenvalues are negative,  
 the voxel's saliency becomes equal to their absolute sum.  
 In all other cases, the saliency map becomes zero.   
+
 Why is it so? Because eigenvalues characterize intensity change   
 in the vicinity of the voxel. Negative eigenvalue  
 means that intensity is "concave down" in the direction of the corresponding eigenvector.   
-So if one would sit in the middle of the volumetric curve
+So if one were to sit in the middle of the volumetric curve and inspect   
+how intensity changes in different directions, then the smallest change   
+would happen along the curve (the curve's tangent vector).   
+The largest changes will happen in the normal plane,   
+i.e. when you "step out of the curve", intensity drops.   
+
+This is reflected in the eigenvalues and corresponding eigenvectors.   
+Eigenvectors form an [orthogonal basis](https://en.wikipedia.org/wiki/Orthogonal_basis) (by definition),   
+and in the case of the curve point, the two largest eigenvalues (largest intensity drop)   
+correspond to the vectors forming a normal plane (perpendicular to the curve at that point).   
+While the eigenvector corresponding to the smallest eigenvalue will give us   
+tangent vector (the direction along the curve) at the point.   
+So this tangent vector is stored in the vector map (if saliency is non-zero),  
+it gives us a possible local curve direction.   
+
+Now that we have a saliency map (with zeros marking "non-curve" space)   
+and vector map, we inspect the direction of this tangent vector at the initial point (voxel).  
+We want to find the next curve's voxel among all 26 neighbors.  
+For that, we inspect only neighbors that are "aligned" with the tangent vector.  
+All possible combinations of vector and neighbor inspection can be 
+generalized into three cases  
+and are illustrated in this diagram:   
+<img width="647" height="238" alt="neighbor_pixels_small" src="https://github.com/user-attachments/assets/dfb34e78-b2d7-4760-ba71-1bebcf79aa99" />   
+The tangent vector is in orange, and all the neighbor voxels being inspected are shown in green.  
+
+The plugin cycles through the "neighbors" candidates and looks for the voxel with maximum saliency.  
+* If the absolute dot product between the inspected neighbor tangent vector  
+and the initial one is less than **Constrain directionality** value,  
+this candidate neighbor is skipped. I.e., the cosine of the angle between vectors is too small,  
+the vectors are not aligned enough.    
+* If **Use intensity threshold** is activated and the voxel's intensity   
+is below **Minimum intensity**, the neighbor is skipped.   
+* If **Avoid (mask) existing ROIs** is on (always for [[Full auto tracing]] and the voxel is marked as already 
+traced in the mask, the neighbor is skipped.  
+
+
+
+
 
