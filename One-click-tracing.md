@@ -1,12 +1,12 @@
 BigTrace has a one-click tracing mode ![one-click tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) that tries to find a curve based on one initial point.  
-In this mode, selecting a point on the canvas with the **`F`** shortcut initiates a tracing process first in one, and then the other direction:  
+In this mode, selecting a point on the canvas with the **`F`** shortcut initiates a tracing process first in one direction, and then the other:  
 
 ![final_one_click](https://github.com/ekatrukha/BigTrace/assets/779131/777281ce-dd23-4bf4-80a6-9ddfab12fb0b)
 
-Until the tracing is finished, the ROI manager is locked, but dataset navigation and zoom in/out shortcuts (**`D`** and **`C`**) are still available. The 'one-click' tracing button icon changes to the stop icon and the button can be clicked to interrupt the tracing process. A small box is displayed around the active end to highlight the process.   
+Until the tracing is finished, the ROI manager is locked, but dataset navigation and zoom in/out shortcuts (**`D`** and **`C`**) are still available. The 'one-click' tracing button icon changes to the stop icon, and the button can be clicked to interrupt the tracing process. A small box is displayed around the active end to highlight the process.   
 
 As a result, it adds a new [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI, that can be further edited/refined using **[[Semi-auto-tracing]]** mode.  
-Alternatively, when the ROI is selected, using shortcut **`R`** it is possible to add straight segments at the end of the curve (no tracing is performed). Or delete end segments using shortcut **`G`**.   
+Alternatively, when the ROI is selected, using shortcut **`R`**, it is possible to add straight segments at the end of the curve (no tracing is performed). Or delete end segments using shortcut **`G`**.   
 
 If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) ROI is edited and selected, at any moment one can continue tracing from one end using the same shortcut **`F`**.
 
@@ -27,6 +27,12 @@ In more detail, it is a minimum of a cosine of the angle between the curve's cal
 **Avoid (mask) existing ROIs** option will stop the current one-click tracing, if it enters the volume of already existing ROIs. This option can be slow and memory-consuming (depending on your dataset size), it is still work in progress.  
 
 ## How does it work?
+
+For a detailed "academic style" description (+ concepts introduction), please follow Chapter 4.3   
+of Carsten Steger dissertation ["Unbiased Extraction of Curvilinear Structures from 2D and 3D Images"](https://mv.in.tum.de/_media/members/steger/publications/1998/diss-1998-steger.pdf).   
+
+The implemented algorithm was simplified and optimized compared to the original.  
+Here is a brief conceptual description.
 
 After a click, a voxel with maximum intensity is located along the 3D click line.  
 This is the first point of the trace (with some modification, see below).    
@@ -92,13 +98,17 @@ it is added to the curve as the next voxel, and the process is repeated.
 
 If the final maximum saliency is equal to zero, the tracing stops.  
  
-The plugin returns to the very initial point and resumes another tracing   
-with the negative tangent vector (i.e., in the opposite curve direction).   
+The plugin returns to the very starting point and resumes another tracing   
+with the negative tangent vector (i.e., in the opposite curve direction).  
 
+Some technical details: after finding the initial maximum intensity voxel   
+along the mouse click 3D line, the box with saliency is calculated around it   
+and the voxel with maximum saliency (no matter the vector) is selected   
+as the true starting point of the curve.  The "map box" is calculated again   
+around this voxel.    
 
- 
-
-
-
-
+The calculation of maps is computationally heavy, so the box "slides along"    
+the tracing curve. The box dimensions, as mentioned above, are 6*SD(xyz),   
+so if the tracing goes outside of the "internal box" of 4*SD(xyz),   
+the new map box centered around the current curve voxel is calculated, and so on. 
 
