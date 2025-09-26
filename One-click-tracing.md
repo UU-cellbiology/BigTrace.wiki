@@ -34,7 +34,7 @@ of Carsten Steger dissertation ["Unbiased Extraction of Curvilinear Structures f
 The implemented algorithm was simplified and optimized compared to the original.  
 Here is a brief conceptual description.
 
-After a click, a voxel with maximum intensity is located along the 3D click line.  
+After a click, a voxel with maximum intensity is located along the [3D click ray line](https://napari.org/dev/guides/3D_interactivity.html#in-3d-mode-clicks-are-lines).  
 This is the first point of the trace (with some modification, see below).    
 
 Then, in a small box around it (6*SD(xyz) defined by tracing),   
