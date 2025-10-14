@@ -1,6 +1,6 @@
 To use this plugin you would need to install the latest version of [Fiji](http://fiji.sc/) on your computer first (and update it).
 
-**The recommended** way to install the plugin in FIJI is to enable update site (https://sites.imagej.net/Ekatrukha/):
+**The recommended** way to install the plugin in FIJI is to enable the update site (https://sites.imagej.net/Ekatrukha/):
 
 * go to Help -> Update and press "Manage update sites" button
 * press "Add update site" button and put the following link there https://sites.imagej.net/Ekatrukha/
