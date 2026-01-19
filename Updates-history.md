@@ -1,3 +1,8 @@
+## 0.7.1 (coming soon)
+
+- support 32-bit images without conversion to 16-bit;
+- bump scijava pom to 42.0.0 and bvv-playground to 0.5.2;
+
 ## 0.7.0
 
 Major update, full auto trace, new macro function, memory leak fix.
