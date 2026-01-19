@@ -1,5 +1,6 @@
 ## 0.7.1 (coming soon)
 
+- option to lazy load tif files (activated by default);
 - support 32-bit images without conversion to 16-bit (the range changed);
 - bump scijava pom to 42.0.0 and bvv-playground to 0.5.2;
 
