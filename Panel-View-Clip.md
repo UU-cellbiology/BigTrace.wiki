@@ -59,12 +59,15 @@ The clipping can be reset to the full volume using shortcut **`X`**.
 ## View Clip panel settings
 This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
 
-<img width="447" height="578" alt="view_panel_settings" src="https://github.com/user-attachments/assets/37f6d695-9cba-4e38-8e43-406696baaad8" />
+<img width="330" height="442" alt="settings" src="https://github.com/user-attachments/assets/49d44bc9-b5d3-4883-8386-e285e2d30a54" />
+
 
 
 **Background color** option allows you to change the canvas background color. White can be handy for poster presentations.  
 
 **Start in fullscreen mode** option allows you to save one button click on startup, if you prefer fullscreen mode.  
+
+**Lazy load TIFF files** does not load all TIFF files at once into memory, but does so on demand. Helps to work with large files.     
 
 **Snap area size on click (screen px)** specifies an area where the maximum intensity voxel will be found upon clicking on the canvas. It is used in zoom/ROI point specification. The smaller area allows a more precise/narrow search of the voxel around the clicked location.   
   
