@@ -4,6 +4,7 @@
 - support 32-bit images without conversion to 16-bit (the range changed);
 - allow simultaneous multiple BigTrace instances without interfering with each other;
 - bump scijava pom to 42.0.0 and bvv-playground to 0.5.2;
+- min intensity parameter in [auto trace](https://github.com/UU-cellbiology/BigTrace/wiki/Full-auto-tracing) is `double` now instead of `int`.
 
 ## 0.7.0
 
