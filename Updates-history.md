@@ -1,5 +1,6 @@
 ## 0.8.0 (coming soon)
 
+- added different lighting modes for the volumetric rendering mode;
 - option to lazy load tif files (activated by default);
 - support 32-bit images without conversion to 16-bit (the range changed, so this release is breaking);
 - allow simultaneous multiple BigTrace instances without interfering with each other;
