@@ -1,10 +1,12 @@
 ## 0.8.0 (coming soon)
 
 - option to lazy load tif files (activated by default);
-- support 32-bit images without conversion to 16-bit (the range changed);
+- support 32-bit images without conversion to 16-bit (the range changed, so this release is breaking);
 - allow simultaneous multiple BigTrace instances without interfering with each other;
 - bump scijava pom to 42.0.0 and bvv-playground to 0.5.2;
-- min intensity parameter in [auto trace](https://github.com/UU-cellbiology/BigTrace/wiki/Full-auto-tracing) is `double` now instead of `int`.
+- min intensity parameter in [auto trace](https://github.com/UU-cellbiology/BigTrace/wiki/Full-auto-tracing) is `double` now instead of `int`;
+- add "trace only current timepoint" option for the full auto trace settings dialog;
+- fixed folder chooser dialog issue on Mac (in animation settings);
 
 ## 0.7.0
 
