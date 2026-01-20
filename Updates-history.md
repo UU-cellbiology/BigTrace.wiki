@@ -7,6 +7,7 @@
 - bump scijava pom to 42.0.0 and bvv-playground to 0.5.2;
 - min intensity parameter in [auto trace](https://github.com/UU-cellbiology/BigTrace/wiki/Full-auto-tracing) is `double` now instead of `int`;
 - add "trace only current timepoint" option for the full auto trace settings dialog;
+- changed how affine transforms are interpolated for animation/UI (so no extra rotation now);
 - fixed folder chooser dialog issue on Mac (in animation settings);
 
 ## 0.7.0
