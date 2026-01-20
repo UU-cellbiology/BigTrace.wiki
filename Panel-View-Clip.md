@@ -1,6 +1,7 @@
 The panel under the ![view panel icon](https://katpyxa.info/software/BigTrace/icons/cube_icon.png) icon specifies volumetric dataset internal and rendering parameters:
 
-<img width="451" height="659" alt="ViewPanel" src="https://github.com/user-attachments/assets/2d342305-3e04-4f77-8f0d-565e1b2d9358" />
+<img width="456" height="654" alt="panel_view_clip" src="https://github.com/user-attachments/assets/4bbf94fc-6544-4113-ac08-0132fc13e594" />
+
 
 
 ## View
@@ -16,7 +17,7 @@ In this sub panel you can toggle:
 
 ## Render
 
-### Data
+### Data render
 
 This selection box defines the way the dataset is rendered.  
 One can choose between "_Max intensity_" projection and "_Volumetric_" rendering.  
@@ -29,6 +30,13 @@ Here is an example illustrating the difference of _Maximum intensity_ vs _Volume
 Each representation has its pros and cons, depending on the dataset.  
 Usually, the "_volumetric_" rendering can be tweaked to look better  
 using a separate opacity ("**α** range") slider in the [[Brightness and color (and opacity)]] dialog.
+
+### Volume light 
+
+For _volumetric_ rendering mode (only) you can select different simulated lighting modes.   
+From left to right, "plain", "shaded" and "shiny".   
+
+<img width="727" height="226" alt="lighting_types" src="https://github.com/user-attachments/assets/68196bf2-6dbb-4679-9d17-bf046a1599aa" />
 
 ### ROI Surface
 
