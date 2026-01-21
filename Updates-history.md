@@ -1,4 +1,4 @@
-## 0.8.0 (coming soon)
+## 0.8.0
 
 - option to lazy load tif files (activated by default);
 - support 32-bit images without conversion to 16-bit (the range changed, so this release is breaking);
