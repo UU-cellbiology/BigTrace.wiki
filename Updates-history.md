@@ -1,3 +1,7 @@
+## 0.8.1
+
+- changed `resources` folder names for icons and shaders to avoid conflicts with [BVB](https://github.com/UU-cellbiology/bigvolumebrowser);
+
 ## 0.8.0
 
 - option to lazy load tif files (activated by default);
