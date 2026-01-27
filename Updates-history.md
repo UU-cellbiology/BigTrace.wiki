@@ -1,3 +1,8 @@
+## 0.8.2
+
+- fixed (broken since `0.7.0`) macro commands concurrency lock;
+
+
 ## 0.8.1
 
 - changed `resources` folder names for icons and shaders to avoid conflicts with [BVB](https://github.com/UU-cellbiology/bigvolumebrowser);
