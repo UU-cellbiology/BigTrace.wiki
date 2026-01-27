@@ -1,6 +1,7 @@
 ## 0.8.2
 
 - fixed (broken since `0.7.0`) macro commands concurrency lock;
+- fixed "Edit" action/button for the key frame animation;
 
 
 ## 0.8.1
