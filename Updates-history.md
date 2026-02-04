@@ -1,3 +1,7 @@
+## 0.8.3
+
+- more corrections/bug fixes for the macro concurrency lock;
+
 ## 0.8.2
 
 - fixed (broken since `0.7.0`) macro commands concurrency lock;
