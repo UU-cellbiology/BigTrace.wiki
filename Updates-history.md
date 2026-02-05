@@ -1,6 +1,6 @@
 ## 0.8.3
 
-- more corrections/bug fixes for the macro concurrency lock;
+- more corrections/bug fixes to avoid the concurrency lock in macro mode;
 
 ## 0.8.2
 
