@@ -1,3 +1,8 @@
+## 0.8.4
+
+- re-wrote animation player to be based on `swing.Timer`, rather than async;
+- fixed animation rendering pause/screen update resize.
+
 ## 0.8.3
 
 - more corrections/bug fixes to avoid the concurrency lock in macro mode;
