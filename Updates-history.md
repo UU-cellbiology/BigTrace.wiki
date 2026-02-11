@@ -1,3 +1,7 @@
+## 0.8.5
+
+- fixed full auto trace call from macro blocking further commands;
+
 ## 0.8.4
 
 - re-wrote animation player to be based on `swing.Timer`, rather than async;
