@@ -1,6 +1,7 @@
 ## 0.8.5
 
 - fixed full auto trace call from macro blocking further commands;
+- tweaked path parameters to load via BioFormats;
 
 ## 0.8.4
 
