@@ -48,7 +48,7 @@ a voxel with intensity below `dMinIntensityThreshold`.
 
 ## Commands
 
-`btRunFullAutoTrace(Integer nMinIntensity, Integer nMinNumPoints, Integer nFirstFrame, Integer nLastFrame)`  
+`btRunFullAutoTrace(Double nMinIntensity, Integer nMinNumPoints, Integer nFirstFrame, Integer nLastFrame)`  
 > Launches [[Full auto tracing]] with provided parameters values:  
 `nMinIntensity` is the minimum intensity to start tracing curve;  
 `nMinNumPoints` specifies the minimum number of points in a curve;  
