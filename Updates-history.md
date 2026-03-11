@@ -1,3 +1,7 @@
+## 0.8.6 (coming soon)
+
+- changed file save dialogs to properly reflect the path;
+
 ## 0.8.5
 
 - fixed full auto trace call from macro blocking further commands;
