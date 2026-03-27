@@ -1,7 +1,8 @@
-## 0.8.6 (coming soon)
+## 0.9.0 (coming soon)
 
 - changed file save dialogs to properly reflect the path;
 - update to `bvv-playground 0.5.4`;
+- renamed `viewer` to `bvvViewer` in main class;
 
 ## 0.8.5
 
