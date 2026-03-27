@@ -3,6 +3,7 @@
 - changed file save dialogs to properly reflect the path;
 - update to `bvv-playground 0.5.4`;
 - renamed `viewer` to `bvvViewer` in main class;
+- reverted transform interpolation to `imglib2` version.
 
 ## 0.8.5
 
