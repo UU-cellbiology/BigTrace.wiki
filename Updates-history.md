@@ -1,7 +1,8 @@
 ## 0.9.0 (coming soon)
 
+- implemented proper transparency rendering for ROIs (using wOIT, should work now);
 - changed file save dialogs to properly reflect the path;
-- update to `bvv-playground 0.5.4`;
+- update to `bvv-playground 0.5.5`;
 - renamed `viewer` to `bvvViewer` in main class;
 - reverted transform interpolation to `imglib2` version.
 
