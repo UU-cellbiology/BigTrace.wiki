@@ -4,7 +4,8 @@
 - changed file save dialogs to properly reflect the path;
 - update to `bvv-playground 0.5.5`;
 - renamed `viewer` to `bvvViewer` in main class;
-- reverted transform interpolation to `imglib2` version.
+- reverted transform interpolation to `imglib2` version;
+- added check on the number of vertices in ROI for the batch "straighten" command;
 
 ## 0.8.5
 
