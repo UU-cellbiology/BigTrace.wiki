@@ -80,7 +80,8 @@ All current **intensity** measurements (including plot profiles) take into accou
 Measurements results depend on selected [[ROI Shape Interpolation]].  
 **NB:** 32-bit images are rescaled to 16-bit using their min and max values.
 
-![Measure settings](https://github.com/user-attachments/assets/4fc066a0-e5a3-4295-8757-7d491e9f5e1d)  
+<img width="700" alt="measurement settings" src="https://github.com/user-attachments/assets/24417250-653f-4df2-a1c5-ae9b09ff47e6" />
+ 
 
 
 Curve-like ROIs are sampled along their length using a step equal to the minimum [voxel dimension](https://github.com/ekatrukha/BigTrace/wiki/Panel-View-Clip#voxel-size).  
