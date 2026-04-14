@@ -78,7 +78,6 @@ This dialog under the ![settings button](https://katpyxa.info/software/BigTrace/
 All current **intensity** measurements (including plot profiles) take into account curve ROIs "Line thickness" specified in the [ROI properties](https://github.com/ekatrukha/BigTrace/wiki/Panel-Tracing#roi-manager).  
 
 Measurements results depend on selected [[ROI Shape Interpolation]].  
-**NB:** 32-bit images are rescaled to 16-bit using their min and max values.
 
 <img width="700" alt="measurement settings" src="https://github.com/user-attachments/assets/24417250-653f-4df2-a1c5-ae9b09ff47e6" />
  
