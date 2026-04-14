@@ -27,6 +27,11 @@ A single string parameter with possible values of "Neighbor", "Linear", or "Lanc
 > Specifies the channel used for tracing and measurements (channel numbering 
 starts from 1).
 
+`Ext.btSetMeasurements (String sListMeasurements)   `
+> Specifies which parameters are measured. The list of all options is [here](https://github.com/UU-cellbiology/BigTrace/wiki/Panel-Measure#settings).    
+> The string must contain some of the parameter names shown in dialog/described on wiki,   
+> the upper/lower case or separator does not matter (example "Volume;SD of intensity; Length"). 
+
 `Ext.btSetTracingThickness (Double sigmaX, Double sigmaY, Double sigmaZ)  `
 > Sets the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).   
 Those are the values set for [[General tracing parameters]]. 
