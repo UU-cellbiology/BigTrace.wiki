@@ -92,4 +92,11 @@ Or it can be "Append", so the newly loaded ROIs will be added to existing ones.
 The first `sFile` parameter is the full path + filename for saving.  
 The second `sMode` (optional) parameter can be "BigTrace" (default), "CSV", or "SWC".  
 
+## Appearance
+
+`Ext.btSetDisplayRangeGamma (Double minIntensity, Double maxIntensity, Double dGamma, Integer nChannel)  `
+> Sets parameters of first two sliders in the [[Brightness and color (and opacity)]], responsible for the intensity to LUT mapping. The `minIntensity` and `maxIntensity` specify the first range slider values. The (optional) `dGamma` corresponds to the gamma value of the second slider. In case of a multichannel image, the optional `nChannel` parameter applies the provided values to the specified channel (numeration starts from 1). If omitted, settings are applied to all channels.     
+
+`Ext.btSetAlphaRangeGamma (Double minAlpha, Double maxAlpha, Double dGammaAlpha, Integer nChannel)  `
+> Sets parameters of last two sliders in the [[Brightness and color (and opacity)]], responsible for the intensity to opacity mapping. The `minAlpha` and `maxAlpha` specify the alpha range slider values. The (optional) `dGammaAlpha` corresponds to the gamma value of the last slider. In case of a multichannel image, the optional `nChannel` parameter applies the provided values to the specified channel (numeration starts from 1). If omitted, settings are applied to all channels.
 
