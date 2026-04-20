@@ -30,7 +30,7 @@ A single string parameter with possible values of "Neighbor", "Linear", or "Lanc
 > Specifies the channel used for tracing and measurements (channel numbering 
 starts from 1).
 
-`Ext.btSetMeasurements (String sListMeasurements)   `
+`Ext.btSetMeasurements (String sListMeasurements)`    
 > Specifies which parameters are measured. The list of all options is [here](https://github.com/UU-cellbiology/BigTrace/wiki/Panel-Measure#settings).    
 > The string must contain some of the parameter names shown in dialog/described on wiki,   
 > the upper/lower case or separator does not matter (example "Volume;SD of intensity; Length"). 
@@ -76,6 +76,8 @@ The string argument `sOutputFolder` is the path to the folder for the output.
 The `sShape` (optional) string argument specifies the shape of the extracted volume around the centerline,  
 it could be either "Square" (default) or "Round". 
 
+`Ext.btMeasureAndSave (String sFile)`
+> Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
 
 `Ext.btClose()`
 > Closes the current session of BigTrace (if there is one). 
