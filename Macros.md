@@ -1,6 +1,9 @@
-The plugin is scriptable, meaning that some functionality can be used in [ImageJ/FIJI macro](https://imagej.net/ij/developer/macro/macros.html) environment via [extension interface](https://imagej.net/ij/macros/MacroExtensions.txt).  
+The plugin is scriptable in two ways:
+* using [ImageJ/FIJI macro](https://imagej.net/ij/developer/macro/macros.html) environment via [extension interface](https://imagej.net/ij/macros/MacroExtensions.txt) (see **IJ macro** usage below);
+* and using [groovy](https://imagej.net/scripting/groovy/) scripts (see **Groovy scripting** paragraph below);  
 
-For that, we implemented a set of commands/functions starting from "Ext." namespace.  
+# IJ macro usage
+A set of BigTrace commands/functions are available using "Ext." namespace.  
 To start, you always need to run BigTrace on some image file and then call the function, for example: 
 
 `run("Open 3D image", "open=C:/path_to/my_file.tif"); //open my_file.tif in BigTrace`    
