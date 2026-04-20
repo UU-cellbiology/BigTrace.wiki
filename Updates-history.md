@@ -3,7 +3,7 @@
 Major update, macros/UI rework, and ROI appearance.
 
 - implemented proper transparency rendering for ROIs (using wOIT, should work now);
-- new macro functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
+- new **macro** functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
 - macro framework re-write, based on a separate thread with `CompletableFuture`; 
 - update to `bvv-playground 0.5.5`;
 - changed file save dialogs to properly reflect the path;
