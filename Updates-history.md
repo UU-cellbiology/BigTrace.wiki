@@ -13,6 +13,7 @@ Major update, macros rework, and ROI appearance.
 - added check on the number of vertices in ROI for the batch "straighten" command;
 - restore stored volume lighting type render on startup;
 - add options to hide multibox and scalebar;
+- fixed multibox and scalebar in animation render.
 
 ## 0.8.5
 
