@@ -1,11 +1,16 @@
 ## 0.9.0 (coming soon)
 
 - implemented proper transparency rendering for ROIs (using wOIT, should work now);
-- changed file save dialogs to properly reflect the path;
+- new macro functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
+- macro framework re-write, based on a separate thread with `CompletableFuture`; 
 - update to `bvv-playground 0.5.5`;
+- changed file save dialogs to properly reflect the path;
 - renamed `viewer` to `bvvViewer` in main class;
+- changed bvv control to `bvvHandle`;
 - reverted transform interpolation to `imglib2` version;
 - added check on the number of vertices in ROI for the batch "straighten" command;
+- restore stored volume lighting type render on startup;
+- add options to hide multibox and scalebar;
 
 ## 0.8.5
 
