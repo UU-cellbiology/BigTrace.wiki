@@ -1,6 +1,6 @@
 ## 0.9.0 (coming soon)
 
-Major update, macros rework, and ROI appearance.
+Major update, macros/UI rework, and ROI appearance.
 
 - implemented proper transparency rendering for ROIs (using wOIT, should work now);
 - new macro functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
