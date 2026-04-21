@@ -17,9 +17,11 @@ Ext.btOpenNext("C:/path_to/my_next_file.tif");
 Ext.btClose(); //close BT   
 ```
 
-**NB:** BigTrace in macro mode is running on a separate thread.  
+**NB:** BigTrace in macro mode is running on a separate thread in asynchronous mode.  
 If you want to open a new file in the same instance, use `Ext.btOpenNext` command.  
-If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.   
+If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.  
+The commands are added to the "BigTrace queue" and executed sequentially.   
+But this also means that other ImageJ commands (if present in your macro) will be invoked immediately.   
 
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
