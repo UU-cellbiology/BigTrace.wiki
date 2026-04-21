@@ -5,6 +5,7 @@ Major update, macros/UI rework, and ROI appearance.
 - implemented proper transparency rendering for ROIs (using wOIT, should work now);
 - new **macro** functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
 - macro framework re-write, based on a separate thread with `CompletableFuture`; 
+- updated macro functions to work with groovy scripting;
 - update to `bvv-playground 0.5.5`, so fixed errors with thin mesh depth render;
 - changed file save dialogs to properly reflect the path;
 - renamed `viewer` to `bvvViewer` in main class;
