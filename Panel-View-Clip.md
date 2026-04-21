@@ -65,13 +65,14 @@ The clipping can be reset to the full volume using shortcut **`X`**.
 "**Extract**" button allows to extract clipped part as a new ImageJ window or save it to disk.  
 
 ## View Clip panel settings
-This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction and rendering settings   
+This dialog under ![settings button](https://katpyxa.info/software/BigTrace/BigTrace_but_settings.png) button defines user-interaction, canvas appearance and rendering settings   
 
-<img width="330" height="442" alt="settings" src="https://github.com/user-attachments/assets/49d44bc9-b5d3-4883-8386-e285e2d30a54" />
-
+<img width="400" alt="view_settings" src="https://github.com/user-attachments/assets/fe7214c3-cd51-4c72-ba6c-26fe46713633" />
 
 
 **Background color** option allows you to change the canvas background color. White can be handy for poster presentations.  
+
+**Show scale bar/MultiBox/axis gizmo** checkboxes control the appearance of corresponding overlays.
 
 **Start in fullscreen mode** option allows you to save one button click on startup, if you prefer fullscreen mode.  
 
