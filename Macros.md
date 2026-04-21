@@ -44,7 +44,7 @@ Those are the values set for [[General tracing parameters]].
 using values of "tracing thickness". Basically, the same as in [[General tracing parameters]] panel (see for more details).    
 The `bEnable` string can have values "true" and "false", activating this feature.  
 `dCoeff` variable specifies a multiplication factor used to calculate the diameter  
-using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness (see above).   
+using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness along all the dimensions (see above).   
 
 `Ext.btSetOneClickParameters(Integer nVertexPlacementPointN, Double dDirectionality, Boolean sOCIntensityStop, Double dMinIntensityThreshold)`   
 > Sets parameters for [one-click tracing](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#settings).   
@@ -64,11 +64,11 @@ a voxel with intensity below `dMinIntensityThreshold`.
 Additional parameters can be set up using settings function above.
  
 
-`Ext.btStraighten (Integer nAxis, String sOutputFolder, String sShape)`
+`Ext.btStraighten (Integer nStraightenAxis, String sOutputFolder, String sShape)`
 > This command runs [straighten](https://github.com/ekatrukha/BigTrace/wiki/Panel-Measure#straighten) function on all visible ROIs in the list.   
 It takes an integer and two strings as arguments:  
 `Ext.btStraighten(1, "C:/path_to_store_output/", "Round");`  
-The `nAxis` integer specifies the axis of the output, which becomes the centerline of an ROI curve.  
+The `nStraightenAxis` integer specifies the axis of the output, which becomes the centerline of an ROI curve.  
 The value of 0 corresponds to the X axis, 1 to Y, and 2 to Z.   
 Note that the output depends on the Intensity Interpolation and [[ROI Shape Interpolation]],  
 which can be specified by the two functions above.  
