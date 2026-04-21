@@ -7,7 +7,7 @@ A set of BigTrace commands/functions are available using "Ext." namespace.
 To start, you always need to run BigTrace on some image file and then call the function, for example: 
 ```java
 run("Open 3D image", "open=C:/path_to/my_file.tif"); //open my_file.tif in BigTrace    
-Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean"); //load ROIs from file  
+Ext.btLoadROIs("C:/path_to/Rois_btrois.csv", "Clean"); //load ROIs from file  
 //run other commands ...   
       
 //open a new file in the same BigTrace instance   
@@ -131,7 +131,7 @@ import bigtrace.BigTrace
 BT = new BigTrace(); 
 BT.run("/home/path_to/myfile.tif"); //open first image
 BT.btMacro.macroLoadROIs("/home/path_to/ROI_file_bt.csv", "Clean");
-BT.btMacro.macroRunFullAutoTrace(230., 10,1,1);
+BT.btMacro.macroRunFullAutoTrace(230., 10, 0, 0);
 BT.btMacro.macroSaveROIs("/home/path_to_save/rois.csv", "CSV"); 
 BT.btMacro.macroOpenNext("/home/path_to/next_file.tif"); // open another image in the same instance
 BT.btMacro.macroCloseBT();
