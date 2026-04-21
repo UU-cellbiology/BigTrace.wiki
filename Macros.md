@@ -55,7 +55,7 @@ The `bEnable` string can have values "true" and "false", activating this feature
 `dCoeff` variable specifies a multiplication factor used to calculate the diameter  
 using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness along all the dimensions (see above).   
 
-`Ext.btSetOneClickParameters(Integer nVertexPlacementPointN, Double dDirectionality, Boolean sOCIntensityStop, Double dMinIntensityThreshold)`   
+`Ext.btSetOneClickParameters (Integer nVertexPlacementPointN, Double dDirectionality, Boolean sOCIntensityStop, Double dMinIntensityThreshold)`   
 > Sets parameters for [one-click tracing](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#settings).   
 `nVertexPlacementPointN` is a "distance" between intermediate vertex placement (pixels, >=3). Specifies how often intermediate points (vertices) will be placed on the curve during auto-tracing.  
 `dDirectionality` is the value for the directionality constraint.  
@@ -65,7 +65,7 @@ a voxel with intensity below `dMinIntensityThreshold`.
 
 ## Commands
 
-`btRunFullAutoTrace(Double nMinIntensity, Integer nMinNumPoints, Integer nFirstFrame, Integer nLastFrame)`  
+`btRunFullAutoTrace (Double nMinIntensity, Integer nMinNumPoints, Integer nFirstFrame, Integer nLastFrame)`  
 > Launches [[Full auto tracing]] with provided parameters values:  
 `nMinIntensity` is the minimum intensity to start tracing curve;  
 `nMinNumPoints` specifies the minimum number of points in a curve;  
@@ -88,10 +88,10 @@ it could be either "Square" (default) or "Round".
 `Ext.btMeasureAndSave (String sFile)`
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
 
-`Ext.btOpenNext(String sFilename)`
+`Ext.btOpenNext (String sFilename)`
 > Removes currently loaded image from BigTrace and loads a new one. Also deletes all existing ROIs. The full path and filename on the new image must be provided in `sFilename`.
 
-`Ext.btClose()`
+`Ext.btClose ()`
 > Closes the current session of BigTrace (if there is one). 
 
 ## ROIs IO
