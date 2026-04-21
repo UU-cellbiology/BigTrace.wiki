@@ -31,7 +31,18 @@ The extent of "zoom-in" is defined by the "_Zoom box volume size_" parameter in 
 
 ![zoom and clip](https://github.com/ekatrukha/BigTrace/assets/779131/7cff90b0-0028-466b-9b7a-a3a9fdf08cb2)
 
-In this video, pressing **`D`** leads to a zoom-and-clip. Shortcut **`X`** removes the clipping and **`C`** centers the dataset in the viewer.
+In this video, pressing **`D`** leads to a zoom-and-clip. Shortcut **`X`** removes the clipping and **`C`** centers the dataset in the viewer.   
+
+## Align camera view
+In the top right corner of the canvas (by default) a Navigation gizmo (the XYZ axis visualizer) is displayed.   
+<img width="96" height="103" alt="axes gizmo" src="https://github.com/user-attachments/assets/8c2b86a8-e2ab-4ceb-a30a-ecfda543262d" />
+   
+It is used to align the camera view (similar to [Blender](https://docs.blender.org/manual/de/2.83/editors/3dview/navigate/navigation.html#navigation-gizmo)).     
+Click on the X, Y, or Z axis letters (or their negative counterparts)   
+to direct the scene's selected axis towards the viewer. 
+
+<img width="400" height="325" alt="axes_gizmo" src="https://github.com/user-attachments/assets/454ad5f4-0e01-46a1-ad18-deff62f4e825" />
+
 
 Additional shortcuts that help to position the dataset to axis planes are:
 * button **`1`** - zoom out and align to XY plane;
