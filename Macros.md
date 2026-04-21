@@ -5,12 +5,21 @@ The plugin is scriptable in two ways:
 # IJ macro usage
 A set of BigTrace commands/functions are available using "Ext." namespace.  
 To start, you always need to run BigTrace on some image file and then call the function, for example: 
+```java
+run("Open 3D image", "open=C:/path_to/my_file.tif"); //open my_file.tif in BigTrace    
+Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean"); //load ROIs from file  
+//run other commands ...   
+      
+//open a new file in the same BigTrace instance   
+Ext.btOpenNext("C:/path_to/my_next_file.tif");     
+//run other commands ...    
+    
+Ext.btClose(); //close BT   
+```
 
-`run("Open 3D image", "open=C:/path_to/my_file.tif"); //open my_file.tif in BigTrace`    
-`Ext.btLoadROIs("C:/path_to/Rois_btrois.csv","Clean"); //load ROIs from file`  
-`//run other commands`
-`...`  
-`Ext.btClose(); //close BT`   
+**NB:** BigTrace in macro mode is running on a separate thread.  
+If you want to open a new file in the same instance, use `Ext.btOpenNext` command.  
+If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.   
 
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
@@ -79,6 +88,9 @@ it could be either "Square" (default) or "Round".
 `Ext.btMeasureAndSave (String sFile)`
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
 
+`Ext.btOpenNext(String sFilename)`
+> Removes currently loaded image from BigTrace and loads a new one. Also deletes all existing ROIs. The full path and filename on the new image must be provided in `sFilename`.
+
 `Ext.btClose()`
 > Closes the current session of BigTrace (if there is one). 
 
@@ -105,3 +117,22 @@ The second `sMode` (optional) parameter can be "BigTrace" (default), "CSV", or "
 `Ext.btSetAlphaRangeGamma (Double minAlpha, Double maxAlpha, Double dGammaAlpha, Integer nChannel)  `
 > Sets parameters of last two sliders in the [[Brightness and color (and opacity)]], responsible for the intensity to opacity mapping. The `minAlpha` and `maxAlpha` specify the alpha range slider values. The (optional) `dGammaAlpha` corresponds to the gamma value of the last slider. In case of a multichannel image, the optional `nChannel` parameter applies the provided values to the specified channel (numeration starts from 1). If omitted, settings are applied to all channels.
 
+# Groovy scripting
+
+Alternatively, BigTrace can be scripted [in groovy](https://imagej.net/scripting/groovy/).  
+It is a new experimental feature, still under testing.   
+The commands are the same as in IJ macro described above, only instead of the `bt` prefix you can use the `macro` prefix.   
+All functions with `macro` prefix are documented in [BigTraceMacro.java](https://github.com/UU-cellbiology/BigTrace/blob/main/src/main/java/bigtrace/BigTraceMacro.java) file.  
+
+An example of groovy script:
+```groovy
+import bigtrace.BigTrace
+
+BT = new BigTrace(); 
+BT.run("/home/path_to/myfile.tif"); //open first image
+BT.btMacro.macroLoadROIs("/home/path_to/ROI_file_bt.csv", "Clean");
+BT.btMacro.macroRunFullAutoTrace(230., 10,1,1);
+BT.btMacro.macroSaveROIs("/home/path_to_save/rois.csv", "CSV"); 
+BT.btMacro.macroOpenNext("/home/path_to/next_file.tif"); // open another image in the same instance
+BT.btMacro.macroCloseBT();
+``` 
