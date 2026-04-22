@@ -109,7 +109,7 @@ it could be either "Square" (default) or "Round".
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
 
 `Ext.btClose ()`
-> Closes the current session of BigTrace (if there is one). 
+> Closes the current session of BigTrace (if there is one). It is called `macroCloseBT` in groovy interface.
 
 ## ROIs IO
 
