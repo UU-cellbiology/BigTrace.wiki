@@ -141,7 +141,9 @@ It is a new experimental feature, still under testing.
 The commands are the same as in IJ macro described above, only instead of the `bt` prefix you can use the `macro` prefix.   
 All functions with `macro` prefix are documented in [BigTraceMacro.java](https://github.com/UU-cellbiology/BigTrace/blob/main/src/main/java/bigtrace/BigTraceMacro.java) file.  
 
-An example of groovy script:
+In this case, there is no separate thread; commands are executed sequentially with the rest of the code.   
+
+An example of a simple groovy script:
 ```groovy
 import bigtrace.BigTrace
 
@@ -153,3 +155,4 @@ BT.btMacro.macroSaveROIs("/home/path_to_save/rois.csv", "CSV");
 BT.btMacro.macroOpenNext("/home/path_to/next_file.tif"); // open another image in the same instance
 BT.btMacro.macroCloseBT();
 ``` 
+
