@@ -67,6 +67,9 @@ a voxel with intensity below `dMinIntensityThreshold`.
 
 ## Commands
 
+`Ext.btOpenNext (String sFilename)`
+> Removes currently loaded image from BigTrace and loads a new one. Also deletes all existing ROIs. The full path and filename on the new image must be provided in `sFilename`.
+
 `btRunFullAutoTrace (Double nMinIntensity, Integer nMinNumPoints, Integer nFirstFrame, Integer nLastFrame)`  
 > Launches [[Full auto tracing]] with provided parameters values:  
 `nMinIntensity` is the minimum intensity to start tracing curve;  
@@ -89,9 +92,6 @@ it could be either "Square" (default) or "Round".
 
 `Ext.btMeasureAndSave (String sFile)`
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
-
-`Ext.btOpenNext (String sFilename)`
-> Removes currently loaded image from BigTrace and loads a new one. Also deletes all existing ROIs. The full path and filename on the new image must be provided in `sFilename`.
 
 `Ext.btClose ()`
 > Closes the current session of BigTrace (if there is one). 
