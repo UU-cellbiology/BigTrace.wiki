@@ -1,4 +1,4 @@
-## 0.9.0 (coming soon)
+## 0.9.0
 
 Major update, macros/UI rework, and ROI appearance.
 
