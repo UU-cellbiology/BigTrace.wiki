@@ -17,11 +17,26 @@ Ext.btOpenNext("C:/path_to/my_next_file.tif");
 Ext.btClose(); //close BT   
 ```
 
-**NB:** BigTrace in macro mode is running on a separate thread in asynchronous mode.  
-If you want to open a new file in the same instance, use `Ext.btOpenNext` command.  
+### Batch mode details
+
+If you want to open a new file in the same BigTrace instance, use `Ext.btOpenNext` command.  
 If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.  
-The commands are added to the "BigTrace queue" and executed sequentially.   
-But this also means that other ImageJ commands (if present in your macro) will be invoked immediately.   
+
+**NB:** BigTrace in macro mode is running on a separate thread in a parallel (asynchronous) mode.  
+All new `Ext.bt*` commands are added to the "BigTrace command queue" and executed sequentially.   
+This also means that other ImageJ commands (if present in your macro) will be invoked "immediately".   
+For example:
+```java
+run("Open 3D image", "open=C:/path_to/my_file.tif"); //BT command 1   
+print("This is some IJ macro command 1 "); // IJ macro command 1
+Ext.btLoadROIs("C:/path_to/Rois_btrois.csv", "Clean"); //BT command 2  
+print("This is some IJ macro command 2 "); // IJ macro command 2
+```
+In this case, `BT command 1` (loading an image) will be scheduled to the BigTrace queue    
+and `IJ macro command 1` will be executed immediately.   
+Then `BT command 2` will be added to the BT queue (it will start when `BT command 1` is finished), etc     
+So if BT command takes a long time, `IJ macro command 1` and `IJ macro command 2`   
+can be executed before the `BT command 1` is finished.    
 
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
