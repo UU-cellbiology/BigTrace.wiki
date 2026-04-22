@@ -1,6 +1,6 @@
 The plugin is scriptable in two ways:
 * using [ImageJ/FIJI macro](https://imagej.net/ij/developer/macro/macros.html) environment via [extension interface](https://imagej.net/ij/macros/MacroExtensions.txt) (see **IJ macro** usage below);
-* and using [groovy](https://imagej.net/scripting/groovy/) scripts (see **Groovy scripting** paragraph below);  
+* and using [groovy](https://imagej.net/scripting/groovy/) scripts (see **[Groovy scripting](https://github.com/UU-cellbiology/BigTrace/wiki/Macros#groovy-scripting)** paragraph below);  
 
 # IJ macro usage
 A set of BigTrace commands/functions are available using "Ext." namespace.  
