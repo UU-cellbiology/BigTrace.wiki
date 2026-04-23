@@ -1,8 +1,11 @@
 To use this plugin, you would need to install the latest version of [FIJI](https://fiji.sc/) on your computer first (and update it).  
 BigTrace works both with Fiji-stable and Fiji-latest, just choose one for your OS.   
 
-**Important note (2026 Apr 22)**: BigTrace moved to its own update site (see below),    
-now listed in the FIJI plugins extensions. To keep receiving updates, please use it instead of the old one (Ekatrukha).
+**Important note (2026 Apr 22)** 
+> BigTrace moved to its own update site (see below, starting from 0.9.0),    
+> which is now listed in the FIJI's update/plugins/extensions window.   
+> To keep receiving updates, please follow the instructions below.   
+> Starting from the next release, BigTrace will be removed from the old update site (Ekatrukha).   
 
 **The recommended** way to install the plugin in FIJI is to add the `BigTrace` update site:
 
