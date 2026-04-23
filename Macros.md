@@ -19,24 +19,9 @@ Ext.btClose(); //close BT
 
 ### Batch mode details
 
-If you want to open a new file in the same BigTrace instance, use `Ext.btOpenNext` command.  
+If you want to open a new (next) file in the same BigTrace instance, use `Ext.btOpenNext` command.  
 If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.  
-
-**NB:** BigTrace in macro mode is running on a separate thread in a parallel (asynchronous) mode.  
-All new `Ext.bt*` commands are added to the "BigTrace command queue" and executed sequentially.   
-This also means that other ImageJ commands (if present in your macro) will be invoked "immediately".   
-For example:
-```java
-run("Open 3D image", "open=C:/path_to/my_file.tif"); //BT command 1   
-print("This is some IJ macro command 1 "); // IJ macro command 1
-Ext.btLoadROIs("C:/path_to/Rois_btrois.csv", "Clean"); //BT command 2  
-print("This is some IJ macro command 2 "); // IJ macro command 2
-```
-In this case, `BT command 1` (loading an image) will be scheduled to the BigTrace queue    
-and `IJ macro command 1` will be executed immediately.   
-Then `BT command 2` will be added to the BT queue (it will start when `BT command 1` is finished), etc     
-So if BT command takes a long time, `IJ macro command 1` and `IJ macro command 2`   
-can be executed before the `BT command 1` is finished.    
+An example of batch processing files macro is available here. 
 
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
@@ -136,12 +121,10 @@ The second `sMode` (optional) parameter can be "BigTrace" (default), "CSV", or "
 
 # Groovy scripting
 
-Alternatively, BigTrace can be scripted [in groovy](https://imagej.net/scripting/groovy/).  
-It is a new experimental feature, still under testing.   
-The commands are the same as in IJ macro described above, only instead of the `bt` prefix you can use the `macro` prefix.   
+Alternatively, BigTrace can be scripted [in groovy](https://imagej.net/scripting/groovy/).   
+You need to invoke a `BigTrace` instance and its `btMacro` variable gets access to macro commands.
+The commands are the same as in IJ macro described above, only instead of the `bt` prefix you should use the `macro` prefix.   
 All functions with `macro` prefix are documented in [BigTraceMacro.java](https://github.com/UU-cellbiology/BigTrace/blob/main/src/main/java/bigtrace/BigTraceMacro.java) file.  
-
-In this case, there is no separate thread; commands are executed sequentially with the rest of the code.   
 
 An example of a simple groovy script:
 ```groovy
@@ -153,6 +136,6 @@ BT.btMacro.macroLoadROIs("/home/path_to/ROI_file_bt.csv", "Clean");
 BT.btMacro.macroRunFullAutoTrace(230., 10, 0, 0);
 BT.btMacro.macroSaveROIs("/home/path_to_save/rois.csv", "CSV"); 
 BT.btMacro.macroOpenNext("/home/path_to/next_file.tif"); // open another image in the same instance
-BT.btMacro.macroCloseBT();
+BT.btMacro.macroClose();
 ``` 
-
+And here is an example of script for batch processing of many files.
