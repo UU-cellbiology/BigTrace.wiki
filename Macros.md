@@ -17,11 +17,9 @@ Ext.btOpenNext("C:/path_to/my_next_file.tif");
 Ext.btClose(); //close BT   
 ```
 
-### Batch mode details
-
 If you want to open a new (next) file in the same BigTrace instance, use `Ext.btOpenNext` command.  
 If you would use `run("Open 3D image", "open=...)`, it will make a new BigTrace instance.  
-An example of batch processing files macro is available here. 
+An example of batch processing files macro is [available here](https://github.com/UU-cellbiology/BigTrace/blob/main/script_examples/BT_batch_IJ_macro.ijm). 
 
 The description of available commands is shown below.  
 If you want new ones to be implemented or tweak existing ones, please reach out. 
@@ -138,4 +136,4 @@ BT.btMacro.macroSaveROIs("/home/path_to_save/rois.csv", "CSV");
 BT.btMacro.macroOpenNext("/home/path_to/next_file.tif"); // open another image in the same instance
 BT.btMacro.macroClose();
 ``` 
-And here is an example of script for batch processing of many files.
+And here is a [full example](https://github.com/UU-cellbiology/BigTrace/blob/main/script_examples/BT_batch_script.groovy) of a groovy script for batch processing of many files.
