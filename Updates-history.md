@@ -6,6 +6,7 @@ Major update, macros/UI rework, and ROI appearance.
 - new **macro** functions `btSetMeasurements`, `btMeasureAndSave`, `btOpenNext`, `btSetDisplayRangeGamma`, `btSetAlphaRangeGamma`;
 - macro framework re-write, based on a separate thread with `CompletableFuture`; 
 - updated macro functions to work with groovy scripting;
+- added examples of batch processing in IJ macro and groovy script;
 - added axis gizmo overlay;
 - remapped zoom-in and out to the mouse wheel;
 - update to `bvv-playground 0.5.5`, so fixed errors with thin mesh depth render;
