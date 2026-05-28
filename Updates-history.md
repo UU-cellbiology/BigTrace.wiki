@@ -1,6 +1,7 @@
 ## 0.9.1
 
 - updated to `bvv-playground-0.5.6`;
+- added midi controller navigation support;
 - fixed Swing concurrency for auto trace mode;
 - removed update site announcement;
 
