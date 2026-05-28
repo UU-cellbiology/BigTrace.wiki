@@ -58,5 +58,15 @@ After getting familiar with dataset navigation, continue to **[[Creating ROIs]]*
 
 To save a specific location/orientation, you can press **`⇧ Shift`** +  **`B`**, and a short message "set bookmark" will appear. Press a button on a keyboard to assign/bookmark this location. To return to it, first press **`B`** and then the button for the corresponding bookmark.  
 
+### Midi controller support
+
+For tech enthusiasts, or if you have to navigate large volumes a lot, BigTrace supports navigation via [Behringer X-Touch Mini](https://www.google.com/search?q=Behringer+X-Touch+Mini), thanks to [@saalfeldlab](https://github.com/saalfeldlab) [implementation](https://github.com/saalfeldlab/n5-utils).   
+Just plug it in via USB **before** starting BigTrace and turn the knobs to see which one is which:
+
+
+https://github.com/user-attachments/assets/17aa5e6c-144f-4e64-9b05-9153a0818c00
+
+
+
 
  
