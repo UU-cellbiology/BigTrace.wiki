@@ -1,3 +1,9 @@
+## 0.9.1
+
+- updated to `bvv-playground-0.5.6`;
+- fixed Swing concurrency for auto trace mode;
+- removed update site announcement;
+
 ## 0.9.0
 
 Major update, macros/UI rework, and ROI appearance.
