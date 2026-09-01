@@ -1,3 +1,8 @@
+## 0.9.2
+
+- changed DOI link to general/latest;
+- fixed "Add ROI" function;
+
 ## 0.9.1
 
 - updated to `bvv-playground-0.5.6`;
