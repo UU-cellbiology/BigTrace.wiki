@@ -32,7 +32,7 @@ It starts with a block about **Groups**:
 ```
 BigTrace_groups	version	0.5.1		
 GroupsNumber	2			
-BT_Group	1			
+BT_Group	1  //(starts from 1)			
 Name	*undefined*
 ....  groups parameters ....						
 End of BigTrace Groups				
@@ -51,7 +51,7 @@ ROI Shape Interpolation 0
 Rotation min frame type 0
 Smooth window 10
 ROIsNumber	3	
-BT_Roi	1	
+BT_Roi	1	//(starts from 1)
 ....ROI parameters ....
 BT_Roi	2
 ....ROI parameters ....
