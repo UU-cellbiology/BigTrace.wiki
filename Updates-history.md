@@ -1,3 +1,7 @@
+## 1.0.0
+
+- optimized mesh generation for the curves, adjusting unique vertices array;
+
 ## 0.9.2
 
 - changed DOI link to general/latest;
