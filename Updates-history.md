@@ -1,4 +1,4 @@
-## 1.0.0
+## 1.0.0 (coming soon)
 
 - optimized mesh generation for the curves, adjusting unique vertices array;
 
