@@ -3,7 +3,8 @@
 - optimized mesh generation for the curves, adjusting unique vertices array;
 - optimized interval calculations for exporting uncoiled animation;
 - made `ExtractROIBox`, `SplitVolumePlane` and `StraightenCurve` functions generate disk-cached output, suitable when extracted images are large;
-- large restructuring of the code dealing with GUI (making separate panel classes, shortening RoiManager code, making new packages);
+- large restructuring of the code dealing with GUI (making separate panel classes, shortening `RoiManager3D`-related code, making new packages);
+- making a new single `BigTraceBGTask` class for all background processes;
 - version bump for `scijava pom` (45.0.0), `bvv-playground` (0.6.3) and `bigdataviewer-image-loaders` (0.23.3) libraries;
 
 ## 0.9.2
