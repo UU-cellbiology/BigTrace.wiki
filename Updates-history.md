@@ -1,6 +1,8 @@
 ## 1.0.0 (coming soon)
 
 - optimized mesh generation for the curves, adjusting unique vertices array;
+- optimized interval calculations for exporting uncoiled animation;
+- version bump for `scijava pom`, `bvv-playground` and `bdv readers` library;
 
 ## 0.9.2
 
