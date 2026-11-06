@@ -6,12 +6,17 @@ Major update:
 - added "scaled mode," useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. It becomes faster and more precise, especially for hollow thick structures;
 - added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
 - for this mode, the "stiffness" parameter defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
+- to configure these options, a new `btSetOneClickAlgorithms` macro function is added;
 
 **full-auto trace**
 - in full auto-trace mode, the ROI render update happens only when the curve's endpoints are reached;
 - optimized full auto-trace mask marking/searching;
 - in "detect crossings mode", when a new initial tracing point is selected, it is tested for being a junction, and if yes, the start is moved to the highest Hessian response at 4 sigma distance;
 - coasting through junctions ignores the "already traced" mask. At the end of coasting, the mask checking is on again. If there is an end of another line trace at the same timepoint there with a similar orientation, the traces are merged;
+- added an option to "start tracing only inside clipped volume";
+- added an option to specify minimum length in units, not voxels;
+- added an option to stop tracing if N curves were added;
+- to configure these options, a new `macroSetFullAutoTraceParameters` macro command is added;
 
 **other**
 
