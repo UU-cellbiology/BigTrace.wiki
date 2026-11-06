@@ -1,6 +1,21 @@
 ## 1.0.0 (coming soon)
 
-- added option to scale ROIs;
+Major update:
+
+**one-click tracing**
+- added "scaled mode," useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. It becomes faster and more precise, especially for hollow thick structures;
+- added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
+- for this mode, the "stiffness" parameter defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
+
+**full-auto trace**
+- in full auto-trace mode, the ROI render update happens only when the curve's endpoints are reached;
+- optimized full auto-trace mask marking/searching;
+- in "detect crossings mode", when a new initial tracing point is selected, it is tested for being a junction, and if yes, the start is moved to the highest Hessian response at 4 sigma distance;
+- coasting through junctions ignores the "already traced" mask. At the end of coasting, the mask checking is on again. If there is an end of another line trace at the same timepoint there with a similar orientation, the traces are merged;
+
+**other**
+
+- added an option to scale ROIs;
 - added `btScaleROIs` macro function;
 - added `btRemoveROI` macro function;
 - optimized mesh generation for the curves, adjusting unique vertices array;
@@ -8,7 +23,6 @@
 - made `ExtractROIBox`, `SplitVolumePlane` and `StraightenCurve` functions generate disk-cached output, suitable when extracted images are large;
 - large restructuring of the code dealing with GUI (making separate panel classes, shortening `RoiManager3D`-related code, making new packages);
 - changed the way ROIs addidion/deletion is handled in EDT;
-- optimized full auto-trace mask marking/searching;
 - making a new single `BigTraceBGTask` class for all background processes;
 - version bump for `scijava pom` (45.0.0), `bvv-playground` (0.6.3) and `bigdataviewer-image-loaders` (0.23.3) libraries;
 
