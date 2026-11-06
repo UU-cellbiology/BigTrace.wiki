@@ -16,7 +16,7 @@ Major update:
 - added an option to "start tracing only inside clipped volume";
 - added an option to specify minimum length in units, not voxels;
 - added an option to stop tracing if N curves were added;
-- to configure these options, a new `macroSetFullAutoTraceParameters` macro command is added;
+- to configure these options, a new `btSetFullAutoTraceParameters` macro command is added;
 
 **other**
 
