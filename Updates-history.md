@@ -31,6 +31,7 @@ Major update:
 - large restructuring of the code dealing with GUI (making separate panel classes, shortening `RoiManager3D`-related code, making new packages);
 - changed the way ROIs addidion/deletion is handled in EDT;
 - making a new single `BigTraceBGTask` class for all background processes;
+- detection of lattice light sheet LLS files happens now by checking if filename (or path) contains "LLS" in it;
 - version bump for `scijava pom` (45.0.0), `bvv-playground` (0.6.3) and `bigdataviewer-image-loaders` (0.23.3) libraries;
 
 ## 0.9.2
