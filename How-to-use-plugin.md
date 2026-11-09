@@ -9,7 +9,7 @@ In short, BigTrace supports 3D [composite multicolor](https://imagej.net/imaging
 - proprietary [BioFormats](https://www.openmicroscopy.org/bio-formats/) readable formats (.lif/.czi etc);
 - HDF5/XML [BDV](https://imagej.net/plugins/bdv/) files.   
 
-In addition, there is an option for on-the-fly deskew of [Zeiss LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) czi files.
+In addition, there is an option for on-the-fly deskew of [Zeiss LLS7](https://www.zeiss.com/microscopy/en/products/light-microscopes/light-sheet-microscopes/lattice-lightsheet-7.html) czi files (filename should contain "LLS" in it).
 
 If you have trouble/errors while loading your dataset, please read [[Input data]] page. 
 
