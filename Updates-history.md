@@ -2,11 +2,17 @@
 
 Major update:
 
+**all tracings**
+- added "Downscaled mode," useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. For thick structures, it becomes faster and more precise (especially if they are hollow);
+- to configure it, added `btSetTracingParams` macro function; it also defines whether tracing should be performed only in the clipped volume;
+- added auto-updated value in units to the "Curve thickness" parameters dialog;
+- added auto-updated value in units to the "Set radius" parameters dialog.
+
 **one-click tracing**
-- added "scaled mode," useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. It becomes faster and more precise, especially for hollow thick structures;
 - added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
 - for this mode, the "stiffness" parameter defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
-- to configure these options, a new `btSetOneClickAlgorithms` macro function is added;
+- to configure these options, a new `btSetOneClickStiffness` macro function is added;
+- added angle value in degrees for the directionality constrain in the dialog.
 
 **full-auto trace**
 - in full auto-trace mode, the ROI render update happens only when the curve's endpoints are reached;
@@ -28,6 +34,7 @@ Major update:
 - optimized mesh generation for the curves, adjusting unique vertices array;
 - optimized interval calculations for exporting uncoiled animation;
 - made `ExtractROIBox`, `SplitVolumePlane` and `StraightenCurve` functions generate disk-cached output, suitable when extracted images are large;
+- added an option to export `ExtractROIBox` and clipped part to BDV XML/HDF5, so now the position of extracted subvolume is preserved;
 - large restructuring of the code dealing with GUI (making separate panel classes, shortening `RoiManager3D`-related code, making new packages);
 - changed the way ROIs addidion/deletion is handled in EDT;
 - making a new single `BigTraceBGTask` class for all background processes;
