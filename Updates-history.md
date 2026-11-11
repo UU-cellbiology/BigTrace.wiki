@@ -1,4 +1,4 @@
-## 1.0.0 (coming soon)
+## 1.0.0
 
 Major update, some breaking changes:
 
