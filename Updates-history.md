@@ -1,6 +1,6 @@
 ## 1.0.0 (coming soon)
 
-Major update:
+Major update, some breaking changes:
 
 **all tracings**
 - added "Downsample for large thickness" mode, useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. For thick structures, it becomes faster and more precise (especially if they are hollow);
