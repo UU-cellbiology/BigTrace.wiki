@@ -32,7 +32,6 @@ Major update, some breaking changes:
 - added `btScaleROIs` macro function;
 - added `btRemoveROI` macro function;
 - added `btSetClippingLimit` macro function (per axis);
-- in the tracing dialog, added labels showing the size of SD in each axis in image units;
 - optimized mesh generation for the curves, adjusting unique vertices array;
 - optimized interval calculations for exporting uncoiled animation;
 - made `ExtractROIBox`, `SplitVolumePlane` and `StraightenCurve` functions generate disk-cached output, suitable when extracted images are large;
