@@ -141,6 +141,10 @@ The second `sMode` (optional) parameter can be "BigTrace" (default), "CSV", or "
 `Ext.btSetAlphaRangeGamma (Double minAlpha, Double maxAlpha, Double dGammaAlpha, Integer nChannel)  `
 > Sets parameters of last two sliders in the [[Brightness and color (and opacity)]], responsible for the intensity to opacity mapping. The `minAlpha` and `maxAlpha` specify the alpha range slider values. The (optional) `dGammaAlpha` corresponds to the gamma value of the last slider. In case of a multichannel image, the optional `nChannel` parameter applies the provided values to the specified channel (numeration starts from 1). If omitted, settings are applied to all channels.
 
+`Ext.btSetClippingLimit (Integer nClippingAxis, Integer nMin, Integer nMax)  `
+> Sets clipping interval along the `nClippingAxis` axis (0 is X axis, 1 - Y, 2 - Z) from `nMin` to `nMax` (in voxels).  
+It can be useful for setting Full Auto trace limits.   
+
 # Groovy scripting
 
 Alternatively, BigTrace can be scripted [in groovy](https://imagej.net/scripting/groovy/).   
