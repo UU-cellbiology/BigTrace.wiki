@@ -115,6 +115,11 @@ it could be either "Square" (default) or "Round".
 `Ext.btMeasureAndSave (String sFile)`
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
 
+`Ext.btRemoveROI (String sROIName, String sMode)`
+> Removes/deletes ROI with `sROIName` from the list.  
+Since ROI can have the same name, the second (optional) parameter   
+`sMode` can remove either the "First" occurrence or "All" ROIs with the specified name.
+
 `Ext.btScaleROIs (Double scaleX, Double scaleY, Double scaleZ, String sGroupName)`
 > Scales ROIs size with the specified scale factors along each of the axes.   
 The optional `sGroupName` allows it to be applied only to ROIs in the specified group,   
