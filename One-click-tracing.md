@@ -14,17 +14,32 @@ If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrac
 
 To show the parameters dialog, **double-click** on the ![one-click tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icon. 
 
+<img width="481" height="422" alt="one_click_tracking_parameters" src="https://github.com/user-attachments/assets/05ef95f7-824d-4cda-9504-d1e68cf5a3b6" />
+
+
 The first tab shows common [[General tracing parameters]]. The second is specific to the one-click tracing mode.
 
 **Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves.  
 Decrease it if the trace ends earlier than you expect, and increase it if it is too long.  
-In more detail, it is a minimum of a cosine of the angle between the curve's calculated direction in two neighboring voxels. 
+In more detail, it is the minimum of the cosine of the angle between the curve's calculated direction in two neighboring voxels. 
+So basically the opening of a "cone" where the next curve point is searched.
+The recalculated angle value in degrees is shown next to the input box.  
 
-**Use intensity threshold** adds an extra constraint to stop the tracing, i.e., it cannot pass through voxels below the **Minimum intensity** value, specified by a user. This option can be helpful in case of "overtracing". 
+**Handle junctions (crossings)** switches on detection of junctions along the tracing line, i.e. places where the traced filament crosses or touches another filament. Without this option, tracing at a crossing tends to turn onto the brighter or better-aligned filament. See detailed explanation below.
+
+**Path stiffness (history, 0–1)** defines, how much the previous direction of the trace influences the next step.  
+At 0, each step follows only the local filament orientation and brightness (like in BigTrace versions <1.0.0).   
+Higher values give a smoother, straighter path that is less distracted by noise, blobs or nearby filaments, but may cut sharp bends.  
+Values of 0.1–0.3 work well together with “Handle junctions”; higher values suit straight filaments in noisy data.  
+With “Downsample for large sigma” on, the value is scaled automatically, so it means the same per pixel.
+
+**Stop at min intensity** adds an extra constraint to stop the tracing, i.e., it cannot pass through voxels below the provided minimum intensity value.   
+This option can be helpful in case of "overtracing". 
+
+**Avoid (mask) existing ROIs** option will stop the current one-click tracing, if it enters the volume of already existing ROIs.  
+This option is a bit slower and more memory-consuming (depending on your dataset size).  
 
 **Ref points placement (px, >=3)** How often intermediate points (vertices) will be placed in [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrace3d) during auto-tracing. Smaller values make tracing a bit slower, but they make further ROI editing easier.
-
-**Avoid (mask) existing ROIs** option will stop the current one-click tracing, if it enters the volume of already existing ROIs. This option can be slow and memory-consuming (depending on your dataset size), it is still work in progress.  
 
 ## How does it work?
 
@@ -112,3 +127,17 @@ the tracing curve. The box dimensions, as mentioned above, are 6*SD(xyz),
 so if the tracing goes outside of the "internal box" of 4*SD(xyz),   
 the new map box centered around the current curve voxel is calculated, and so on. 
 
+### Junction detection and handling
+
+When a junction is detected ahead, BigTrace stops normal step-by-step tracing and “coasts” through the junction area.  
+It keeps in mind the orientation the filament had before entering the junction,  
+and uses an orientation filter aligned with that direction to find the continuation of the same filament on the other side.  
+Small changes of direction inside the junction are still followed.  
+If a continuation is found, tracing passes the junction and resumes normally.  
+If not, BigTrace does not jump over (for example, when the filament ends or bends sharply at that point).  
+Instead, it follows the filament’s own direction or stops.  
+Additional considerations:
+* **Stiffness**: junction handling needs a bit of path history to reach the junction straight. With this option on, a path stiffness of at least 0.1 is used even when “Path stiffness” is set to 0.  
+* **Speed**: each detected junction costs some extra computation, because a larger volume around it is filtered.   
+* **Full auto tracing**: if a start point lies on a junction, the start is moved onto one of the filament arms. A new trace that passes a junction onto the end of an existing trace, in the same direction, is merged with it.
+* **Tight bends**: very tight bends, with a radius comparable to the filament thickness, can be mistaken for junctions. If such bends get cut or tracing stops at them, try switching the option off.
