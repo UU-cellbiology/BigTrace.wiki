@@ -32,7 +32,7 @@ The first string parameter should be either "Voxel", "Smooth" or "Spline".
 The second integer parameter specifies the smoothing window.  
 
 `Ext.btIntensityInterpolation (String sIntInterpolation)   `
-> Sets current intensity interpolation.  
+> Sets the current intensity interpolation.  
 A single string parameter with possible values of "Neighbor", "Linear", or "Lanczos".  
 
 `Ext.btSetActiveChannel (Integer nActiveChannel)`  
@@ -75,7 +75,7 @@ a voxel with intensity below `dMinIntensityThreshold`.
 `Ext.btSetOneClickJunctions (String sJunctions("true"/"false") )`   
 > Controls junctions (crossings) handling.
 
-`Ext.btSetOneClickStiffness (Double dStiffness )`   
+`Ext.btSetOneClickStiffness (Double dStiffness)`   
 > Specifies "Path stiffness (history, 0–1)" parameter. 
 
 ### Full auto tracing parameters
@@ -114,6 +114,11 @@ it could be either "Square" (default) or "Round".
 
 `Ext.btMeasureAndSave (String sFile)`
 > Measures all present ROIs and stores results in CSV format in the provided file (sFile supposed to have path and filename). The measurements can be specified by calling `Ext.btSetMeasurements`.     
+
+`Ext.btScaleROIs (Double scaleX, Double scaleY, Double scaleZ, String sGroupName)`
+> Scales ROIs size with the specified scale factors along each of the axes.   
+The optional `sGroupName` allows it to be applied only to ROIs in the specified group,   
+otherwise it acts on all ROIs. 
 
 `Ext.btClose ()`
 > Closes the current session of BigTrace (if there is one). It is called `macroCloseBT` in groovy interface.
