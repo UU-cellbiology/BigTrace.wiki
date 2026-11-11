@@ -15,7 +15,8 @@ In practice, it is an SD of Gaussian Derivative convolution filters for each dim
 
 **Set ROI diameter N X MAX/AVG/MIN of all SDs** overrides ROI thickness specified in the current active [[Groups]] selection for the mentioned above tracing modes and sets it to the selected values. The updatable caption below this field shows the calculated diameter/thickness in voxels and dimensional units.  
 
-**Downsample data for large thickness** checkbox controls the "downsampled data" option. It is recommended to use it when one of the SDs is above ~4 pixels. In this mode, the tracing (Hessian calculations, etc) is performed on the optimally downsampled local data. One benefit is that the tracing becomes much faster. 
-Additionally, this option usually also improves [[one click tracing]] results. Since one-click 3D centerline following [works](https://github.com/UU-cellbiology/BigTrace/wiki/One-click-tracing#how-does-it-work) in a one-voxel neighborhood, large curve thickness can cause it to be "lost" inside a curve. Especially if the curve profile is not precisely Gaussian, or it is hollow. Downsampling allows "one-click" to remain on the central path.  
+**Downsample data for large thickness** checkbox controls the "downsampled data" option.  
+It is recommended to use it when one of the SDs is above ~4 pixels. For large curve thickness, one-click, full auto and semi-auto tracing will run on a block-averaged, coarser grid, so the filters stay small and tracing is faster. The resulting traces are in full-resolution coordinates.   
+This option usually improves [[one click tracing]] results. Since one-click 3D centerline following [works](https://github.com/UU-cellbiology/BigTrace/wiki/One-click-tracing#how-does-it-work) in a one-voxel neighborhood, large curve thickness can cause it to be "lost" inside a curve. Especially if the curve profile is not precisely Gaussian, or it is hollow. Downsampling allows "one-click" to remain on the central path.  
 
 **Trace only clipped volume** checkbox decides, in case of the clip applied to a dataset, whether the tracing will continue outside the clipped volume.
