@@ -78,6 +78,14 @@ a voxel with intensity below `dMinIntensityThreshold`.
 `Ext.btSetOneClickStiffness (Double dStiffness )`   
 > Specifies "Path stiffness (history, 0–1)" parameter. 
 
+### Full auto tracing parameters
+
+Parameter descriptions can be found [here](https://github.com/UU-cellbiology/BigTrace/wiki/Full-auto-tracing#settings).
+
+`Ext.btSetFullAutoTraceParameters (String sMinLengthInUnits("true"/"false"), Integer nMaxTraces, String sStartOnlyInsideClip ("true"/"false"))`   
+> "Boolean" string `sMinLengthInUnitsSpecifies` specifies if minimum length should be measured in dimensional units.  
+`nMaxTraces` limits maximum number of newly added traces (per timepoint). If the value is 0, no limit is applied.  
+"Boolean" string `sStartOnlyInsideClip` specifies if the tracing can start only inside the clipped area.
 
 ## Commands
 
