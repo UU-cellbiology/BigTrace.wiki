@@ -3,16 +3,18 @@
 Major update:
 
 **all tracings**
-- added "Downscaled mode," useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. For thick structures, it becomes faster and more precise (especially if they are hollow);
+- added "Downsample for large thickness" mode, useful for large curve thickness (tracing SD parameters) values. In this mode, tracing is performed on the downscaled image data. For thick structures, it becomes faster and more precise (especially if they are hollow);
 - to configure it, added `btSetTracingParams` macro function; it also defines whether tracing should be performed only in the clipped volume;
+- added info message to use it if one of the sigmas is larger than 4.0;
 - added auto-updated value in units to the "Curve thickness" parameters dialog;
 - added auto-updated value in units to the "Set radius" parameters dialog.
 
 **one-click tracing**
 - added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
-- for this mode, the "stiffness" parameter defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
-- to configure these options, a new `btSetOneClickStiffness` macro function is added;
-- added angle value in degrees for the directionality constrain in the dialog.
+- added macro function `btSetOneClickJunctions` to control it;
+- added the "stiffness" or tracing history mode. It defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
+- to configure this option, a new `btSetOneClickStiffness` macro function is added;
+- added angle value in degrees for the directionality constraint in the dialog.
 
 **full-auto trace**
 - in full auto-trace mode, the ROI render update happens only when the curve's endpoints are reached;
