@@ -44,16 +44,22 @@ starts from 1).
 > The string must contain some of the parameter names shown in dialog/described on wiki,   
 > the upper/lower case or separator does not matter (example "Volume;SD of intensity; Length"). 
 
+### Settings for tracing
+
 `Ext.btSetTracingThickness (Double sigmaX, Double sigmaY, Double sigmaZ)  `
 > Sets the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).   
 Those are the values set for [[General tracing parameters]]. 
 
-`Ext.btSetTracingROI (Boolean bEnable, Double dCoeff, String sMethod)`
+`Ext.btSetTracingROI (String sEnable ("true"/"false"), Double dCoeff, String sMethod)`
 > Sets the diameter of ROIs created by semi-, one-click and full-auto tracing routines  
 using values of "tracing thickness". Basically, the same as in [[General tracing parameters]] panel (see for more details).    
-The `bEnable` string can have values "true" and "false", activating this feature.  
+The `sEnable` string can be set to "true" or "false" to activate this feature.  
 `dCoeff` variable specifies a multiplication factor used to calculate the diameter  
 using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness along all the dimensions (see above).   
+
+`Ext.btSetTracingParams (String sDownsample("true"/"false"), String sTraceOnlyClipped("true"/"false"))`
+>  The `sDownsample` parameter controls "downsample data" tracing mode.  
+And `sTraceOnlyClipped` limits tracing to the currently clipped volume. See [[General tracing parameters]] page for details.
 
 `Ext.btSetOneClickParameters (Integer nVertexPlacementPointN, Double dDirectionality, Boolean sOCIntensityStop, Double dMinIntensityThreshold)`   
 > Sets parameters for [one-click tracing](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#settings).   
