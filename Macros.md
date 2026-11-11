@@ -44,29 +44,39 @@ starts from 1).
 > The string must contain some of the parameter names shown in dialog/described on wiki,   
 > the upper/lower case or separator does not matter (example "Volume;SD of intensity; Length"). 
 
-### Settings for tracing
+### General tracing parameters
+
+These are the values set in [[General tracing parameters]] dialog. 
 
 `Ext.btSetTracingThickness (Double sigmaX, Double sigmaY, Double sigmaZ)  `
 > Sets the approximate thickness of curves in each dimension for [semi-auto](https://github.com/ekatrukha/BigTrace/wiki/Semi-auto-tracing), [one-click](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#tracing) and full-auto tracings (in pixels!).   
-Those are the values set for [[General tracing parameters]]. 
 
 `Ext.btSetTracingROI (String sEnable ("true"/"false"), Double dCoeff, String sMethod)`
 > Sets the diameter of ROIs created by semi-, one-click and full-auto tracing routines  
-using values of "tracing thickness". Basically, the same as in [[General tracing parameters]] panel (see for more details).    
+using values of "tracing thickness".    
 The `sEnable` string can be set to "true" or "false" to activate this feature.  
 `dCoeff` variable specifies a multiplication factor used to calculate the diameter  
 using `sMethod` ("MAX", "AVG" or "MIN") from tracing SD thickness along all the dimensions (see above).   
 
 `Ext.btSetTracingParams (String sDownsample("true"/"false"), String sTraceOnlyClipped("true"/"false"))`
 >  The `sDownsample` parameter controls "downsample data" tracing mode.  
-And `sTraceOnlyClipped` limits tracing to the currently clipped volume. See [[General tracing parameters]] page for details.
+And `sTraceOnlyClipped` limits tracing to the currently clipped volume.  
 
-`Ext.btSetOneClickParameters (Integer nVertexPlacementPointN, Double dDirectionality, Boolean sOCIntensityStop, Double dMinIntensityThreshold)`   
-> Sets parameters for [one-click tracing](https://github.com/ekatrukha/BigTrace/wiki/One-click-tracing#settings).   
-`nVertexPlacementPointN` is a "distance" between intermediate vertex placement (pixels, >=3). Specifies how often intermediate points (vertices) will be placed on the curve during auto-tracing.  
+### One-click tracing parameters
+
+See explanation of parameters [here](https://github.com/UU-cellbiology/BigTrace/wiki/One-click-tracing#settings).
+
+`Ext.btSetOneClickParameters (Integer nVertexPlacementPointN, Double dDirectionality, String sOCIntensityStop("true"/"false"), Double dMinIntensityThreshold)`   
+>`nVertexPlacementPointN` is a "distance" between intermediate vertex placements (pixels, >=3). Specifies how often intermediate points (vertices) will be placed on the curve during auto-tracing.  
 `dDirectionality` is the value for the directionality constraint.  
 `sOCIntensityStop` is logical ("true" or "false"), whether to stop tracing if the current curve passes through  
 a voxel with intensity below `dMinIntensityThreshold`.   
+
+`Ext.btSetOneClickJunctions (String sJunctions("true"/"false") )`   
+> Controls junctions (crossings) handling.
+
+`Ext.btSetOneClickStiffness (Double dStiffness )`   
+> Specifies "Path stiffness (history, 0–1)" parameter. 
 
 
 ## Commands
@@ -79,7 +89,7 @@ a voxel with intensity below `dMinIntensityThreshold`.
 `nMinIntensity` is the minimum intensity to start tracing curve;  
 `nMinNumPoints` specifies the minimum number of points in a curve;  
 `nFirstFrame` and `nLastFrame` (optional) specify the time range. When omitted, all time points are traced.  
-Additional parameters can be set up using settings function above.
+Additional parameters can be set up using the settings function above.
  
 
 `Ext.btStraighten (Integer nStraightenAxis, String sOutputFolder, String sShape)`
