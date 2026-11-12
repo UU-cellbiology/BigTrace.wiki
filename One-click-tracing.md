@@ -128,8 +128,8 @@ The plugin cycles through the "neighbors" candidates and looks for the voxel wit
 and the initial one is less than **Constrain directionality** value,  
 this candidate neighbor is skipped (saliency = 0).   
 I.e., the cosine of the angle between vectors is too small, the vectors are not aligned enough.    
-* If **Use intensity threshold** is activated and the voxel's intensity   
-is below **Minimum intensity**, the neighbor is skipped.   
+* If **Stop at min intensity** is activated and the voxel's intensity   
+is below the provided minimum intensity, the neighbor is skipped.   
 * If **Avoid (mask) existing ROIs** is on (always the case in [[Full auto tracing]] mode)  
 and the voxel is marked as already traced in the mask, the neighbor is skipped.  
 
