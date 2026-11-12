@@ -32,11 +32,21 @@ At 0, each step follows only the local filament orientation and brightness (like
 Higher values give a smoother, straighter path that is less distracted by noise, blobs, or nearby filaments, but may cut sharp bends.  
 Values of 0.1–0.3 work well together with “Handle junctions”; higher values suit straight filaments in noisy data.  
 
+### Handle junctions (crossings)
 **Handle junctions (crossings)** switches on detection of junctions along the tracing line, i.e. places where the traced filament crosses or touches another filament. Without this option, tracing at a crossing tends to turn onto the brighter or better-aligned filament. See detailed explanation [below](https://github.com/UU-cellbiology/BigTrace/wiki/One-click-tracing/_edit#junction-detection-and-handling). And here is an example of tracing without (left) and with (right) junction handling.  
 
 <picture>
 	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b7a7c0a4-d0e1-48d6-adb4-d22ff9afb158">
 	<img width="427" height="171" alt="comparison of tracing" src="https://github.com/user-attachments/assets/78b66038-333e-4c57-b868-bb652060154b">
+</picture> 
+
+### Recover at kinks
+
+**Recover at kinks (relaxed look-ahead when stuck)** option helps to handle sudden kinks in the data (if present and considered true). Here is an example of a filament with a kink traced with and without activation of the option.   
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/074ed1ee-6ca5-4842-adbd-6a9e934e82b7">
+	<img width="433" height="181" alt="comparison of kinks handling" src="https://github.com/user-attachments/assets/4af571be-c98f-41e0-b74f-b8cd45ea7026">
 </picture> 
 
 **Stop at min intensity** adds an extra constraint to stop the tracing; i.e., it cannot pass through voxels below the provided minimum intensity value.   
