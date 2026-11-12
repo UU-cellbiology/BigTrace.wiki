@@ -40,6 +40,14 @@ Values of 0.1–0.3 work well together with “Handle junctions”; higher value
 	<img width="427" height="171" alt="comparison of tracing" src="https://github.com/user-attachments/assets/78b66038-333e-4c57-b868-bb652060154b">
 </picture> 
 
+### Bridge gaps
+
+**Bridge gaps** option helps to handle discontinuous or dotty curves. It is measured in units of tracing SDs (sigma, estimated curve thickness) in the range from 0 to 4.5 (recommended starting value is around 2.0). If analyzed lines appear continuous, it is better to switch this option off (set it to zero). Here is an example of a "dotted" filament (left) traced with the option off (middle) and on (right).   
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5e8812e6-4d3f-4b7b-85ce-1afc767895f2">
+	<img width="440" height="187" alt="comparison of bridge gap" src="https://github.com/user-attachments/assets/6aed00f0-5052-453e-9bc7-c65ee9f73f83">
+</picture> 
+
 ### Recover at kinks
 
 **Recover at kinks (relaxed look-ahead when stuck)** option helps to handle sudden kinks in the data (if present and considered true). Here is an example of a filament with a kink traced with and without activation of the option.   
@@ -157,3 +165,11 @@ Additional considerations:
 * **Speed**: each detected junction costs some extra computation, because a larger volume around it is filtered.   
 * **Full auto tracing**: if a start point lies on a junction, the start is moved onto one of the filament arms. A new trace that passes a junction onto the end of an existing trace, in the same direction, is merged with it.
 * **Tight bends**: very tight bends, with a radius comparable to the filament thickness, can be mistaken for junctions. If such bends get cut or tracing stops at them, try switching the option off.
+
+**Junction detection**. At every tracing step, BigTrace measures an orientation “coherence” ahead of the growing end of the trace. It looks at a ball with a radius of about the tracing SD, placed one radius ahead of the current point along the current heading of the trace. The heading is the smoothed, momentum-like direction of the last steps. For every voxel in the ball, the squared dot product (cos²) between the voxel’s filament orientation and the heading is computed. These values are averaged with the voxel saliencies as weights. Only voxels with saliency above 0.3 of the maximum saliency in the ball are included.
+
+On a single filament the orientations ahead agree with the heading, so the coherence is close to 1. Where another filament crosses, part of the voxels point in a different direction and the coherence drops. When it falls below 0.7, a junction is detected. In full auto tracing a junction is also detected when an existing trace lies just ahead.
+
+BigTrace then plans a passage through the junction area and coasts along it, as described above. Once the passage is walked, normal tracing resumes. If no continuation is found, tracing continues normally or stops.
+
+To avoid triggering repeatedly inside the same junction, detection uses a hysteresis. After a junction (and at the start of tracing), detection is “re-armed” only when the coherence ahead has risen above 0.9 again.
