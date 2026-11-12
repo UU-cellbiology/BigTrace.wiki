@@ -10,10 +10,14 @@ Major update, some breaking changes:
 - added auto-updated value in units to the "Set radius" parameters dialog.
 
 **one-click tracing**
-- added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
-- added macro function `btSetOneClickJunctions` to control it;
 - added the "stiffness" or tracing history mode. It defines an extra orientation vector that keeps the "memory" of the curve direction during tracing. Larger values mean less deviation or "curve bending";
 - to configure this option, a new `btSetOneClickStiffness` macro function is added;
+- added a "detect crossings (junctions)" mode, which detects potential crossings and "coasts" through them using the last orientation vector and its steering filter convolution with the image data;
+- added macro function `btSetOneClickJunctions` to control it;
+- added "bridge gaps" mode for discontinuous, punctated lines;
+- added macro function `btSetOneClickGapBridge` to control it;
+- added "recover at kinks" mode to handle orientation vector jumps;
+- added corresponding `btSetOneClickKinkRecovery` macro function;
 - added angle value in degrees for the directionality constraint in the dialog.
 
 **full-auto trace**
