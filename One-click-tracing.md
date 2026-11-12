@@ -14,27 +14,33 @@ If [_LineTrace3D_](https://github.com/ekatrukha/BigTrace/wiki/ROI-Types#linetrac
 
 To show the parameters dialog, **double-click** on the ![one-click tracing mode icon](https://katpyxa.info/software/BigTrace/BigTrace_but_one-click.png) icon. 
 
-<img width="481" height="422" alt="one_click_tracking_parameters" src="https://github.com/user-attachments/assets/05ef95f7-824d-4cda-9504-d1e68cf5a3b6" />
+<img width="494" height="516" alt="oneclick_settings" src="https://github.com/user-attachments/assets/95e37e5d-de64-4ad3-b426-c40ec8ff95f3" />
 
 
 The first tab shows common [[General tracing parameters]]. The second is specific to the one-click tracing mode.
 
-**Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to the more straight curves, while lower values allow more bent, flexible curves.  
-Decrease it if the trace ends earlier than you expect, and increase it if it is too long.  
-In more detail, it is the minimum of the cosine of the angle between the curve's calculated direction in two neighboring voxels. 
-So basically the opening of a "cone" where the next curve point is searched.
+**Constrain directionality (0-1)** instructs the auto-trace algorithm on how "straight" you expect the curve to be. Higher values correspond to straighter curves, while lower values allow more bent, flexible curves.  
+It is a "hard" local parameter, on the level of neighboring pixels.
+The value is the minimum of the cosine of the angle between the curve's current endpoint tracing direction and  
+orientations of nearby neighboring voxels. 
 The recalculated angle value in degrees is shown next to the input box.  
 
-**Handle junctions (crossings)** switches on detection of junctions along the tracing line, i.e. places where the traced filament crosses or touches another filament. Without this option, tracing at a crossing tends to turn onto the brighter or better-aligned filament. See detailed explanation below.
-
-**Path stiffness (history, 0–1)** defines, how much the previous direction of the trace influences the next step.  
+**Path stiffness (history, 0–1)** defines how much the previous trace path direction influences the next step.  
+It is an averaged direction along many previous curve points, so it is non-local. 
+Compared to the previous "Constrain directionality," it is a "soft" constraint, trying to direct the tracing.
 At 0, each step follows only the local filament orientation and brightness (like in BigTrace versions <1.0.0).   
-Higher values give a smoother, straighter path that is less distracted by noise, blobs or nearby filaments, but may cut sharp bends.  
+Higher values give a smoother, straighter path that is less distracted by noise, blobs, or nearby filaments, but may cut sharp bends.  
 Values of 0.1–0.3 work well together with “Handle junctions”; higher values suit straight filaments in noisy data.  
-With “Downsample for large sigma” on, the value is scaled automatically, so it means the same per pixel.
 
-**Stop at min intensity** adds an extra constraint to stop the tracing, i.e., it cannot pass through voxels below the provided minimum intensity value.   
-This option can be helpful in case of "overtracing". 
+**Handle junctions (crossings)** switches on detection of junctions along the tracing line, i.e. places where the traced filament crosses or touches another filament. Without this option, tracing at a crossing tends to turn onto the brighter or better-aligned filament. See detailed explanation [below](https://github.com/UU-cellbiology/BigTrace/wiki/One-click-tracing/_edit#junction-detection-and-handling). And here is an example of tracing without (left) and with (right) junction handling.  
+
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b7a7c0a4-d0e1-48d6-adb4-d22ff9afb158">
+	<img width="427" height="171" alt="comparison of tracing" src="https://github.com/user-attachments/assets/78b66038-333e-4c57-b868-bb652060154b">
+</picture> 
+
+**Stop at min intensity** adds an extra constraint to stop the tracing; i.e., it cannot pass through voxels below the provided minimum intensity value.   
+This option is useful in case you observe "overtracing". 
 
 **Avoid (mask) existing ROIs** option will stop the current one-click tracing, if it enters the volume of already existing ROIs.  
 This option is a bit slower and more memory-consuming (depending on your dataset size).  
