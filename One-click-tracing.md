@@ -75,18 +75,18 @@ The implemented algorithm was simplified and optimized compared to the original.
 Here is a brief conceptual description.
 
 After a click, a voxel with maximum intensity is located along the [3D click ray line](https://napari.org/dev/guides/3D_interactivity.html#in-3d-mode-clicks-are-lines).  
-This is the first point of the trace (with some modification, see below).    
+This is the first point of the trace (with some refinement, see below).    
 
-Then, in a small box around it (6*SD(xyz) defined by tracing),   
-the saliency and vector direction maps are calculated.   
+Then, in a box around it (±3 SD in each dimension, i.e. 6 SD across, where SD is the curve thickness in the tracing settings),   
+the saliency and vector direction maps are calculated.
 
 What are these? First, for each voxel of the box, we calculate 
 [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix) of second derivatives.   
 We do this by convolving volumetric data with the second [derivative of the Gaussian](https://staff.fnwi.uva.nl/r.vandenboomgaard/ComputerVision/LectureNotes/IP/LocalStructure/GaussianDerivatives.html) in each dimension,  
 where Gaussian SD's are specified by [[General tracing parameters]].  
  
-Then, for each voxel/matrix we calculate [eigenvalues and eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors), 3 for each dimension.   
-After that, we inspect eigenvalues. We will use them to fill the saliency map.  
+Then, for each voxel's matrix we calculate its three [eigenvalues and eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors) (for each dimension).   
+The eigenvalues are used to fill the saliency map.
 
 
 If the two largest (by absolute value) eigenvalues are negative,  
@@ -94,13 +94,13 @@ the voxel's saliency becomes equal to their absolute sum.
 In all other cases, the saliency map becomes zero.   
 
 Why is it so? Because eigenvalues characterize intensity change   
-in the vicinity of the voxel. Negative eigenvalue  
+in the vicinity of the voxel. A negative eigenvalue  
 means that intensity is "concave down" in the direction of the corresponding eigenvector.   
 So if one were to sit in the middle of the volumetric curve and inspect   
 how intensity changes in different directions, then the smallest change   
 would happen along the curve (the curve's tangent vector).   
-The largest changes will happen in the normal plane,   
-i.e. when you "step out of the curve", intensity drops.   
+The largest changes happen in the normal plane:   
+when you "step out of the curve", intensity drops.  
 
 This is reflected in the eigenvalues and corresponding eigenvectors.   
 Eigenvectors form an [orthogonal basis](https://en.wikipedia.org/wiki/Orthogonal_basis) (by definition),   
@@ -123,31 +123,38 @@ and are illustrated in this diagram:
 <img width="647" height="238" alt="neighbor_pixels_small" src="https://github.com/user-attachments/assets/dfb34e78-b2d7-4760-ba71-1bebcf79aa99" />   
 The tangent vector is in orange, and all the neighbor voxels being inspected are shown in green.  
 
-The plugin cycles through the "neighbors" candidates and looks for the voxel with maximum saliency.  
-* If the absolute dot product between the inspected neighbor tangent vector  
-and the initial one is less than **Constrain directionality** value,  
-this candidate neighbor is skipped (saliency = 0).   
-I.e., the cosine of the angle between vectors is too small, the vectors are not aligned enough.    
-* If **Stop at min intensity** is activated and the voxel's intensity   
-is below the provided minimum intensity, the neighbor is skipped.   
-* If **Avoid (mask) existing ROIs** is on (always the case in [[Full auto tracing]] mode)  
-and the voxel is marked as already traced in the mask, the neighbor is skipped.  
+The plugin cycles through the candidate neighbours and looks for the one with maximum saliency.   
+A candidate is skipped (its saliency set to 0) if:
+* The absolute dot product between its tangent vector and the current direction is   
+less than the **Constrain directionality** value,   
+i.e. the cosine of the angle between the vectors is too small and they are not aligned enough;    
+* **Stop at min intensity** is on and the voxel’s intensity is below the given minimum;
+* **Avoid (mask) existing ROIs** is on (always the case in [[Full auto tracing]] mode)  
+and the voxel is marked as already traced in the mask.  
 
-If in the end the plugin finds a candidate neighbor with saliency above zero,   
-it is added to the curve as the next voxel, and the process is repeated.  
+If a candidate with saliency above zero is found, it is added to the curve as the next voxel,  
+and the process repeats. If the maximum saliency is zero, tracing in this direction stops.   
 
-If the final maximum saliency is equal to zero, the tracing stops.  
- 
-The plugin returns to the very starting point and resumes another tracing   
-with the negative tangent vector (i.e., in the opposite curve direction).  
+The plugin then returns to the starting point and traces in the opposite direction, using the reversed tangent vector.
 
 Some technical details: after finding the initial maximum intensity voxel   
-along the mouse click 3D line, the box with saliency is calculated around it   
+along the mouse click 3D ray, the box with saliency is calculated around it   
 and the voxel with maximum saliency (no matter the vector) is selected   
-as the true starting point of the curve.  The "map box" is calculated again   
-around this voxel.    
+as the true starting point of the curve (inside a ±2 SD (xyz) sub-box).   
+The "map box" is calculated again around this voxel.    
 
 The calculation of maps is computationally heavy, so the box "slides along"    
-the tracing curve. The box dimensions, as mentioned above, are 6*SD(xyz),   
-so if the tracing goes outside of the "internal box" of 4*SD(xyz),   
-the new map box centered around the current curve voxel is calculated, and so on. 
+the tracing curve. The box dimensions, as mentioned above, are ±3 SD (xyz),   
+so if the tracing goes outside of the "internal box" of ±1 SD (xyz),   
+the new map box centered around the current curve voxel is calculated, and so on.   
+
+**Additional options since version 1.0.0**  
+  
+The description above is kind of the original Steger's algorithm,   
+used when **Path stiffness** is 0 and **Handle junctions** is off:
+* **Path stiffness** above 0 makes tracing keep a smoothed direction of the last steps.  
+That direction replaces the last tangent vector in the neighbour choice and the directionality check.   
+Candidates are then ranked by saliency multiplied by how well both their tangent vector and  
+the step itself agree with this direction. After each step the point is also re-centred on the ridge.
+* **Handle junctions** detects crossings ahead of the trace and passes them along the same filament (see [[Junction handling]]).
+* **Downsample for large sigma** (Tracing tab) runs all of the above on a block-averaged, coarser grid when the curve thickness is large.   The results are in full-resolution coordinates.
